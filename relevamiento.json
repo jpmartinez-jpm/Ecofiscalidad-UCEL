@@ -642,10 +642,10 @@
    "titulo": "Régimen promocional de energías renovables no convencionales",
    "tipo": "beneficio",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Permite eximir, reducir o diferir Ingresos Brutos, Sellos, Inmobiliario y Patente Única sobre Vehículos durante 15 años a proyectos industriales de energías renovables, con preferencia por biogás, biocombustibles y oleoquímica. Suma comodatos de bienes públicos, obras de infraestructura y créditos a tasa preferencial. Si el beneficiario incumple, debe devolver lo no pagado con intereses.",
-   "nota": "Sancionada el 16/11/2006, promulgada el 14/12/2006 y publicada el 19/12/2006. Art. 6: exención, reducción o diferimiento por 15 años desde la puesta en marcha certificada; art. 7: Ingresos Brutos, Sellos, Inmobiliario y Patente Única; art. 5: proyectos radicados en la provincia, de sociedades con objeto exclusivo, con integración de etapas industriales; art. 8: comodato de bienes, infraestructura y convenios de crédito; art. 9: revocación y reclamo con intereses; art. 10: fomento de cultivos energéticos. Reglamentada por Decreto 158/2007 (modif. Decretos 2644/2012 y 2949/2014), que no fija porcentajes: los define cada decreto anual y cada resolución de otorgamiento. El cupo fiscal 2026 proyectado es de $1.412.433.264 (art. 7 inc. d del proyecto de presupuesto).",
-   "fuente": "https://epe.santafe.gov.ar/programa-era/wp-content/themes/prosumidores/documentos/2006%20-%20Ley%20provincial%2012692.pdf"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Permite eximir, reducir o diferir tributos provinciales durante quince años a proyectos industriales de energías renovables radicados en Santa Fe. Los tributos alcanzados son Ingresos Brutos, Sellos, Inmobiliario, Tasas Retributivas de Servicios y Patente Única sobre Vehículos. Suma comodatos o locaciones promocionales de bienes del Estado, obras de infraestructura y convenios para créditos a tasa preferencial. Si el beneficiario incumple, el Fisco reclama los tributos no percibidos con intereses.",
+   "nota": "Sancionada el 16/11/2006, promulgada el 14/12/2006 y publicada el 19/12/2006. Leído el texto actualizado. Art. 5: condiciones del proyecto —radicación en la provincia, sociedad habilitada con exclusividad para la actividad promocionada, integración de etapas industriales—; art. 6: exención, reducción o diferimiento de tributos provinciales por quince años desde la puesta en marcha certificada, «según lo establezca la reglamentación»; art. 7: los tributos alcanzados son Ingresos Brutos, Sellos, Inmobiliario, Tasas Retributivas de Servicios y Patente Única sobre Vehículos, «o aquellos que lo sustituyan en el futuro»; art. 8: comodato sin cargo o locación promocional de bienes del Estado, infraestructura y convenios de crédito a tasa preferencial; art. 9: el incumplimiento resuelve los beneficios y habilita al Fisco a reclamar los tributos no percibidos con intereses. Reglamentada por Decreto 158/2007 (modif. Decretos 2644/2012 y 2949/2014), que no fija porcentajes: los define cada decreto anual y cada resolución de otorgamiento. La ficha anterior no mencionaba las Tasas Retributivas de Servicios, que el art. 7 sí enumera.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-12692-123456789-0abc-defg-296-2100svorpyel/actualizacion"
   },
   {
    "id": "sf-08",
@@ -655,10 +655,10 @@
    "titulo": "Cargo de energías renovables en la factura eléctrica",
    "tipo": "tributario",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Crea un cargo fijo por usuario del sistema eléctrico provincial, que se ajusta según la tarifa de la EPE, con destino a la promoción de las energías renovables. Hoy es la fuente de fondos del incentivo del programa Prosumidores 4.0.",
-   "nota": "Cargo creado en $0,20 por usuario del sistema eléctrico provincial, ajustable según la tarifa de la EPE. El Decreto 2949/2014 lo actualizó a $0,43 mensuales por suministro facturado (con actualización en mayo y noviembre) y dispuso que lo recaudado ingrese a Rentas Generales (cuenta 9001) en vez de una cuenta específica, lo que explica que los decretos de Prosumidores digan que el incentivo 'no tiene imputación presupuestaria': se deduce de lo que la EPE transfiere. Financia hoy los incentivos de Prosumidores 4.0 y antes los del ERA (Decreto 1098/2020) y del Programa Prosumidores de 2018. Pendiente: valor actual y recaudación anual.",
-   "fuente": "https://epe.santafe.gov.ar/programa-era/wp-content/themes/prosumidores/documentos/2006%20-%20Ley%20provincial%2012692.pdf"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Crea un cargo por usuario del sistema eléctrico provincial, fijado en veinte centavos y ajustable conforme la variación del precio de la tarifa eléctrica de la EPE, destinado a la promoción y financiación de proyectos de producción de energías renovables. Hoy es la fuente de fondos del incentivo del programa Prosumidores 4.0.",
+   "nota": "Leído el art. 11 en el texto actualizado: crea el cargo en $0,20 por usuario, ajustable según la tarifa de la EPE, con destino a promover y financiar proyectos de energías renovables. Lo que sigue proviene de fuentes oficiales pero no del articulado y conviene cotejarlo: el Decreto 2949/2014 lo habría actualizado a $0,43 mensuales por suministro facturado, con actualización en mayo y noviembre, y dispuesto que lo recaudado ingrese a Rentas Generales (cuenta 9001) en vez de una cuenta específica, lo que explicaría que los decretos de Prosumidores digan que el incentivo «no tiene imputación presupuestaria». Pendiente: valor actual del cargo y recaudación anual.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-12692-123456789-0abc-defg-296-2100svorpyel/actualizacion"
   },
   {
    "id": "sf-09",
@@ -668,9 +668,10 @@
    "titulo": "Cupo fiscal anual en el Presupuesto",
    "tipo": "presupuestario",
    "estado": "vigente",
-   "descripcion": "Obliga a fijar en cada Ley de Presupuesto el cupo fiscal total de los beneficios del régimen promocional. Es una herramienta para medir y limitar el gasto tributario ambiental.",
-   "nota": "El proyecto de Presupuesto 2026 (Decreto 2703/2025, art. 7 inc. d) fija el cupo del régimen de la Ley 12.692 en $1.412.433.264, ampliable hasta un 100% por el Ejecutivo; el art. 7 también fija cupos para la Ley 10.552 ($173,4 millones), la Ley 10.554 ($129,7 millones), la Ley 8.225 ($103,6 millones) y la Ley 14.365 ($2.000 millones). Falta cotejar la Ley 14.424 sancionada y el cupo 2025 (Ley 14.385), y conocer el grado de uso.",
-   "fuente": "https://epe.santafe.gov.ar/programa-era/wp-content/themes/prosumidores/documentos/2006%20-%20Ley%20provincial%2012692.pdf"
+   "descripcion": "Obliga al Poder Ejecutivo a incorporar explícitamente en el Presupuesto General de Gastos y Cálculo de Recursos el cupo fiscal que destinará en cada ejercicio a los beneficios de los artículos 6 y 7. Es la herramienta que permite medir y limitar el gasto tributario del régimen.",
+   "nota": "Leído el art. 12 en el texto actualizado. El cupo quedó confirmado contra la ley sancionada: el art. 7 inc. d) de la Ley 14.424 (Presupuesto 2026) fija $1.412.433.264 «en cumplimiento del artículo 12 de la Ley N° 12.692 y del artículo 3 del Decreto Reglamentario N° 158/07», ampliable hasta un 100% por el Ejecutivo. Pendiente: el cupo 2025 (Ley 14.385) y el grado de uso efectivo.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-12692-123456789-0abc-defg-296-2100svorpyel/actualizacion",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sf-10",
@@ -1586,14 +1587,14 @@
    "id": "sf-26",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Ley 14.424 (2025), Presupuesto 2026, art. 7 (según el proyecto aprobado por Decreto 2703/2025); Ley 14.385 (2024), Presupuesto 2025",
+   "norma": "Ley 14.424 (sancionada 18/12/2025, promulgada por Decreto 3238/2025), Presupuesto 2026, art. 7; Ley 14.385 (2024), Presupuesto 2025",
    "titulo": "Cupos fiscales anuales de los regímenes promocionales con componente ambiental",
    "tipo": "presupuestario",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Cada ley de presupuesto fija el tope de recaudación que la provincia resigna por los regímenes promocionales. Para 2026 el proyecto elevado por el Ejecutivo asigna $1.412.433.264 al régimen de energías renovables (art. 12 de la Ley 12.692 y art. 3 del Decreto 158/07) y $173.376.672 a la desgravación del Inmobiliario Rural por conservación de suelos (art. 24 de la Ley 10.552), junto con cupos para las leyes 10.554, 8.225 y 14.365 (esta última por $2.000 millones). El Ejecutivo puede ampliar los cupos hasta un 100%. El presupuesto total de gastos proyectado para 2026 es de $14,13 billones.",
-   "nota": "Los montos salen del proyecto de ley (Decreto 2703/2025, Mensaje 33/2025); la Ley 14.424 fue sancionada el 18/12/2025 y promulgada sin observaciones por Decreto 3238/2025 (22/12/2025), pero su PDF oficial (58,8 MB) no pudo leerse, así que conviene confirmar que la Legislatura no cambió los montos. No hay cupo para las bonificaciones de la Ley del Árbol ni para la exención de patente a vehículos eléctricos. Pendiente: cupos del Presupuesto 2025 (Ley 14.385) y grado de uso del cupo de la Ley 12.692.",
-   "fuente": "https://www.santafe.gob.ar/normativa/getFile.php?id=1594223&item=316680&cod=d768c0e212c4397a56b153364bf3afc8"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada ley de presupuesto fija el tope de recaudación que la provincia resigna por los regímenes promocionales. El art. 7 del Presupuesto 2026 establece cinco cupos conforme su Anexo 12: $1.412.433.264 para el régimen de energías renovables (art. 12 de la Ley 12.692 y art. 3 del Decreto 158/07); $173.376.672 para la desgravación del art. 24 de la Ley 10.552 (conservación de suelos); $129.706.608 para la deducción de los arts. 26 y 27 de la Ley 10.554; $103.569.749 para la desgravación del art. 4 de la Ley 8.225; y $2.000.000.000 para el art. 35 de la Ley 14.365. El Ejecutivo puede incrementar cualquiera de ellos hasta un 100% «según las posibilidades financieras del Estado Provincial».",
+   "nota": "Leído el texto sancionado en el Sistema de Información de Normativa (327 páginas). Los cinco cupos coinciden peso por peso con los del proyecto elevado por Decreto 2703/2025: la Legislatura no los modificó, que era lo que quedaba por confirmar. No hay cupo para las bonificaciones de la Ley del Árbol ni para la exención de patente a vehículos eléctricos. El Ministerio de Ambiente y Cambio Climático tiene asignados $19.605.653.000 para 2026 ($18.429.013.000 corrientes y $1.176.640.000 de capital). Pendiente: cupos del Presupuesto 2025 (Ley 14.385) y grado de uso del cupo de la Ley 12.692.",
+   "fuente": "https://www.santafe.gob.ar/normativa/item.php?id=322492&cod=8175d42439c45c089c0cf03512d1e051"
   },
   {
    "id": "sf-27",
@@ -1605,21 +1606,21 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Desde el presupuesto 2025 el Ministerio de Economía acompaña el proyecto de ley con un anexo que identifica las actividades y obras con finalidad climática, clasificadas en gasto de propósito principal y de propósito secundario, tomando como marco la Ley 14.019 y el Plan de Respuesta al Cambio Climático. Para 2025 se identificaron 343 actividades y obras por $675.069,7 millones, el 6,4% del presupuesto de gastos de la administración provincial, repartidas entre Ambiente, Economía, Desarrollo Productivo, Obras Públicas, ENERFE y otros organismos. Se presenta junto con anexos de gastos tributarios, perspectiva de género y niñez.",
-   "nota": "No separa mitigación de adaptación ni asigna montos por jurisdicción, y reconoce medidas sin cuantificar. No se localizó el anexo equivalente del Presupuesto 2026 (la página del Mensaje 33/2025 no pudo leerse por la longitud de la URL); conviene pedirlo a la Dirección General de Presupuesto. El Anexo I de gastos tributarios 2025 estima $288.809 millones de gasto tributario total sin ningún renglón ambiental identificado. No surge de una ley: es una práctica del Ejecutivo.",
+   "nota": "No separa mitigación de adaptación ni asigna montos por jurisdicción, y reconoce medidas sin cuantificar. Se leyó el texto sancionado del Presupuesto 2026 (Ley 14.424, 327 páginas, con texto extraíble en todas): no contiene un anexo de gasto climático. Eso no cierra la pregunta, porque el Anexo VII acompaña el mensaje del Ejecutivo y no forma parte del articulado: queda pendiente pedirlo a la Dirección General de Presupuesto. El Anexo I de gastos tributarios 2025 estima $288.809 millones de gasto tributario total sin ningún renglón ambiental identificado. No surge de una ley: es una práctica del Ejecutivo.",
    "fuente": "https://www.santafe.gob.ar/index.php/web/content/download/278246/1443810/file/Anexo%20VII%20-%20Gasto%20p%C3%BAblico%20para%20la%20gobernanza%20clim%C3%A1tica.pdf"
   },
   {
    "id": "sf-28",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Proyecto de Presupuesto 2026 (Decreto 2703/2025), art. 42; Ley 14.424 (2025)",
+   "norma": "Ley 14.424 (2025), Presupuesto 2026, art. 42",
    "titulo": "Autorización de endeudamiento para proyectos verdes o sustentables",
    "tipo": "mercado",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "El articulado del presupuesto 2026 autoriza al Ejecutivo a tomar deuda por hasta el 25% de la ejecución acumulada del gasto de capital de 2025 para proyectos de inversión pública o compra de bienes de capital, incluyendo expresamente proyectos sociales, verdes o sustentables. Es la puerta legal para una eventual emisión de títulos etiquetados, aunque hasta ahora la provincia no emitió bonos verdes ni sostenibles: su deuda vigente son los bonos SF27D y préstamos de BID, BIRF, CAF, OFID y fondos árabes (varios para acueductos).",
-   "nota": "Tomado del proyecto; falta cotejar la numeración en el texto sancionado de la Ley 14.424. El listado oficial de endeudamientos vigentes (al 30/11/2023) no incluye ninguna emisión etiquetada como verde ni el crédito de la AFD. El art. 44 del mismo proyecto autoriza hasta USD 90 millones para la EPE y Aguas Santafesinas (redes).",
-   "fuente": "https://www.santafe.gob.ar/normativa/getFile.php?id=1594223&item=316680&cod=d768c0e212c4397a56b153364bf3afc8"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autoriza al Ejecutivo a suscribir durante 2026 préstamos u otros instrumentos de deuda pública por hasta el 25% de la ejecución acumulada del gasto de capital de 2025, con entidades públicas o privadas, nacionales o internacionales, para financiar proyectos de inversión pública o la adquisición de bienes de capital, «incluyendo, sin carácter limitativo, proyectos con impacto social, verde y/o sustentable». Habilita expresamente la emisión de títulos en mercados de capitales.",
+   "nota": "Leído el texto sancionado: la numeración del proyecto se mantuvo y el art. 42 dice lo mismo. Conviene no leerlo como una autorización de deuda verde: es una autorización general de endeudamiento que menciona los proyectos verdes o sustentables entre los destinos posibles, sin reservarles cupo ni condicionar la emisión. Hasta ahora la provincia no emitió bonos verdes ni sostenibles: su deuda vigente son los bonos SF27D y préstamos de BID, BIRF, CAF, OFID y fondos árabes (varios para acueductos). El listado oficial de endeudamientos vigentes (al 30/11/2023) no incluye ninguna emisión etiquetada como verde ni el crédito de la AFD. El art. 44 autoriza hasta USD 90 millones para la EPE y Aguas Santafesinas.",
+   "fuente": "https://www.santafe.gob.ar/normativa/item.php?id=322492&cod=8175d42439c45c089c0cf03512d1e051"
   },
   {
    "id": "sf-29",
