@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { X, ExternalLink, AlertCircle, FileText, CheckCircle, MapPin } from 'lucide-react';
 import { Instrumento } from '../types/ecofiscal';
-import { ESTADO_STYLE, TIPO_COLOR, TIPO_LABEL, necesitaCotejo, urlSegura } from '../data/relevamiento';
+import { ESTADO_STYLE, TIPO_COLOR, TIPO_LABEL, esOficial, necesitaCotejo, urlSegura } from '../data/relevamiento';
 
 interface NormDetailModalProps {
   norm: Instrumento | null;
@@ -81,12 +81,16 @@ export const NormDetailModal: React.FC<NormDetailModalProps> = ({ norm, onClose 
               </span>
               {norm.verificacion && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-slate-200 text-slate-600">
-                  {norm.verificacion === 'fuente oficial' ? (
+                  {esOficial(norm) ? (
                     <CheckCircle className="w-3.5 h-3.5 text-ucel-600" />
                   ) : (
                     <FileText className="w-3.5 h-3.5 text-slate-400" />
                   )}
-                  {norm.verificacion === 'fuente oficial' ? 'Texto oficial consultado' : 'Solo fuente secundaria'}
+                  {norm.verificacion === 'texto oficial leído'
+                    ? 'Texto oficial leído'
+                    : norm.verificacion === 'fuente oficial'
+                      ? 'Fuente oficial'
+                      : 'Solo fuente secundaria'}
                 </span>
               )}
             </div>

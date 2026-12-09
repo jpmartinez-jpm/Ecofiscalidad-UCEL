@@ -26,6 +26,7 @@ import {
   TIPOS,
   TIPO_COLOR,
   TIPO_LABEL,
+  esOficial,
   escHtml,
   fmtFecha,
   instrumentoLocalityId,
@@ -1140,7 +1141,7 @@ export const UnifiedEcofiscalMap: React.FC<UnifiedEcofiscalMapProps> = ({
                 <div className="text-[11px] text-slate-400">Instrumentos</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-black text-verde-ucel">{provincialNorms.filter((x) => x.verificacion === 'fuente oficial').length}</div>
+                <div className="text-2xl font-black text-verde-ucel">{provincialNorms.filter(esOficial).length}</div>
                 <div className="text-[11px] text-slate-400 inline-flex items-center gap-1">
                   <CheckCircle className="w-3 h-3" /> Con texto oficial
                 </div>

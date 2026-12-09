@@ -60,6 +60,14 @@ export const ESTADO_STYLE: Record<string, string> = {
 export const necesitaCotejo = (x: Instrumento): boolean =>
   x.estado === 'a verificar' || x.verificacion === 'fuente secundaria';
 
+/**
+ * Si la ficha se apoya en una fuente oficial, haya o no lectura del articulado.
+ * Está centralizado para que agregar un nivel de verificación no obligue a
+ * recordar los cuatro lugares que comparaban contra la cadena 'fuente oficial'.
+ */
+export const esOficial = (x: Instrumento): boolean =>
+  x.verificacion === 'texto oficial leído' || x.verificacion === 'fuente oficial';
+
 export const slug = (s: string): string =>
   s
     .toLowerCase()
@@ -138,7 +146,7 @@ export const STATS = {
   municipales: INSTRUMENTOS.filter((x) => x.nivel === 'municipal').length,
   jurisdicciones: new Set(INSTRUMENTOS.filter((x) => x.jurisdiccion !== 'Nación').map((x) => x.jurisdiccion)).size,
   municipios: MUNICIPIOS.length,
-  fuenteOficial: INSTRUMENTOS.filter((x) => x.verificacion === 'fuente oficial').length,
+  fuenteOficial: INSTRUMENTOS.filter(esOficial).length,
   aVerificar: INSTRUMENTOS.filter((x) => x.estado === 'a verificar').length,
   porTipo: contarPor(INSTRUMENTOS, (x) => x.tipo),
   porEstado: contarPor(INSTRUMENTOS, (x) => x.estado),

@@ -578,9 +578,10 @@
    "titulo": "Créditos, incentivos fiscales y pago por servicios ambientales",
    "tipo": "beneficio",
    "estado": "sin reglamentar",
-   "descripcion": "Ordena que el Plan Provincial incluya líneas de crédito, incentivos fiscales mediante reducción de impuestos para quienes desarrollen acciones climáticas y pagos por servicios ambientales, todos apoyados en indicadores de sustentabilidad.",
-   "nota": "El Plan aprobado por el Decreto 959/2026 los enumera como herramientas a desplegar, sin fijar alcances, beneficiarios ni presupuesto. No se identificó una norma tributaria que los ponga en marcha.",
-   "fuente": "https://www.marval.com/archive/a_newsletters/SantaFe-Ley14019.pdf"
+   "descripcion": "El artículo, titulado «Incentivos fiscales y crediticios», obliga a que el Plan Provincial de Respuesta al Cambio Climático contenga instrumentos económicos y fiscales, y enumera tres: líneas de crédito y financiamiento específico; incentivos fiscales mediante la reducción de impuestos a la acción climática; y pago por servicios ambientales. Deben apoyarse en indicadores de sustentabilidad y en el inciso d) del artículo 3.",
+   "nota": "Leído el texto del Boletín Oficial. El Plan aprobado por el Decreto 959/2026 cumple la manda sólo de forma enunciativa: en su capítulo de financiamiento lista líneas de crédito con tasas por debajo del mercado, incentivos fiscales «para las áreas de trabajo promovidas por el Plan», pagos por servicios ambientales y aportes no reintegrables, sin fijar alcances, beneficiarios ni montos. El propio Decreto 959/2026 dispone en su artículo 5 que no implica erogación presupuestaria adicional. No se identificó norma tributaria que ponga en marcha los incentivos.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/verPdf.php?seccion=2021%2F2021-01-06ley14019-2021.html",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sf-03",
@@ -590,9 +591,10 @@
    "titulo": "Sistema de comercio de bonos de emisiones",
    "tipo": "mercado",
    "estado": "sin reglamentar",
-   "descripcion": "Habilita a la provincia a crear un sistema de comercio de bonos de emisiones de carbono. Es una facultad optativa, no una obligación.",
-   "nota": "No hay ley nacional de mercado de carbono. Misiones es la referencia provincial más avanzada (programa jurisdiccional REDD+, Decreto 2179/2024).",
-   "fuente": "https://www.marval.com/archive/a_newsletters/SantaFe-Ley14019.pdf"
+   "descripcion": "Faculta a la autoridad de aplicación a establecer un Sistema de Bonos de Emisiones de Carbono, condicionado a que existan las compatibilidades legales, permisos y autorizaciones. Es una facultad optativa, no una obligación. Las utilidades del mercado se integran al Fondo del artículo 32 y se destinan a mitigación y adaptación. La reglamentación debe fijar criterios, bases técnicas y jurídicas, salvaguardas sociales y ambientales y la demostración de las reducciones.",
+   "nota": "Leído el texto del Boletín Oficial. El Plan Provincial aprobado por el Decreto 959/2026 no menciona bonos de emisiones, de modo que la facultad sigue sin ejercerse. No hay ley nacional de mercado de carbono. Misiones es la referencia provincial más avanzada (programa jurisdiccional REDD+, Decreto 2179/2024).",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/verPdf.php?seccion=2021%2F2021-01-06ley14019-2021.html",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sf-04",
@@ -602,9 +604,10 @@
    "titulo": "Criterios climáticos en las contrataciones públicas",
    "tipo": "gasto",
    "estado": "vigente",
-   "descripcion": "Prevé incorporar criterios climáticos y ambientales en las compras y contrataciones del Estado provincial, lo que convierte al gasto corriente en una herramienta de política ambiental.",
-   "nota": "Pendiente relevar si los pliegos provinciales ya aplican estos criterios.",
-   "fuente": "https://www.marval.com/archive/a_newsletters/SantaFe-Ley14019.pdf"
+   "descripcion": "Obliga a la Provincia, los municipios y las comunas a incluir perspectiva climática, de eficiencia energética y de sustentabilidad en la planificación de la obra pública, y a reflejar esos valores en las especificaciones técnicas y los criterios de adjudicación. Detalla tres supuestos: compras de productos (reducción, reutilización, reciclaje y menores emisiones), hotelería, catering y alimentos (proximidad en la producción y procesos orgánicos, razonables o biodinámicos) y obra y suministros (bajo consumo energético, renovables, materiales sostenibles y uso eficiente del agua).",
+   "nota": "Leído el texto del Boletín Oficial. La ficha anterior decía que la ley «prevé incorporar» criterios: el texto es imperativo («deberán») y alcanza también a municipios y comunas, no sólo al Estado provincial. Pendiente relevar si los pliegos provinciales y municipales ya aplican estos criterios.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/verPdf.php?seccion=2021%2F2021-01-06ley14019-2021.html",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sf-05",
@@ -614,10 +617,10 @@
    "titulo": "Plan Provincial de Respuesta al Cambio Climático",
    "tipo": "presupuestario",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Aprueba el plan que ordena la política climática provincial hacia 2030 y enumera sus fuentes de financiamiento: el Fondo de Acción Climática, partidas presupuestarias, fondos nacionales, donaciones, cooperación internacional, créditos multilaterales y utilidades de mercados de carbono.",
-   "nota": "Menciona un convenio con el CFI por $1.000 millones para energías renovables y un crédito de la Agencia Francesa de Desarrollo por 65 millones de euros. Su sistema de monitoreo sigue 35 medidas en 9 sectores (Gobierno de Santa Fe, julio de 2025). Dato tomado de un resumen profesional; falta cotejar el texto en el Boletín Oficial.",
-   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-05-11decreto0959.html"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Aprueba como Anexo I el Plan Provincial de Respuesta al Cambio Climático 2025, que fija metas, estrategias y medidas de adaptación y mitigación, el esquema de gobernanza y el sistema de monitoreo. Designa autoridad de aplicación al Ministerio de Ambiente y Cambio Climático. Su artículo 5 establece que el decreto no implica erogación presupuestaria adicional: las acciones se ejecutan con las partidas ya asignadas.",
+   "nota": "Leídos el decreto y el Anexo I (285 páginas). El Plan detalla 35 medidas en 9 sectores y su capítulo de financiamiento enumera el Fondo de Acción Climática, partidas presupuestarias, fondos nacionales, donaciones, cooperación internacional y créditos multilaterales. Allí constan el crédito de la Agencia Francesa de Desarrollo por 65.000.000 de euros para el proyecto Biodiversidad para la Acción Climática (ver sf-29) y el convenio con el CFI por $1.000.000.000 para la línea de financiamiento verde (ver sf-12). La ficha anterior situaba el Plan «hacia 2030»: el decreto y el Anexo lo titulan Plan 2025, aunque algunas medidas proyectan metas al 2030.",
+   "fuente": "https://www.santafe.gob.ar/normativa/item.php?id=342601&cod=ac530f06a36f8c02dbaa64f488081f2d"
   },
   {
    "id": "sf-06",
@@ -1625,10 +1628,10 @@
    "norma": "Crédito directo de la Agencia Francesa de Desarrollo a la Provincia; proyecto 'Biodiversidad para la Acción Climática'",
    "titulo": "Préstamo AFD de 65 millones de euros para biodiversidad y acción climática",
    "tipo": "mercado",
-   "estado": "a verificar",
-   "verificacion": "fuente oficial",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
    "descripcion": "La AFD otorga a la provincia un crédito directo, sin garantía soberana, de 65 millones de euros para el proyecto Biodiversidad para la Acción Climática: 18 centros de interpretación de la naturaleza en 15 áreas naturales protegidas y los tres sitios Ramsar, 35 centros de innovación climática en los 19 departamentos, el centro de fauna La Esmeralda, intervenciones en Rosario, Cayastá y Puerto Gaboto y kits de educación ambiental. Es deuda pública con destino ambiental, administrada por el Ministerio de Ambiente y Cambio Climático.",
-   "nota": "El sitio oficial confirma el monto y el financiador, pero no se identificó la ley provincial que autoriza el endeudamiento ni la fecha de firma o de primer desembolso; el sitio de la AFD no pudo abrirse. En agosto de 2026 ya se licitaban obras en La Esmeralda con ese marco. Relacionado con el Decreto 959/2026 (sf-05), que lo menciona.",
+   "nota": "El monto y el financiador quedaron confirmados contra el Anexo I del Decreto 959/2026: el Plan describe el Proyecto Biodiversidad para la Acción Climática como financiado por un crédito de la AFD a la Provincia de 65.000.000 de euros. Sigue sin identificarse la ley provincial que autoriza el endeudamiento, ni la fecha de firma o de primer desembolso; el sitio de la AFD no pudo abrirse. En agosto de 2026 ya se licitaban obras en La Esmeralda con ese marco.",
    "fuente": "https://www.santafe.gob.ar/ms/ambiente/programa/biodiversidad-para-la-accion-climatica/"
   },
   {
