@@ -657,8 +657,8 @@
    "estado": "vigente",
    "verificacion": "texto oficial leído",
    "descripcion": "Crea un cargo por usuario del sistema eléctrico provincial, fijado en veinte centavos y ajustable conforme la variación del precio de la tarifa eléctrica de la EPE, destinado a la promoción y financiación de proyectos de producción de energías renovables. Hoy es la fuente de fondos del incentivo del programa Prosumidores 4.0.",
-   "nota": "Leído el art. 11 en el texto actualizado: crea el cargo en $0,20 por usuario, ajustable según la tarifa de la EPE, con destino a promover y financiar proyectos de energías renovables. Lo que sigue proviene de fuentes oficiales pero no del articulado y conviene cotejarlo: el Decreto 2949/2014 lo habría actualizado a $0,43 mensuales por suministro facturado, con actualización en mayo y noviembre, y dispuesto que lo recaudado ingrese a Rentas Generales (cuenta 9001) en vez de una cuenta específica, lo que explicaría que los decretos de Prosumidores digan que el incentivo «no tiene imputación presupuestaria». Pendiente: valor actual del cargo y recaudación anual.",
-   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-12692-123456789-0abc-defg-296-2100svorpyel/actualizacion"
+   "nota": "Leído el art. 11 en el texto actualizado: crea el cargo en $0,20 por usuario, ajustable según la tarifa de la EPE, con destino a promover y financiar proyectos de energías renovables. Valor vigente: la EPE publica el cargo mes a mes en su página de descargas de Prosumidores, y para el período 01/10/2026 al 31/10/2026 es de $230,81 por mes para todos los usuarios (categoría UMBS). La trayectoria del cargo es $0,20 (2006), $0,43 según el Decreto 2949/2014 y $230,81 en octubre de 2026. Ese mismo decreto habría dispuesto que lo recaudado ingrese a Rentas Generales (cuenta 9001) en vez de una cuenta específica, lo que explicaría que los decretos de Prosumidores digan que el incentivo «no tiene imputación presupuestaria»: ese punto viene de fuentes oficiales pero no del articulado y conviene cotejarlo. Pendiente: la recaudación anual del cargo, que no se publica.",
+   "fuente": "https://epe.santafe.gov.ar/renovables/archivos-descargables/"
   },
   {
    "id": "sf-09",
@@ -683,21 +683,21 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Programa de generación distribuida renovable y redes inteligentes. El Ministerio de Desarrollo Productivo paga un aporte por la energía que generan los usuarios, calculado con un valor unitario de incentivo que se actualiza junto con el cargo de la Ley 12.692, que es también su fuente de fondos.",
-   "nota": "Decreto 0889 del 27/06/2024 (BO 01/07/2024). Cupo inicial 3 MW para Prosumidores Productivos y 1 MW para Pequeños Prosumidores; incentivo de 20 $/kWh (6 por ahorro de CO2 + 14 por inversión renovable) para productivos y 12 $/kWh (6 + 6) para pequeños, por cinco años desde el alta, actualizable por la tarifa residencial sin subsidio con tope del 20%; financiado con el cargo del art. 11 de la Ley 12.692 (apartado 18 del anexo), sin imputación presupuestaria. Ampliaciones: Decreto 0336/2025 (+4 MW, prórroga al 31/12/2025, cooperativas como productivos), Decreto 2958/2025 (+8 MW, total 16 MW) y Resolución MDP 1860/2025 (vigencia hasta el 30/06/2026 o agotamiento del cupo; 11,07 MW instalados en la provincia, 46% dentro del programa). El programa anterior (Decreto 1710/2018) dejó 1.106 instalaciones y 5,6 MW. El anexo exige ceder al gobierno provincial los créditos ambientales y de energías renovables (apartado 16) y prevé explorar la certificación de créditos de carbono.",
+   "nota": "Decreto 0889 del 27/06/2024 (BO 01/07/2024). Cupo inicial 3 MW para Prosumidores Productivos y 1 MW para Pequeños Prosumidores; incentivo de 20 $/kWh (6 por ahorro de CO2 + 14 por inversión renovable) para productivos y 12 $/kWh (6 + 6) para pequeños, por cinco años desde el alta, actualizable por la tarifa residencial sin subsidio con tope del 20%; financiado con el cargo del art. 11 de la Ley 12.692 (apartado 18 del anexo), sin imputación presupuestaria propia. El mecanismo de actualización funciona y se puede seguir: la EPE publica los valores mensuales y para octubre de 2026 el incentivo es de $52,50 por kWh para los Productivos y $31,44 para los No Productivos, contra los $20 y $12 originales.",
    "fuente": "https://epe.santafe.gov.ar/renovables/wp-content/themes/prosumidores/documentos/2024%20-%20Decreto%200889%20-%20Prosumidores%204.0.pdf"
   },
   {
    "id": "sf-11",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Ley 14.259 (2024), arts. 1, 9, 10, 11 y 12",
+   "norma": "Ley 14.259 (sancionada 18/04/2024, promulgada por Decreto 0528 del 24/04/2024, BO 26/04/2024), arts. 1, 9, 10, 11 y 12",
    "titulo": "Adhesión a la Ley 27.424 con exenciones de Ingresos Brutos y Sellos",
    "tipo": "beneficio",
    "estado": "parcialmente vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Adhiere al régimen nacional de generación distribuida. Exime de Ingresos Brutos lo que se cobra por la energía excedente inyectada a la red y de Sellos los contratos de generación renovable, y prevé beneficios para empresas santafesinas que diseñen o instalen equipos. También exige generación renovable en los edificios públicos nuevos.",
-   "nota": "Contenido tomado de la cobertura periodística de la sanción (La Capital, abril de 2024). Falta confirmar número de ley, promulgación y reglamentación.",
-   "fuente": "https://www.lacapital.com.ar/economia/clara-garcia-con-la-ley-prosumidores-santa-fe-avanza-la-transformacion-su-matriz-energetica-n10129659.html"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adhiere a la Ley nacional 27.424 de generación distribuida. El art. 9 exime de Ingresos Brutos los ingresos por la inyección a la red de excedentes de energía; el art. 10 exime de Sellos los instrumentos que se suscriban para generar energía renovable para autoconsumo e inyección de excedentes; el art. 11 declara los beneficios nacionales compatibles y acumulables con los provinciales; y el art. 12 permite eximir, reducir o diferir Ingresos Brutos y Sellos por hasta cinco años a las empresas radicadas en Santa Fe que presten obras o servicios de diseño e instalación de equipamiento.",
+   "nota": "Leído el texto oficial en el Sistema de Información de Normativa. La ficha anterior tomaba su contenido de la cobertura periodística de la sanción y quedaba por confirmar el número de ley y la promulgación: es la Ley 14.259, sancionada el 18/04/2024, promulgada por Decreto 0528 del 24/04/2024 y publicada el 26/04/2024. Las exenciones de los arts. 9 y 10 operan por sí mismas; la del art. 12 queda sujeta a lo que establezca la reglamentación, que es lo que mantiene la ficha como parcialmente vigente. Pendiente: identificar el decreto reglamentario.",
+   "fuente": "https://www.santafe.gob.ar/normativa/item.php?id=271055&cod=d7ddc7c30b2810b4437c47df97bd990e"
   },
   {
    "id": "sf-12",
@@ -1671,8 +1671,8 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "Las tres normas de 2025 ampliaron el programa: el Decreto 0336/2025 sumó 4 MW de cupo, extendió la inscripción al 31/12/2025, incorporó a las cooperativas usuarias como Prosumidores Productivos y ratificó el incentivo de 20 $/kWh para ellos (6 $/kWh por ahorro de CO2 más 14 $/kWh por inversión en potencia renovable, sobre la energía inyectada en pequeñas demandas y sobre toda la generada en grandes demandas); el Decreto 2958/2025 agregó otros 8 MW (cupo total 16 MW); y la Resolución 1860/2025 prorrogó la vigencia hasta el 30/06/2026 o hasta agotar el cupo. El incentivo lo paga la provincia con el cargo de la Ley 12.692 durante cinco años por usuario.",
-   "nota": "Los PDF oficiales de la EPE no muestran fecha ni número en el encabezado (aparecen en el nombre del archivo). Los considerandos de la Res. 1860/2025 informan 11,07 MW de generación distribuida instalada en la provincia en 1.544 instalaciones, 46% dentro del programa, 8,2 MW en trámite y 75% de participación de productivos. 'A verificar' porque la vigencia vencía el 30/06/2026 y no se encontró la norma que la prorrogue más allá de esa fecha ni el decreto que la ficha sf-10 llama 'posterior' (es el 2958/2025).",
-   "fuente": "https://epe.santafe.gov.ar/renovables/wp-content/themes/prosumidores/documentos/2025%20-%20Res.%20N%C2%B0%201860%20-%20Ampliaci%C3%B3n%20Prosumidores%204.0.pdf"
+   "nota": "Los PDF oficiales de la EPE no muestran fecha ni número en el encabezado (aparecen en el nombre del archivo). Los considerandos de la Res. 1860/2025 informan 11,07 MW de generación distribuida instalada en la provincia en 1.544 instalaciones, 46% dentro del programa, 8,2 MW en trámite y 75% de participación de productivos. Sigue «a verificar» por la prórroga: se revisó la página oficial de descargas del programa y las únicas normas publicadas son las tres de 2025 —Decreto 0336, Decreto 2958 y Resolución 1860—, sin ninguna de 2026 que extienda la vigencia más allá del 30/06/2026. El programa, sin embargo, está operando: la EPE publica los valores de incentivo mes a mes y el último disponible es el de octubre de 2026. Queda como pendiente manual: pedir a la Secretaría de Energía la norma de prórroga, que puede existir sin estar publicada en esa página.",
+   "fuente": "https://epe.santafe.gov.ar/renovables/archivos-descargables/"
   },
   {
    "id": "sf-33",
