@@ -105,14 +105,85 @@ Sigue abierta:
   de prórroga a la Secretaría de Energía; puede existir sin estar publicada
   ahí.
 
-### Rosario y municipios
+### Rosario
 
-Sin empezar. Rosario tiene siete fichas con fuente secundaria (sf-m01 a
-sf-m07) y hay municipios santafesinos sin relevar. Fuentes a usar: el Digesto
-Municipal de Rosario y los concejos deliberantes.
+Hecho. Se consultó el buscador oficial de normativa de la Municipalidad
+(`rosario.gob.ar/normativa`), que está al día: contiene ordenanzas sancionadas
+hasta noviembre de 2026.
 
-Municipios santafesinos ya relevados: Esperanza, Pérez, Rafaela, Rosario, San
-Lorenzo, Santa Fe, Santo Tomé, Sunchales y Venado Tuerto.
+- ~~**sf-17**, «tasa de antenas» citada como Ordenanza 9.506/2015, sin
+  fuente.~~ Era un error de cita: esa ordenanza es «Precios básicos de la
+  tierra». El régimen de antenas era la Ordenanza 8.367/2008, derogada por la
+  **10.741/2024**, que es la vigente.
+- ~~**sf-m01**: año de la Ordenanza 8.784.~~ Es **2011**. Vigente.
+- ~~**sf-m02**: Ordenanza 9.237/2014.~~ Número, año y asunto correctos.
+- ~~**sf-m03**: año de la Ordenanza 8.335 «Basura Cero».~~ Es **2008**.
+  Vigente, y relacionada con las Ordenanzas 10.277/2021, 10.355/2022 y
+  10.526/2023.
+- ~~**sf-m05**: número de la ordenanza del Presupuesto Participativo.~~ Es la
+  **7.326/2002**. Vigente, modificada tres veces y suspendida durante 2020.
+
+Siguen abiertas:
+
+- **sf-m06**, la ordenanza de arbolado que la prensa ubicó en diciembre de
+  2025: **no está en el digesto**, y no es un retraso de carga. Las
+  sancionadas ese mes son las 10.882 a 10.891 y ninguna es de la materia.
+  **Pendiente manual**: consultarlo en el Concejo Municipal.
+- **sf-m04**, el canje de reciclables: no se localizó ordenanza. Puede
+  apoyarse en la de Basura Cero.
+- **El articulado de todas ellas.** Las normas de Rosario están publicadas
+  como imagen escaneada: lo verificado es el registro oficial —número, año,
+  asunto, fechas, estado y relaciones—, no el texto de los artículos. Para
+  sf-m03 queda confirmar que los arts. 29 y 30 son los de compras públicas, y
+  para sf-17 el artículo del Código Tributario que fija la tasa.
+
+### Rafaela
+
+- ~~**sf-m17**: «Ordenanzas 4.449 y 4.847 (años a confirmar)».~~ Leída la
+  Ordenanza 4.757 en el sitio del Concejo Municipal, que reconstruye la
+  cadena: la 4.449 autorizó el aporte de fortalecimiento institucional a las
+  cooperativas del Relleno Sanitario, la **4.620 del 18/10/2013** modificó los
+  montos y la **4.757 del 03/09/2015** los redefinió. Los considerandos
+  cuantifican el servicio en unas 120 toneladas mensuales que no ingresan a la
+  celda. El año de la 4.449 queda acotado a antes de octubre de 2013.
+
+Sigue abierto:
+
+- El Instituto para el Desarrollo Sustentable publica una lista de 16
+  ordenanzas ambientales y **9 no están en el relevamiento**: 2.992 (Crecer
+  Juntos), 3.243 (condiciones de empresas), 4.392 (creación del Arboretum),
+  4.433 (monumento al suelo), 4.439 (reglamentación de aceite vegetal usado),
+  4.452 y 4.467 (parque tecnológico), 5.057 (estacionamientos de bicicletas) y
+  5.096 (bicicletas eléctricas). No se agregaron como fichas porque sólo se
+  conoce su título: habría que leerlas para saber si tienen contenido fiscal y
+  de qué tipo. **Pendiente manual**: el servidor del IDSR responde con una
+  pantalla de verificación antibot y no permite descargar los PDF.
+
+### Municipios y comunas sin relevar
+
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre nueve:
+Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa Fe, Santo Tomé,
+Sunchales y Venado Tuerto.
+
+**Villa Gobernador Gálvez** es el primer candidato y quedó a medias: su
+Ordenanza Tributaria 3.209/2025 está publicada como PDF oficial en
+`vggmunicipalidad.gov.ar`, pero son 36 páginas escaneadas sin texto
+extraíble. **Pendiente manual**: leerla con OCR o pedir la versión digital.
+
+Otros candidatos por tamaño, todos con concejo deliberante propio:
+Reconquista, Funes, Granadero Baigorria, Casilda, Cañada de Gómez, Firmat,
+Rufino, San Jorge, Las Parejas, Arroyo Seco.
+
+### Programas municipales sin norma identificada
+
+Cinco fichas describen programas que funcionan pero a los que no se les
+encontró ordenanza: sf-m19 (San Lorenzo, «Tu casa, 2 árboles»), sf-m20 (Santo
+Tomé, Eco Canje), sf-m21 (Esperanza, Plan de Acción Climática), sf-m22 (Pérez,
+Fondo de Juventudes y Acción Climática) y sf-m23 (Sunchales, EcoEstación
+Reaquila). Conviene decidir una regla: si tras buscar en el digesto respectivo
+no aparece norma, la ficha debería decir «sin norma identificada» en lugar de
+quedar «a verificar» indefinidamente, que sugiere que falta trabajo cuando lo
+que falta puede ser la norma misma.
 
 ### Otros de Santa Fe
 
