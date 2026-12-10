@@ -247,17 +247,73 @@ reflejar sólo cuánto se buscó en cada provincia.
 
 ## Fuentes caídas
 
-Se verificaron las 58 fuentes de las fichas de Santa Fe. Seis no responden:
+Chequeo completo de las 371 fichas, 09/12/2026. Son 312 URL distintas —varias
+fichas comparten fuente—. Método: `HEAD` y, si el servidor lo rechaza, `GET`
+del primer bloque, siguiendo redirecciones.
 
-| Ficha | Código | Qué pasa |
+**Resultado: 331 fichas con fuente que responde y 40 con problema.** De esas
+40 se repararon 12 y quedan 28, el 7,5 % del relevamiento.
+
+### Reparado: las doce fichas de Buenos Aires
+
+Dos causas distintas, un mismo arreglo.
+
+- **Siete fichas** (buen-07, 11, 13, 14, 15, 16, 17) citaban
+  `intranet.hcdiputados-ba.gov.ar`. Ese host **ya no existe**: no resuelve ni
+  desde esta red ni desde una externa. El nombre lo anticipaba.
+- **Cinco fichas** (buen-01, 05, 06, 12 y m08) usaban enlaces cortos del tipo
+  `normas.gba.gob.ar/documentos/<hash>.html`, que caducaron. El mismo sitio
+  sirve las normas en `/ar-b/ley/<año>/<número>/<id>`, que sí es estable: hay
+  tres fichas que ya lo usaban y responden.
+
+Las doce se repusieron contra el buscador oficial de la Provincia, resolviendo
+cada ley por número, y se verificó que las nuevas URL devuelvan 200. Cada
+ficha dice en su nota qué fuente tenía y por qué se cambió.
+
+Un detalle anotado al pasar: el sitio oficial archiva la **Ley 14.888 bajo el
+año 2017**, mientras las fichas buen-06 y buen-07 la fechan en 2016. Puede ser
+sanción en un año y publicación en el otro; conviene confirmarlo.
+
+### Lo que queda, por jurisdicción
+
+| Jurisdicción | Fichas afectadas | De un total de |
 |---|---|---|
-| sf-m08 | 404 | El Concejo de Santa Fe rediseñó su sitio y la URL del PDF de la ordenanza ya no existe. **Reemplazada** por la crónica oficial de la sesión, que además aportó los porcentajes del descuento. |
-| sf-13, sf-33 | 500 | El PDF del Decreto 158/07 en `santafe.gob.ar/ms/generfe` da error de servidor en dos intentos separados. |
-| sf-30 | 404 | El PDF del Decreto 1098/2020 ya no está en la página de la EPE. |
-| sf-m04, sf-m06 | 403 | `conclusion.com.ar` bloquea el acceso automatizado. No están caídas, pero no se pueden verificar sin intervención manual. |
+| Misiones | 8 | 36 |
+| Santa Fe | 5 | 58 |
+| Córdoba | 5 | 26 |
+| Catamarca | 3 | 6 |
+| Salta | 2 | 11 |
+| CABA | 2 | 10 |
+| Buenos Aires | 1 | 44 |
+| Entre Ríos | 1 | 16 |
+| Río Negro | 1 | 18 |
 
-Conviene repetir esta verificación sobre las 371 fichas: es barata y detecta
-el deterioro de las fuentes, que en un relevamiento es inevitable.
+### Por tipo de falla
+
+- **404 (6 fichas restantes)** — el documento ya no está. Misiones es el caso
+  más concentrado: cinco fichas apuntan a
+  `digestomisiones.gob.ar/uploads/documentos/leyes/LEY XVI - N 60.pdf` y
+  similares. El digesto se rehízo como aplicación JavaScript y las rutas de
+  los PDF individuales cambiaron; se probaron seis variantes de ruta y ninguna
+  responde. Las fichas que sí funcionan de Misiones apuntan a compendios, no a
+  leyes sueltas. **Pendiente manual**: entrar al buscador del digesto y
+  recuperar la dirección de cada ley.
+- **403 (9 fichas)** — el servidor responde pero bloquea el acceso
+  automatizado: `cordoba.gob.ar` (3), `digesto.catamarca.gob.ar` (3),
+  `rest.hcdn.gob.ar` y `conclusion.com.ar` (2). **No están caídas**: hay que
+  verificarlas a mano desde un navegador.
+- **000 (2 fichas)** — no resuelven: `ministeriodeserviciospublicos.cba.gov.ar`
+  y `www2.cedom.gob.ar` (el digesto de la Legislatura porteña).
+- **500 (2 fichas)** — `santafe.gob.ar/ms/generfe`, el PDF del Decreto 158/07,
+  da error de servidor en intentos separados.
+- **522 (1)** y **400 (1)** — Gualeguaychú y un CDN de La Voz.
+
+### Cómo repetirlo
+
+El script está en el historial de esta rama. Lo que conviene institucionalizar
+no es el script sino la frecuencia: una corrida por semestre alcanza para
+detectar migraciones de sitio como las dos de esta tanda, que entre las dos
+afectaban a doce fichas sin que nada lo avisara.
 
 ---
 

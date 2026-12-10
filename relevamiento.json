@@ -791,8 +791,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Régimen provincial de residuos especiales que obliga a generadores, transportistas y operadores a pagar una tasa anual; el Decreto 806/97 (art. 4) la calcula por fórmula según tamaño del establecimiento, complejidad ambiental y masa de residuos, con un componente variable por inspección. Lo recaudado ingresa a la autoridad ambiental de aplicación.",
-   "nota": "Promulgada 28/11/1995, BO 13/12/1995. Los términos de la fórmula (To, UR, Ftr) fueron actualizados por Res. 1/2026 del Ministerio de Ambiente (BO 05/01/2026), que dejó sin efecto la Res. 11/2025; según Beccar Varela implica un aumento de ~150% respecto de 2025. Ficha de la Res. 1/2026: https://normas.gba.gob.ar/ar-b/resolucion/2026/1/557654 la actualización de los términos To, UR y Ftr de la fórmula (Decreto 806/97, art. 5, modif. Decreto 650/11) se repite cada año: Res. OPDS 511/2018, Res. OPDS 35/2021, resolución del Ministerio de Ambiente de 2022, Res. 10/2023, resolución de 2024, Res. 11/2025 y Res. 1/2026 (BO 05/01/2026). Además, una resolución OPDS de 2021 (EX-2021-21057162-GDEBA-DGAOPDS) dispuso que los términos AT, To, UR y Ftr se actualicen cada 1 de enero y que, si no se dicta el acto, se ajusten automáticamente por la variación interanual del IPC provincial (IPEC), con publicación en la web del organismo.",
-   "fuente": "https://normas.gba.gob.ar/documentos/VmeEKaUd.pdf"
+   "nota": "Promulgada 28/11/1995, BO 13/12/1995. Los términos de la fórmula (To, UR, Ftr) fueron actualizados por Res. 1/2026 del Ministerio de Ambiente (BO 05/01/2026), que dejó sin efecto la Res. 11/2025; según Beccar Varela implica un aumento de ~150% respecto de 2025. Ficha de la Res. 1/2026: https://normas.gba.gob.ar/ar-b/resolucion/2026/1/557654 la actualización de los términos To, UR y Ftr de la fórmula (Decreto 806/97, art. 5, modif. Decreto 650/11) se repite cada año: Res. OPDS 511/2018, Res. OPDS 35/2021, resolución del Ministerio de Ambiente de 2022, Res. 10/2023, resolución de 2024, Res. 11/2025 y Res. 1/2026 (BO 05/01/2026). Además, una resolución OPDS de 2021 (EX-2021-21057162-GDEBA-DGAOPDS) dispuso que los términos AT, To, UR y Ftr se actualicen cada 1 de enero y que, si no se dicta el acto, se ajusten automáticamente por la variación interanual del IPC provincial (IPEC), con publicación en la web del organismo. FUENTE REPUESTA el 09/12/2026: la anterior (https://normas.gba.gob.ar/documentos/VmeEKaUd.pdf) no responde —enlace corto /documentos/ caducado—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/1995/11720/5120"
   },
   {
    "id": "buen-02",
@@ -2107,8 +2107,8 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "Fondo provincial destinado a financiar investigación, desarrollo, asistencia técnica y proyectos de producción de biocombustibles. Según el texto actualizado de la ley se integra con partidas presupuestarias, reintegros, donaciones y fondos de origen internacional.",
-   "nota": "No se encontró evidencia de reglamentación ni de partidas asignadas. El art. 9 original (que creaba el fondo) fue observado por el Decreto 2189/2007 y el fondo se reincorporó por la Ley 13.843 (año no verificado, probablemente 2008). Comparte la incertidumbre de la ley madre por la derogación de la Ley nacional 26.093.",
-   "fuente": "https://normas.gba.gob.ar/documentos/VrAXquOB.html"
+   "nota": "No se encontró evidencia de reglamentación ni de partidas asignadas. El art. 9 original (que creaba el fondo) fue observado por el Decreto 2189/2007 y el fondo se reincorporó por la Ley 13.843 (año no verificado, probablemente 2008). Comparte la incertidumbre de la ley madre por la derogación de la Ley nacional 26.093. FUENTE REPUESTA el 09/12/2026: la anterior (https://normas.gba.gob.ar/documentos/VrAXquOB.html) no responde —enlace corto /documentos/ caducado—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2007/13719/3144"
   },
   {
    "id": "buen-06",
@@ -2120,8 +2120,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "La ley de ordenamiento territorial de bosques nativos crea un fondo en cuenta única administrada por la autoridad de aplicación, que recibe las partidas nacionales de la Ley 26.331, partidas del presupuesto provincial, préstamos o subsidios de organismos nacionales e internacionales, donaciones y remanentes de ejercicios anteriores. El 70% se destina a compensar, como aporte no reintegrable por hectárea y por año, a los titulares que conservan bosque nativo según su categoría; el 30% queda para la autoridad de aplicación (red de monitoreo, sistemas de información y asistencia técnica y financiera a pequeños productores y comunidades indígenas o campesinas). Antes de pagar, la autoridad debe verificar que se mantengan las superficies y categorías declaradas.",
-   "nota": "Sancionada el 21/12/2016 (promulgación y BO no leídos). Texto sistematizado de la Legislatura al 10/12/2018 con modificaciones de la Ley 15.078: https://intranet.hcdiputados-ba.gov.ar/refleg/sw14888.pdf . La ley no prevé exenciones impositivas para quien conserva bosque: la herramienta es la compensación. En la práctica depende de las transferencias nacionales, hoy muy por debajo del piso legal (ver ficha nac-03). No se relevó la distribución reciente de fondos a la provincia.",
-   "fuente": "https://normas.gba.gob.ar/documentos/0n6KPSM0.html"
+   "nota": "Sancionada el 21/12/2016 (promulgación y BO no leídos). Texto sistematizado de la Legislatura al 10/12/2018 con modificaciones de la Ley 15.078: https://intranet.hcdiputados-ba.gov.ar/refleg/sw14888.pdf . La ley no prevé exenciones impositivas para quien conserva bosque: la herramienta es la compensación. En la práctica depende de las transferencias nacionales, hoy muy por debajo del piso legal (ver ficha nac-03). No se relevó la distribución reciente de fondos a la provincia. FUENTE REPUESTA el 09/12/2026: la anterior (https://normas.gba.gob.ar/documentos/0n6KPSM0.html) no responde —enlace corto /documentos/ caducado—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2017/14888/2529"
   },
   {
    "id": "buen-07",
@@ -2133,8 +2133,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Quien presenta un estudio de impacto ambiental exigido por la ley de bosques nativos (desmontes o cambio de uso del suelo) paga una tasa especial de evaluación, y los profesionales pagan otra por inscribirse o renovar su inscripción en el registro. Los montos los fija cada año la Ley Impositiva: para 2026 la evaluación de EIA por cambio de uso del suelo sigue el mismo esquema que la Ley 11.723 (mínimo de 1.484,90 UT para inversiones de hasta 20.000 UT, más 5 por mil sobre el excedente, con tope de cien veces el mínimo; UT 2026 = $275). Desde la Ley 15.078 lo recaudado va a Rentas Generales, sin afectación al fondo de bosques.",
-   "nota": "Los valores 2026 se leyeron en la transcripción de la Ley 15.558 publicada por leyes-ar.com (https://leyes-ar.com/ley_impositiva_para_el_ejercicio_fiscal_2026_buenos_aires/66.htm); cotejar con el BO. Antes de la Ley 15.078 (2018) el destino de estas tasas no era Rentas Generales, lo que marca un retroceso en la afectación ambiental de la recaudación.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw14888.pdf"
+   "nota": "Los valores 2026 se leyeron en la transcripción de la Ley 15.558 publicada por leyes-ar.com (https://leyes-ar.com/ley_impositiva_para_el_ejercicio_fiscal_2026_buenos_aires/66.htm); cotejar con el BO. Antes de la Ley 15.078 (2018) el destino de estas tasas no era Rentas Generales, lo que marca un retroceso en la afectación ambiental de la recaudación. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw14888.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2017/14888/2529"
   },
   {
    "id": "buen-08",
@@ -2185,8 +2185,8 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "El Programa Especial para la Preservación y Optimización de la Calidad Ambiental del Polo Petroquímico y el Área Portuaria de Bahía Blanca se financia con el 50% de la tasa del art. 25 de la Ley 11.459 que recauda la autoridad ambiental provincial respecto de las industrias alcanzadas, más adecuaciones presupuestarias. Además faculta a la Municipalidad de Bahía Blanca a cobrar una tasa retributiva por los servicios de control y monitoreo de emisiones y efluentes, que ejecuta el Comité Técnico Ejecutivo.",
-   "nota": "El art. 3 fue observado por el Decreto de promulgación 3.624/2000. El texto sistematizado leído está actualizado al 07/01/2011 (modificación por Ley 14.230 sobre fiscalización de efluentes); no se revisaron cambios posteriores, ni la ordenanza fiscal de Bahía Blanca que instrumenta la tasa municipal, ni la ejecución efectiva de la afectación del 50%.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw12530.pdf"
+   "nota": "El art. 3 fue observado por el Decreto de promulgación 3.624/2000. El texto sistematizado leído está actualizado al 07/01/2011 (modificación por Ley 14.230 sobre fiscalización de efluentes); no se revisaron cambios posteriores, ni la ordenanza fiscal de Bahía Blanca que instrumenta la tasa municipal, ni la ejecución efectiva de la afectación del 50%. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw12530.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2000/12530/4331"
   },
   {
    "id": "buen-12",
@@ -2198,8 +2198,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Fondo provincial que se integra con los impuestos recaudados por los municipios como agentes de recaudación, el 5% de la recaudación del Impuesto Inmobiliario Rural (art. 7, que modifica la Ley 13.010), la coparticipación que se le asigne cada año y el 6% del beneficio bruto de los juegos de azar (art. 8, que modifica la Ley 11.536). Se reparte entre los municipios: 80% para asistencia social según un índice de vulnerabilidad y 20% para tratamiento y disposición final de residuos en proporción a la población, con una masa especial para los municipios del área CEAMSE (Decreto-Ley 9.111/78). Los coeficientes los fija cada año el Ministerio de Economía por resolución.",
-   "nota": "Es una transferencia a municipios con criterio ambiental (residuos), no un fondo ambiental puro. Reglamentado por Decreto 1966/2006 (BO 25.487, 05/09/2006) https://normas.gba.gob.ar/ar-b/decreto/2006/1966/42130 ; coeficientes por Res. ME 609/2010 y 542/2011 (https://normas.gba.gob.ar/documentos/0YWNmGcd.html). El año de sanción se infiere del Decreto 609/2004 que la reglamentó; confirmar. La consigna del relevamiento la citaba como Ley 13.863: el número correcto es 13.163. No se relevaron los montos distribuidos en 2024-2026.",
-   "fuente": "https://normas.gba.gob.ar/documentos/VNRNbtMV.html"
+   "nota": "Es una transferencia a municipios con criterio ambiental (residuos), no un fondo ambiental puro. Reglamentado por Decreto 1966/2006 (BO 25.487, 05/09/2006) https://normas.gba.gob.ar/ar-b/decreto/2006/1966/42130 ; coeficientes por Res. ME 609/2010 y 542/2011 (https://normas.gba.gob.ar/documentos/0YWNmGcd.html). El año de sanción se infiere del Decreto 609/2004 que la reglamentó; confirmar. La consigna del relevamiento la citaba como Ley 13.863: el número correcto es 13.163. No se relevaron los montos distribuidos en 2024-2026. FUENTE REPUESTA el 09/12/2026: la anterior (https://normas.gba.gob.ar/documentos/VNRNbtMV.html) no responde —enlace corto /documentos/ caducado—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2004/13163/3704"
   },
   {
    "id": "buen-13",
@@ -2211,8 +2211,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Concesionarios y permisionarios de usos del agua pública pagan un canon que el Poder Ejecutivo fija por región y categoría de uso, considerando prioridad, disponibilidad y calidad del recurso; quien usa el agua como materia prima única o principal (aguas minerales, gaseosas) paga un gravamen adicional, y quien demuestra menor consumo por reúso o red dual puede obtener una reducción del canon. Los usuarios pagan además tasas retributivas, tasas especiales y contribuciones de mejoras destinadas a sostener a la Autoridad del Agua y a financiar obras y servicios hidráulicos, con afectación específica a esos fines. La falta de pago del canon por tres años permite declarar la caducidad de la concesión.",
-   "nota": "Texto sistematizado de la Legislatura (sin fechas de sanción ni BO; el año 1999 se toma de la numeración y debe confirmarse). Los valores vigentes del canon y de las tasas de la Autoridad del Agua (ADA) surgen de resoluciones y de la Ley Impositiva que no pudieron revisarse (en la Ley 15.558 no se ubicó el artículo de tasas de la ADA entre los arts. 53 a 67 revisados). El código no crea un fondo con nombre propio. La reducción por reúso (art. 71) es el componente con finalidad ambiental más clara.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw12257.pdf"
+   "nota": "Texto sistematizado de la Legislatura (sin fechas de sanción ni BO; el año 1999 se toma de la numeración y debe confirmarse). Los valores vigentes del canon y de las tasas de la Autoridad del Agua (ADA) surgen de resoluciones y de la Ley Impositiva que no pudieron revisarse (en la Ley 15.558 no se ubicó el artículo de tasas de la ADA entre los arts. 53 a 67 revisados). El código no crea un fondo con nombre propio. La reducción por reúso (art. 71) es el componente con finalidad ambiental más clara. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw12257.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/1999/12257/4574"
   },
   {
    "id": "buen-14",
@@ -2224,8 +2224,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "Los propietarios de inmuebles declarados reserva natural privada pueden obtener la exención o la reducción del Impuesto Inmobiliario mientras dure la declaración, y el Gobierno provincial puede otorgarles ayuda económica para mantener, acondicionar y refaccionar el lugar. La ley invita a los municipios a eximir o reducir sus tasas y contribuciones sobre esos inmuebles.",
-   "nota": "Año de sanción tomado de la numeración (1990); el texto leído está actualizado al 10/12/2018. No se verificó cómo se instrumenta la exención ante ARBA (no aparece como inciso propio en el art. 177 del Código Fiscal) ni cuántas reservas privadas la usan. La autoridad de aplicación es el ex OPDS, hoy Ministerio de Ambiente.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw10907.pdf"
+   "nota": "Año de sanción tomado de la numeración (1990); el texto leído está actualizado al 10/12/2018. No se verificó cómo se instrumenta la exención ante ARBA (no aparece como inciso propio en el art. 177 del Código Fiscal) ni cuántas reservas privadas la usan. La autoridad de aplicación es el ex OPDS, hoy Ministerio de Ambiente. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw10907.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/1990/10907/5918"
   },
   {
    "id": "buen-15",
@@ -2237,8 +2237,8 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "La ley crea un fondo destinado al mantenimiento de las áreas protegidas, la impresión de guías, la compra de bienes y la investigación. Sin embargo, el art. 26 manda que los ingresos por concesiones de servicios, derechos de entrada e infracciones vayan a Rentas Generales, por lo que el fondo carece de recursos propios afectados.",
-   "nota": "No se encontró evidencia de funcionamiento del fondo ni partidas identificadas. En 2022 el Ministerio de Ambiente aprobó un Programa de Fortalecimiento del Sistema de Áreas Naturales Protegidas (Res. 110/2022) financiado con créditos presupuestarios y el proyecto PNUD ARG/22/008 (ver ficha del Decreto 1576/2022).",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw10907.pdf"
+   "nota": "No se encontró evidencia de funcionamiento del fondo ni partidas identificadas. En 2022 el Ministerio de Ambiente aprobó un Programa de Fortalecimiento del Sistema de Áreas Naturales Protegidas (Res. 110/2022) financiado con créditos presupuestarios y el proyecto PNUD ARG/22/008 (ver ficha del Decreto 1576/2022). FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw10907.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/1990/10907/5918"
   },
   {
    "id": "buen-16",
@@ -2250,8 +2250,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "La ley de gestión integral de residuos sólidos urbanos manda a la autoridad ambiental promover planes de incentivos con exención o disminución de tasas, impuestos y gravámenes para emprendimientos de nuevas tecnologías de tratamiento y recuperación y para la comunidad adyacente afectada, gestionar financiamiento para los municipios y líneas de crédito nacionales e internacionales. Prevé compensaciones a las jurisdicciones que reciben residuos en polos ambientales provinciales, con participación del municipio, y prohíbe gravámenes municipales especiales sobre esa actividad. Las multas y las sumas por reparación ambiental van a Rentas Generales.",
-   "nota": "Texto sistematizado al 10/12/2018. No se identificó norma tributaria que haya puesto en marcha los incentivos del art. 5 inc. 14, ni montos de compensación a municipios receptores. El canal concreto de dinero para residuos es el 20% del fondo de la Ley 13.163 (ver ficha). El programa Mi Provincia Recicla (Res. MA 112/2022) se financió con créditos presupuestarios 2022 según el Decreto 1576/2022.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw13592.pdf"
+   "nota": "Texto sistematizado al 10/12/2018. No se identificó norma tributaria que haya puesto en marcha los incentivos del art. 5 inc. 14, ni montos de compensación a municipios receptores. El canal concreto de dinero para residuos es el 20% del fondo de la Ley 13.163 (ver ficha). El programa Mi Provincia Recicla (Res. MA 112/2022) se financió con créditos presupuestarios 2022 según el Decreto 1576/2022. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw13592.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2006/13592/3282"
   },
   {
    "id": "buen-17",
@@ -2263,8 +2263,8 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "La ley general del ambiente bonaerense no crea un fondo ambiental. Ordena al Ejecutivo priorizar en sus políticas de crédito, desarrollo industrial, agropecuario y fiscal las actividades de investigación, producción e instalación de tecnologías ambientales, prevé un tratamiento impositivo diferenciado como principio para el recurso suelo y regímenes especiales para forestación y control integrado de plagas. Desde 2018 dispone que las multas, tasas y aranceles que correspondan a la provincia ingresen a Rentas Generales.",
-   "nota": "Texto sistematizado al 10/12/2018 con modificaciones de las Leyes 13.516 y 15.078. La tasa de evaluación de impacto ambiental de esta ley no está en su texto sino en la Ley Impositiva (art. 66 de la Ley 15.558 para 2026). Se incluye como marco porque el art. 70 bis define el destino de la recaudación ambiental y porque los arts. 32 y 45 mandan instrumentos fiscales que nunca se dictaron de forma específica.",
-   "fuente": "https://intranet.hcdiputados-ba.gov.ar/refleg/sw11723.pdf"
+   "nota": "Texto sistematizado al 10/12/2018 con modificaciones de las Leyes 13.516 y 15.078. La tasa de evaluación de impacto ambiental de esta ley no está en su texto sino en la Ley Impositiva (art. 66 de la Ley 15.558 para 2026). Se incluye como marco porque el art. 70 bis define el destino de la recaudación ambiental y porque los arts. 32 y 45 mandan instrumentos fiscales que nunca se dictaron de forma específica. FUENTE REPUESTA el 09/12/2026: la anterior (https://intranet.hcdiputados-ba.gov.ar/refleg/sw11723.pdf) no responde —host intranet.hcdiputados-ba.gov.ar dado de baja—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/1995/11723/5117"
   },
   {
    "id": "buen-18",
@@ -4108,8 +4108,8 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "La ley provincial creó un programa especial de preservación de la calidad ambiental en el polo petroquímico y el área portuaria de Bahía Blanca, ejecutado por un Comité Técnico Ejecutivo con asiento en el municipio, que controla a las industrias de tercera categoría. El art. 13 faculta a la Municipalidad a crear una tasa retributiva de los servicios de control y monitoreo a cargo de esas industrias, y el art. 14 afecta al programa el 50% de la tasa provincial del art. 25 de la Ley 11.459 que paguen esas empresas. El CTE sigue funcionando y publica mediciones en una plataforma municipal.",
-   "nota": "Se leyó el texto actualizado de la Ley 12.530 (el Decreto 3624/2000 vetó el art. 3). No se pudo identificar la ordenanza municipal que creó la tasa ni su título en la Ordenanza Fiscal 2026 (texto accesible truncado en el art. 111) ni su monto en la impositiva. La página oficial del CTE (bahia.gob.ar/cte) confirma su existencia pero no su financiamiento. Instrumento de nivel mixto: la habilitación es provincial y el cobro es municipal.",
-   "fuente": "https://normas.gba.gob.ar/documentos/0X84EUa0.html",
+   "nota": "Se leyó el texto actualizado de la Ley 12.530 (el Decreto 3624/2000 vetó el art. 3). No se pudo identificar la ordenanza municipal que creó la tasa ni su título en la Ordenanza Fiscal 2026 (texto accesible truncado en el art. 111) ni su monto en la impositiva. La página oficial del CTE (bahia.gob.ar/cte) confirma su existencia pero no su financiamiento. Instrumento de nivel mixto: la habilitación es provincial y el cobro es municipal. FUENTE REPUESTA el 09/12/2026: la anterior (https://normas.gba.gob.ar/documentos/0X84EUa0.html) no responde —enlace corto /documentos/ caducado—. Se reemplazó por la ficha de la norma en el sistema oficial de normativa de la Provincia de Buenos Aires, verificada con código 200.",
+   "fuente": "https://normas.gba.gob.ar/ar-b/ley/2000/12530/4331",
    "lat": -38.7183,
    "lng": -62.2663
   },
