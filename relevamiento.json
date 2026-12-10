@@ -1544,7 +1544,7 @@
    "estado": "sin reglamentar",
    "verificacion": "fuente oficial",
    "descripcion": "La Ley del Árbol obliga a forestar un porcentaje de los predios rurales y premia a quien cumple antes del plazo o supera la superficie exigida con una reducción de hasta el 15% del Impuesto Inmobiliario por un año (cupo fiscal inicial de $5.000.000, luego fijado por cada presupuesto). El art. 25 agrega, para predios que conservan vegetación leñosa espontánea, forestan cabeceras de cuenca o zonas inundables o se conectan a corredores biológicos con especies nativas, una reducción de hasta el 5% del Inmobiliario Rural mientras se mantenga la condición, subsidios para planes de arbolado y acceso preferente a crédito con tasa bonificada (cupo inicial de $2.500.000). Ninguna de las dos bonificaciones afecta la coparticipación a municipios y comunas.",
-   "nota": "Sancionada el 29/11/2018, promulgada el 07/01/2019 y publicada el 16/01/2019. El Decreto 3674/2019 (14/11/2019) deja el art. 24 'sin reglamentar' y remite el art. 25 a una resolución conjunta de Ambiente y Economía que no se localizó. Los presupuestos 2025 y 2026 no incluyen un cupo para estas bonificaciones y el Anexo I de gastos tributarios 2025 no las menciona, lo que sugiere que no se aplican. Incompatibles con la Ley 10.552 y con la exención del art. 166 inc. i) del Código Fiscal (art. 31).",
+   "nota": "Sancionada el 29/11/2018, promulgada el 07/01/2019 y publicada el 16/01/2019. El Decreto 3674/2019 (14/11/2019) deja el art. 24 «sin reglamentar» y remite el art. 25 a una resolución conjunta de Ambiente y Economía que no se localizó. Verificado contra el texto sancionado del Presupuesto 2026 (Ley 14.424, 327 páginas, con texto extraíble en todas): la Ley 13.836 no se menciona ni una vez, de modo que las bonificaciones no tienen cupo fiscal asignado. Lo que antes era una inferencia —«sugiere que no se aplican»— ahora está comprobado por búsqueda en el texto completo. El Anexo I de gastos tributarios 2025 tampoco las menciona.",
    "fuente": "https://www.santafe.gob.ar/index.php/web/content/download/252277/1326746/file/Ley%2013836.pdf"
   },
   {
@@ -1557,7 +1557,7 @@
    "estado": "sin reglamentar",
    "verificacion": "fuente oficial",
    "descripcion": "Fondo con el que la autoridad de aplicación (hoy el Ministerio de Ambiente y Cambio Climático) financia la Ley del Árbol. Se integra con partidas presupuestarias anuales, el producido de las multas de la ley (que remiten al régimen de la Ley 11.717), donaciones, herencias y aportes nacionales o internacionales. La ley también prevé gasto en especie: entrega gratuita de árboles a los predios rurales más chicos (categorías 4 y 5) y precio bonificado en los viveros provinciales.",
-   "nota": "El art. 39 figura 'sin reglamentar' en el Decreto 3674/2019; solo el art. 16 asigna parte del fondo a la red provincial de viveros. No se identificó una partida con ese nombre en los presupuestos 2025 y 2026 ni información sobre montos ejecutados. La Res. 272/2025 del Ministerio de Ambiente fija la fórmula de reposición de arbolado público (compensación en ejemplares, no en dinero).",
+   "nota": "El art. 39 figura «sin reglamentar» en el Decreto 3674/2019; sólo el art. 16 asigna parte del fondo a la red provincial de viveros. Verificado contra el texto sancionado del Presupuesto 2026 (Ley 14.424, 327 páginas, con texto extraíble en todas): no aparece ninguna mención de la Ley 13.836 ni del Fondo Santafesino de Arbolado, así que el fondo no recibe asignación presupuestaria. La Res. 272/2025 del Ministerio de Ambiente fija la fórmula de reposición de arbolado público, que compensa en ejemplares y no en dinero.",
    "fuente": "https://www.santafe.gov.ar/index.php/web/content/download/257905/1358292/file/D0367419.pdf"
   },
   {
@@ -1580,10 +1580,10 @@
    "norma": "Ley 11.111 (1993), arts. 3, 7, 8 y 13",
    "titulo": "Plan Forestal Santafesino y Fondo Forestal",
    "tipo": "gasto",
-   "estado": "a verificar",
+   "estado": "sin reglamentar",
    "verificacion": "fuente oficial",
    "descripcion": "Programa de 50 años que bonifica los costos netos de forestación y manejo en tierras de aptitud forestal, pagando durante diez años desde la primera plantación una bonificación ligada a la tasa Prime, con el Banco de Santa Fe como agente de pago. Se financia con el Fondo Forestal, cuenta especial que recibe la contribución del presupuesto provincial, las multas, préstamos y donaciones; el 95% se destina a bonificaciones y el 5% a control. Las multas van de un décimo a cincuenta veces la inversión forestal.",
-   "nota": "Sancionada el 30/11/1993 y promulgada por Decreto 3854/93. Las metas de superficie y el programa original llegaban hasta la campaña 2003/04, aunque el plan dura 50 años; no se encontró constancia de que el fondo siga pagando bonificaciones ni partida en los presupuestos recientes. Su finalidad es forestal-productiva, superpuesta hoy con el régimen nacional de la Ley 25.080/27.487.",
+   "nota": "Sancionada el 30/11/1993 y promulgada por Decreto 3854/93. Las metas de superficie y el programa original llegaban hasta la campaña 2003/04, aunque el plan dura 50 años. Verificado contra el texto sancionado del Presupuesto 2026 (Ley 14.424, 327 páginas, con texto extraíble en todas): no aparece ninguna mención de la Ley 11.111, del Plan Forestal ni del Fondo Forestal, así que el fondo no recibe asignación. Su finalidad es forestal-productiva y hoy se superpone con el régimen nacional de las Leyes 25.080 y 27.487. Pendiente: el texto oficial de la ley, que no se consiguió —el Sistema de Información de Normativa no la devuelve y las únicas referencias halladas son secundarias—, para precisar qué disponen los arts. 3, 7, 8 y 13.",
    "fuente": "https://www.santafe.gov.ar/index.php/web/content/download/9774/51617/file/Descargar%20Documento.pdf"
   },
   {
@@ -1833,14 +1833,14 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Santa Fe",
-   "norma": "Ordenanza N° 12.448 (2017)",
+   "norma": "Ordenanza N° 12.448, sancionada el 07/12/2017; incorpora las terrazas verdes a la Ordenanza 7.279 (Reglamento de Edificaciones Privadas)",
    "titulo": "Terrazas verdes: descuento en la Tasa General de Inmuebles y premio urbanístico",
    "tipo": "beneficio",
-   "estado": "a verificar",
+   "estado": "vigente",
    "verificacion": "fuente oficial",
-   "descripcion": "Fomenta las terrazas verdes o cubiertas naturadas con un descuento en la Tasa General de Inmuebles del 10% para construcciones nuevas y del 15% para edificios preexistentes que las incorporen (en propiedad horizontal alcanza a todos los copropietarios), más un aumento del FOT de hasta 4% (terrazas intensivas) o 2% (extensivas) y la posibilidad de compensar el factor de impermeabilización del suelo. Exige inscripción en el Registro de Techos Verdes, certificado de aptitud estructural y una declaración jurada anual firmada por profesional; si se retira la terraza se pierde el beneficio, se paga la diferencia tributaria y una multa del 50% de lo bonificado. Es obligatoria en edificios públicos de 600 m² o más cuando las condiciones edilicias lo permitan.",
-   "nota": "Sancionada el 7/12/2017. No se pudo confirmar en el texto OCR de la Ordenanza Tributaria 13.007 (2025) ni en la 13.095 (2026, PDF escaneado sin texto) que la bonificación siga incorporada al articulado de la TGI, ni cuántos inmuebles la usan. Autoridad de aplicación: Secretaría de Planeamiento y Dirección de Edificaciones Privadas; prevé un concurso anual de techos verdes.",
-   "fuente": "https://www.concejosantafe.gov.ar/wp-content/uploads/Ordenanza/Ordenanza_12448.pdf",
+   "descripcion": "La ciudad de Santa Fe fomenta las terrazas verdes o cubiertas naturadas con un descuento en la Tasa General de Inmuebles: 10% para las construcciones nuevas que incorporen el sistema y 15% para las edificaciones preexistentes que lo añadan. La ordenanza las define, las clasifica en intensivas y extensivas según el espesor del sustrato y las condiciones constructivas, pone el mantenimiento a cargo del propietario —o del consorcio en propiedad horizontal—, exige un certificado de aptitud estructural y crea un Registro de Techos Verdes en la Dirección de Edificaciones Privadas.",
+   "nota": "Los porcentajes del descuento —10% en obra nueva y 15% en preexistentes— quedaron confirmados contra la crónica oficial del Concejo Municipal de la sesión del 07/12/2017, que cita el texto votado. CORRECCIÓN DE FUENTE: la URL que traía la ficha (concejosantafe.gov.ar/wp-content/uploads/Ordenanza/Ordenanza_12448.pdf) devuelve 404 tras el rediseño del sitio del Concejo. Pendiente: el articulado completo, para precisar desde cuándo rige el descuento, si tiene plazo y cómo se acredita; la crónica es fuente oficial pero no es la norma.",
+   "fuente": "https://www.concejosantafe.gov.ar/noticias/se-sanciono-una-ordenanza-que-fomenta-la-implementacion-de-terrazas-verdes",
    "lat": -31.6333,
    "lng": -60.7
   },

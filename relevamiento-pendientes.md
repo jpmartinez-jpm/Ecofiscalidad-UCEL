@@ -51,20 +51,47 @@ pudiera distinguir una cosa de la otra.
   ahora están el número, la sanción, el decreto de promulgación y la
   publicación.
 
+- ~~**Ley 12.503** (sf-06).~~ Leída. No tiene contenido fiscal propio, como
+  decía la ficha, con dos precisiones: su art. 8 inc. r) manda proponer los
+  proyectos de ley de «incentivo y exención impositiva» —la Ley 12.692 es su
+  resultado— y su art. 11 autoriza adecuaciones presupuestarias.
+- ~~**Ley 13.781** (sf-19).~~ Leída. La ficha la citaba por su art. 4, que
+  sólo define los vehículos alcanzados; el régimen de beneficios es el
+  **art. 7**, con cuatro incentivos por diez años prorrogables. Sancionada el
+  20/09/2018, publicada el 22/10/2018.
+- ~~**Ley 10.552, arts. 43 a 47** (sf-21).~~ Leída, y responde la pregunta de
+  fondo: el art. 45 manda fijar anualmente en la ley de presupuesto los
+  porcentajes de Inmobiliario Rural e Ingresos Brutos que financian el Fondo,
+  y el Presupuesto 2026 no los fija. El Fondo existe por ley y su fuente
+  principal de recursos no se activa.
+- ~~**Ley 11.111** (sf-25), en cuanto a si el Fondo Forestal opera.~~ No
+  aparece ninguna mención en el Presupuesto 2026.
+
 Siguen abiertas:
 
-- **Ley 12.503** (sf-06). Sin verificación. El PDF está publicado en la
-  página de descargas de la EPE; falta leerlo.
 - **Ley 12.691** (sf-13). Fuente secundaria. No se consiguió el texto
   oficial. La ficha razona que la adhesión quedó sin objeto tras la derogación
   de la Ley 26.093 por la Ley 27.640, y eso conviene verificarlo con el texto
   a la vista.
-- **Ley 13.781, art. 4** (sf-19). Fuente secundaria.
-- **Ley 10.552, arts. 43 a 47 y Decreto 2149/2018** (sf-21), Fondo Provincial
-  de Conservación y Manejo de Suelos. «A verificar»: falta saber si el fondo
-  está operativo.
-- **Ley 11.111, arts. 3, 7, 8 y 13** (sf-25), Plan Forestal y Fondo Forestal.
-  «A verificar» por el mismo motivo.
+- **El texto de la Ley 11.111** (sf-25). El Sistema de Información de
+  Normativa no la devuelve y las únicas referencias halladas son secundarias.
+  Falta precisar qué disponen sus arts. 3, 7, 8 y 13.
+
+### Un patrón que conviene mirar junto
+
+Buscando en el texto completo del Presupuesto 2026 —327 páginas, con texto
+extraíble en todas— aparece que la provincia activa un solo instrumento
+fiscal del bloque suelos y bosques:
+
+| Norma | ¿Figura en el Presupuesto 2026? |
+|---|---|
+| Ley 10.552, art. 24 (desgravación del Inmobiliario Rural) | **Sí**, cupo de $173.376.672 |
+| Ley 10.552, art. 45 (porcentajes que financian el Fondo de Suelos) | No |
+| Ley 11.111 (Plan Forestal y Fondo Forestal) | No |
+| Ley 13.836 (Ley del Árbol: bonificaciones y Fondo de Arbolado) | No |
+
+Tres fondos creados por ley sin asignación presupuestaria. Es un hallazgo
+para el informe, no sólo una ficha.
 
 ### Presupuesto 2026
 
@@ -215,6 +242,22 @@ fichas:
 
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
+
+---
+
+## Fuentes caídas
+
+Se verificaron las 58 fuentes de las fichas de Santa Fe. Seis no responden:
+
+| Ficha | Código | Qué pasa |
+|---|---|---|
+| sf-m08 | 404 | El Concejo de Santa Fe rediseñó su sitio y la URL del PDF de la ordenanza ya no existe. **Reemplazada** por la crónica oficial de la sesión, que además aportó los porcentajes del descuento. |
+| sf-13, sf-33 | 500 | El PDF del Decreto 158/07 en `santafe.gob.ar/ms/generfe` da error de servidor en dos intentos separados. |
+| sf-30 | 404 | El PDF del Decreto 1098/2020 ya no está en la página de la EPE. |
+| sf-m04, sf-m06 | 403 | `conclusion.com.ar` bloquea el acceso automatizado. No están caídas, pero no se pueden verificar sin intervención manual. |
+
+Conviene repetir esta verificación sobre las 371 fichas: es barata y detecta
+el deterioro de las fuentes, que en un relevamiento es inevitable.
 
 ---
 
