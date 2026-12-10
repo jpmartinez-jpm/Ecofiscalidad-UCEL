@@ -626,13 +626,14 @@
    "id": "sf-06",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Ley 12.503 (2005)",
+   "norma": "Ley 12.503 (sancionada 30/11/2005, promulgada 27/12/2005)",
    "titulo": "Interés provincial de las energías alternativas",
    "tipo": "marco",
    "estado": "vigente",
-   "descripcion": "Declara de interés provincial la generación y el uso de energías alternativas o blandas y define qué fuentes comprende. Es la base a la que remite el régimen promocional de la Ley 12.692.",
-   "nota": "Sin contenido fiscal propio; su vigencia surge de las citas de los Decretos 0889/2024 y 158/2007 y de que la Ley 12.692 (art. 15) se declara complementaria y supletoria de ella. El art. 2 de la Ley 12.503 crea el órgano que debe intervenir en la designación de la autoridad de aplicación del régimen promocional.",
-   "fuente": "https://epe.santafe.gov.ar/renovables/wp-content/themes/prosumidores/documentos/2024%20-%20Decreto%200889%20-%20Prosumidores%204.0.pdf"
+   "descripcion": "Declara de interés provincial la generación y el uso de energías alternativas o blandas a partir de fuentes renovables, define qué se entiende por tales —las que se producen naturalmente, en forma inagotable y sin perjudicar el equilibrio ambiental— y enumera las fuentes comprendidas: solar fotovoltaica, solar térmica, solar pasiva, eólica, biogás, biomasa, geotermia y mini-hidráulica. Crea además un órgano de estudio y planificación con representación de ministerios, municipios, comunas, la EPE y las cooperativas eléctricas. Es la base a la que remite el régimen promocional de la Ley 12.692.",
+   "nota": "Leído el texto completo, trece artículos. La ficha decía «sin contenido fiscal propio» y es casi exacto, con dos precisiones que ahora constan. Primera: el art. 8 inc. r) encomienda al órgano creado por el art. 2 «proponer al Poder Ejecutivo para ser elevado al Poder Legislativo los proyectos de leyes necesarias a los efectos de establecer los marcos regulatorios y programas de incentivo y exención impositiva necesarios para el desarrollo de los distintos tipos de energías alternativas renovables»: no crea beneficios, pero manda proponerlos, y la Ley 12.692 de 2006 es su resultado. Segunda: el art. 11 autoriza al Ejecutivo a introducir en el presupuesto vigente las modificaciones que surjan de aplicar la ley. El art. 12 fijó un plazo de 120 días para reglamentarla.",
+   "fuente": "https://epe.santafe.gov.ar/renovables/archivos-descargables/",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sf-07",
@@ -1498,14 +1499,14 @@
    "id": "sf-19",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Ley 13.781 (2018), art. 4 y concordantes",
+   "norma": "Ley 13.781 (sancionada 20/09/2018, BO 22/10/2018), art. 7; reglamentada por Decreto 3124/2019",
    "titulo": "Régimen de promoción de vehículos eléctricos y de energías alternativas",
    "tipo": "beneficio",
-   "estado": "a verificar",
-   "verificacion": "fuente secundaria",
-   "descripcion": "Ley de 2018, de autoría del diputado Joaquín Blanco, que promueve la fabricación y el uso de vehículos eléctricos, híbridos y de otras tecnologías alternativas en la provincia. Su art. 4 define los tipos y modelos de vehículos alcanzados y es la base sobre la que las leyes impositivas 2021 a 2023 y luego el Código Fiscal (art. 327 inc. l) conceden la exención de Patente Única. La prensa de 2019 informaba además una exención de patente por diez años para autos eléctricos fabricados en Santa Fe.",
-   "nota": "No se pudo leer el texto oficial: el Boletín Oficial no admite búsqueda por número, se revisaron las ediciones del 24/07 al 21/08/2018 sin encontrarla, y SAIJ y el Sistema de Información de Normativa no respondieron. Las referencias oficiales a la ley están en las leyes impositivas 14.025, 14.069, 14.186 y 14.386 (todas citan 'art. 4 de la Ley 13.781'). Falta confirmar qué otros beneficios fiscales contiene (ingresos brutos o sellos para fabricantes) y la fecha exacta de sanción.",
-   "fuente": "https://www.ellitoral.com/opinion/movilidadelectrica-santafe-vehiculoshibridos-exencionpatente_0_pPNqRGIYW5.html"
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Fomenta la industrialización de vehículos eléctricos, híbridos y de tecnologías alternativas en Santa Fe. Su art. 7, «Garantías de promoción y estabilidad fiscal», concede cuatro incentivos por diez años, prorrogables por otros diez: exención de patentes para los vehículos fabricados en la provincia o que cumplan un mínimo de integración local; exención de Ingresos Brutos en su comercialización; tarifas promocionales de electricidad para el transporte público de pasajeros fabricado en la provincia o con integración local; y tarifa con discriminación horaria que incentive la incorporación de vehículos eléctricos. El art. 4 define qué vehículos quedan comprendidos y el art. 12 manda prever partidas presupuestarias específicas.",
+   "nota": "Leído el texto actualizado. La ficha citaba «art. 4 y concordantes» y pedía confirmar qué otros beneficios fiscales contenía la ley: el art. 4 sólo define los vehículos alcanzados —por eso lo citan las leyes impositivas, que toman de ahí la definición— y el régimen de beneficios propio de la ley es el art. 7, con los cuatro incentivos descriptos. Sancionada el 20/09/2018 y publicada el 22/10/2018, las fechas que faltaban. Reglamentada por el Decreto 3124/2019 (BO 05/11/2019). Atención a una diferencia que conviene no borrar: la exención de patentes del art. 7 inc. 1 está condicionada a la fabricación en la provincia o a un mínimo de integración local, mientras que la exención de Patente Única por cinco años del art. 327 inc. l) del Código Fiscal (ver sf-18) no lo está. Son dos regímenes distintos.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-13781-123456789-0abc-defg-187-3100svorpyel/actualizacion"
   },
   {
    "id": "sf-20",
@@ -1515,10 +1516,10 @@
    "titulo": "Exención o reducción del Inmobiliario Rural por planes de conservación y manejo de suelos",
    "tipo": "beneficio",
    "estado": "vigente",
-   "verificacion": "fuente oficial",
-   "descripcion": "Los titulares de predios rurales que ejecuten un Plan de Conservación aprobado obtienen, sobre la porción provincial del Impuesto Inmobiliario Rural y por la superficie afectada, una exención o reducción del 100%, 75% o 50% según se trate de áreas de manejo total o parcial y de tratamiento esencial o integral. El beneficio se otorga por un año renovable con certificado anual y puede extenderse hasta 10 años para prácticas permanentes, 5 para semipermanentes y 2 para anuales (hasta 12 años en casos excepcionales). La ley suma subsidios, créditos especiales, comodato de maquinaria y convenios con municipios para desgravar tasas. El total de beneficios no puede superar el cupo fiscal de cada ley de presupuesto.",
-   "nota": "Sancionada el 22/11/1990 y promulgada el 17/12/1990. El Decreto 2149/2018 (13/08/2018, BO 21/08/2018) reemplazó la reglamentación de 1992 y mantuvo el cupo fiscal (art. 19); los beneficios se otorgan por resolución conjunta de los ministerios de Producción y Economía y los planes en curso se atienden con el cupo del art. 7 inc. b) de la Ley 13.745 (art. 50). El proyecto de Presupuesto 2026 (Decreto 2703/2025) fija para esta desgravación un cupo de $173.376.672 (art. 7 inc. b). Se desconoce la cantidad de planes vigentes y el uso efectivo del cupo. Los beneficios no son acumulables con los de la Ley del Árbol (art. 31 de la Ley 13.836).",
-   "fuente": "https://www.santafe.gov.ar/index.php/web/content/download/260453/1369934/file/Ley%2010552%20final.pdf"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los titulares de inmuebles rurales afectados a un Plan de Conservación aprobado y comprendidos en Áreas de Conservación y Manejo de Suelos gozan de exención o reducción del Impuesto Inmobiliario, en la parte que corresponde al gobierno provincial, sobre la superficie afectada. El art. 24 inc. a) fija una escala según el tipo de tratamiento —100% para el Área de Conservación y Manejo Total con Tratamiento Integral y 75% con Tratamiento Esencial— por el término de un año, y el art. 25 permite extender el beneficio hasta doce años cuando la relación entre el impuesto y el costo de las prácticas lo exija.",
+   "nota": "Leído el texto actualizado. La escala del art. 24 y el plazo máximo de doce años del art. 25 quedan confirmados. El beneficio tiene cupo fiscal anual: el art. 7 inc. b) del Presupuesto 2026 (Ley 14.424) asigna $173.376.672 a «la desgravación impositiva prevista por el artículo 24 de la Ley N° 10.552». Reglamentada por el Decreto 2149/2018, que derogó el Decreto 3445/92.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-10552-123456789-0abc-defg-471-0000svorpyel/actualizacion"
   },
   {
    "id": "sf-21",
@@ -1527,11 +1528,11 @@
    "norma": "Ley 10.552 (1990), arts. 43 a 47; Decreto 2149/2018, arts. 43 a 46",
    "titulo": "Fondo Provincial de Conservación y Manejo de Suelos",
    "tipo": "fondo",
-   "estado": "a verificar",
-   "verificacion": "fuente oficial",
-   "descripcion": "Cuenta especial en el Banco de Santa Fe que financia la aplicación de la ley de suelos: difusión y educación conservacionista, relevamientos agroecológicos, subsidios para prácticas costosas, obras mayores, compra de maquinaria y capacitación. Se integra con un porcentaje del Inmobiliario Rural y de Ingresos Brutos que cada ley de presupuesto fija, el producido de las multas (que llegan al 400% del impuesto anual), donaciones, saldos no usados y aportes nacionales e internacionales.",
-   "nota": "El decreto de 2018 confirma la cuenta corriente especial y que las erogaciones de la Dirección General de Gestión de la Sustentabilidad se imputan al fondo, pero no detalla las fuentes. No se encontró en los presupuestos 2025 y 2026 el porcentaje de impuestos afectado (art. 45), por lo que es dudoso que el fondo reciba hoy recursos tributarios propios; el estado 'a verificar' refleja esa duda.",
-   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=21-08-2018decreto2149-2018.html"
+   "estado": "sin reglamentar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El art. 43 crea el Fondo Provincial de Conservación y Manejo de Suelos, con afectación especial, para financiar difusión y educación conservacionista, relevamientos agroecológicos, elaboración de proyectos, subsidios a prácticas conservacionistas de alto costo y obras mayores. El art. 44 lo integra con un porcentaje de lo recaudado por Impuesto Inmobiliario Rural y por Ingresos Brutos en la parte provincial, el producido de las multas de la ley, legados y donaciones, saldos no utilizados y aportes nacionales e internacionales. El art. 46 manda depositarlo en una cuenta especial exceptuada del art. 17 de la Ley 10.236.",
+   "nota": "Leído el texto actualizado. La clave está en el art. 45: los porcentajes de los dos impuestos que alimentan el Fondo «se establecerán anualmente en la Ley de presupuesto en base a los requerimientos de la Autoridad de Aplicación». Se revisó el texto sancionado del Presupuesto 2026 (Ley 14.424, 327 páginas, con texto extraíble en todas) y la Ley 10.552 aparece una sola vez: en el art. 7 inc. b) y en la Planilla Anexa 12, para fijar el cupo de la desgravación del art. 24. No se fijan los porcentajes del art. 45. Es decir que el Fondo está creado por ley pero su fuente principal de recursos no se activa en el presupuesto, que es lo que la ficha preguntaba al marcarla «a verificar». Pendiente: confirmar si los porcentajes se fijan por otra vía —un decreto o una resolución del Ministerio— y si la cuenta especial del art. 46 tiene movimientos.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-10552-123456789-0abc-defg-471-0000svorpyel/actualizacion"
   },
   {
    "id": "sf-22",
@@ -1595,7 +1596,7 @@
    "estado": "vigente",
    "verificacion": "texto oficial leído",
    "descripcion": "Cada ley de presupuesto fija el tope de recaudación que la provincia resigna por los regímenes promocionales. El art. 7 del Presupuesto 2026 establece cinco cupos conforme su Anexo 12: $1.412.433.264 para el régimen de energías renovables (art. 12 de la Ley 12.692 y art. 3 del Decreto 158/07); $173.376.672 para la desgravación del art. 24 de la Ley 10.552 (conservación de suelos); $129.706.608 para la deducción de los arts. 26 y 27 de la Ley 10.554; $103.569.749 para la desgravación del art. 4 de la Ley 8.225; y $2.000.000.000 para el art. 35 de la Ley 14.365. El Ejecutivo puede incrementar cualquiera de ellos hasta un 100% «según las posibilidades financieras del Estado Provincial».",
-   "nota": "Leído el texto sancionado en el Sistema de Información de Normativa (327 páginas). Los cinco cupos coinciden peso por peso con los del proyecto elevado por Decreto 2703/2025: la Legislatura no los modificó, que era lo que quedaba por confirmar. No hay cupo para las bonificaciones de la Ley del Árbol ni para la exención de patente a vehículos eléctricos. El Ministerio de Ambiente y Cambio Climático tiene asignados $19.605.653.000 para 2026 ($18.429.013.000 corrientes y $1.176.640.000 de capital). Pendiente: cupos del Presupuesto 2025 (Ley 14.385) y grado de uso del cupo de la Ley 12.692.",
+   "nota": "Leído el texto sancionado en el Sistema de Información de Normativa (327 páginas). Los cinco cupos coinciden peso por peso con los del proyecto elevado por Decreto 2703/2025: la Legislatura no los modificó, que era lo que quedaba por confirmar. La Planilla Anexa 12 los totaliza en $3.819.086.293. No hay cupo para las bonificaciones de la Ley del Árbol ni para la exención de patente a vehículos eléctricos. El Ministerio de Ambiente y Cambio Climático tiene asignados $19.605.653.000 para 2026 ($18.429.013.000 corrientes y $1.176.640.000 de capital). Pendiente: cupos del Presupuesto 2025 (Ley 14.385) y grado de uso del cupo de la Ley 12.692.",
    "fuente": "https://www.santafe.gob.ar/normativa/item.php?id=322492&cod=8175d42439c45c089c0cf03512d1e051"
   },
   {
@@ -1822,7 +1823,7 @@
    "estado": "vigente",
    "verificacion": "fuente secundaria",
    "descripcion": "Como en Santa Fe la Patente Única la administran y cobran los municipios y comunas, la Municipalidad de Rosario recibe y resuelve los pedidos de exención de los vehículos eléctricos y de energías alternativas previstos en el art. 327 inc. l) del Código Fiscal (incorporado por la Ley 14.386 de 2024 sobre la base de la Ley 13.781): cinco años desde la compra del 0 km, previa comunicación de los modelos alcanzados por la autoridad de aplicación. Desde el 27/01/2026 el trámite se hace en línea.",
-   "nota": "La prensa de 2019 hablaba de una exención de diez años prorrogables por otros diez; ese plazo no coincide con el texto vigente del Código Fiscal (cinco años), que se tomó como referencia. La Resolución Interna API 16/2025 fija el procedimiento provincial. No se encontró una exención municipal propia en la normativa fiscal rosarina: el beneficio es provincial. Las notas son inconsistentes sobre el plazo (10 años en una, 5 en otra) y sobre si alcanza solo a vehículos fabricados en la provincia (16valvulas, 2019). Rosario habilitó además taxis y remises eléctricos e híbridos por Ordenanza 10.915 (junio de 2026), sin beneficios fiscales. Declaraciones de Rogelio Biazzi (jefe de Gabinete) citadas por La Capital.",
+   "nota": "Rosario tramita la exención de Patente Única a vehículos eléctricos e híbridos, con trámite digital desde el 27/01/2026. Queda por determinar bajo qué régimen: la exención del art. 7 inc. 1 de la Ley 13.781 exige que el vehículo se fabrique en la provincia o cumpla un mínimo de integración local, mientras que la del art. 327 inc. l) del Código Fiscal, incorporada por el art. 64 de la Ley 14.386 (ver sf-18), rige por cinco años sin esa condición. La ficha atribuye el trámite a la Ley 13.781 sobre la base de una nota de diario. Pendiente: confirmarlo con la ordenanza o la resolución municipal que instrumenta el trámite.",
    "fuente": "https://www.lacapital.com.ar/la-ciudad/rosario-registro-7-autos-electricos-e-hibridos-dia-el-primer-trimestre-del-ano-n10252131.html",
    "lat": -32.9468,
    "lng": -60.6393
