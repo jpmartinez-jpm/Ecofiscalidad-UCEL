@@ -237,7 +237,7 @@ esta pasada:
 | 11 | Tucumán (hecha; tenía 6) |
 | 13 | Catamarca (hecha; tenía 6) |
 | 13 | Santiago del Estero (hecha; tenía 7) |
-| 7 | Chubut |
+| 17 | Chubut (hecha; tenía 7) |
 | 8 | La Rioja |
 
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
@@ -555,6 +555,48 @@ Siguen abiertas:
   encontró una tasa. Tampoco se leyó el Decreto 1.151/10, de vertidos.
 - La Banda: hay un proyecto de ordenanza de higiene urbana (abril de 2026) con
   aranceles a grandes generadores. No consta que se haya sancionado.
+
+### Chubut
+
+De 7 fichas a 17. Primeras fichas municipales: Puerto Madryn, Esquel y Trelew.
+
+**Fuentes.** El digesto provincial (`sistemas.chubut.gov.ar/digesto`) abre por
+número interno. El Consejo Provincial de Responsabilidad Fiscal publica las
+tarifarias de los municipios en `economia.chubut.gov.ar/cprf-legistribmuni/`.
+
+- ~~**chub-01, Ley XVII 95: cotejo con texto oficial.**~~ Hecho, en extractos.
+- ~~**chub-02: qué tributos abarca la exención.**~~ Resuelto: la Ley XVII 161
+  (2025) reescribió el régimen.
+- ~~**chub-03: si la ley está sin reglamentar.**~~ No lo está: Decretos 1195/24 y
+  1218/24. Lo que no aparece reglamentado es el fondo.
+- ~~**chub-04: discrepancia sobre el módulo.**~~ Resuelta: $ 16 para las tasas de
+  servicios; otros capítulos usan otros módulos.
+- ~~**chub-07: número de la ley de bosques.**~~ Es la Ley XVII 92 (2010).
+- ~~**Fichas nuevas:**~~ **chub-08** (canon de agua), **chub-09** (Sellos para
+  híbridos y eléctricos), **chub-10** (fondos del Código Ambiental), **chub-11**
+  (aforos forestales), **chub-12** (fondo de renovables), **chub-m01 a m03**
+  (Puerto Madryn), **chub-m04** (Esquel) y **chub-m05** (Trelew).
+
+**Hallazgo para el informe.** La tasa a los residuos petroleros es de las mejor
+diseñadas del relevamiento: cobra por metro cúbico y duplica el importe si el
+residuo no se trata a tiempo. Puerto Madryn muestra la tensión contraria: cobra
+por cada aerogenerador y sólo libera el autoconsumo.
+
+Revisada, sin ficha: Trelew, Ordenanza 14.224 (2026). Crea un Fondo de Limpieza
+de Baldíos con el 25 % de lo que recauda esa ordenanza; es higiene urbana.
+
+Siguen abiertas:
+
+- **Todas las de la Ley XXIV 119**: cotejar con las Obligaciones Tributarias 2027,
+  aprobadas el 12/12/2026 y todavía sin texto publicado.
+- **chub-08**: leer la Ley XVII 53 y la ley del fondo de incentivo del Instituto
+  del Agua.
+- **chub-10** y **chub-12**: si los fondos tienen movimientos.
+- **chub-05**: norma de creación de los programas. **chub-06**: la prensa cita
+  también la Ley XI 84 como marco climático; no se leyó.
+- **chub-m05**: importes en la ordenanza tributaria de Trelew para 2027.
+- Comodoro Rivadavia: la Ordenanza 7.584/01 crearía un fondo para contingencias
+  con residuos peligrosos. Sólo se vio en un índice. No se relevó su tarifaria.
 
 ---
 
