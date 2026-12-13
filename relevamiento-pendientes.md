@@ -234,7 +234,7 @@ esta pasada:
 | 10 | La Pampa (hecha; tenía 3) |
 | 7 | Chaco (hecha; tenía 3) |
 | 5 | Formosa (hecha; tenía 3) |
-| 6 | Tucumán |
+| 11 | Tucumán (hecha; tenía 6) |
 | 6 | Catamarca |
 | 7 | Santiago del Estero |
 | 7 | Chubut |
@@ -427,6 +427,43 @@ Siguen abiertas:
   Provincial de Bosques del Código Rural.
 - **form-02 y form-03**: valor actual de la Unidad Tributaria.
 - No se relevó ningún municipio.
+
+### Tucumán
+
+De 6 fichas a 11.
+
+**Fuentes.** El sistema de leyes de la Legislatura
+(`app2.legislaturadetucuman.gob.ar/leyesydecretos/busquedasimple.php?ley=<n>`)
+da el texto, la vigencia, el Boletín Oficial y los decretos reglamentarios de
+cada ley. Conviene empezar siempre por ahí.
+
+- ~~**tucu-01, Ley 9.159.**~~ Leída: un solo artículo, sin beneficios
+  provinciales. Pasó de beneficio a marco.
+- ~~**tucu-02, Ley 8.994.**~~ Leída y vigente: es el régimen provincial de
+  inyección a la red.
+- ~~**tucu-05, Ley 8.304.**~~ Leída: no crea fondo propio; canaliza el nacional.
+- ~~**Fichas nuevas:**~~ **tucu-06** (bosques cultivados, Ley 7.021),
+  **tucu-07** (Fondo de Conservación de Suelos), **tucu-08** (exención del
+  Inmobiliario a tierras forestadas), **tucu-09** (parques productivos
+  sostenibles) y **tucu-10** (biocombustibles de caña).
+
+**Hallazgo para el informe.** Dos fondos de la misma provincia con reglas
+opuestas: lo que no se gasta en bosques queda para el año siguiente; lo que no
+se gasta en suelos vuelve a Rentas Generales.
+
+Siguen abiertas:
+
+- **tucu-07**: leer el Decreto 3.587/3-2024. Sin él no se sabe si se fijó la
+  alícuota de hasta el 10 % ni si el fondo recauda. El registro oficial de leyes
+  y decretos no entregó el PDF.
+- **tucu-09**: reglamentación de la Ley 10.012, que define los beneficios.
+- **tucu-10**: si el Instituto del Azúcar reglamentó la ley y si el presupuesto
+  le asignó fondos.
+- San Miguel de Tucumán: las ordenanzas tributarias 2026 (5.486 y 5.487) se
+  revisaron por búsqueda de términos y no tienen un instrumento ecofiscal claro.
+  Sólo aparecen el retiro especial de residuos, a costo convenido, y aranceles
+  de arbolado.
+- **tucu-m01** (Yerba Buena): sin tocar en esta tanda.
 
 ---
 
