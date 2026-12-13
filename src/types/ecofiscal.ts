@@ -12,7 +12,15 @@ export interface Instrumento {
   titulo: string;
   tipo: TipoInstrumento;
   estado: string;
-  verificacion?: 'fuente oficial' | 'fuente secundaria';
+  /**
+   * Nivel de verificación, de mayor a menor:
+   * - 'texto oficial leído': se leyó el articulado en el boletín, digesto o
+   *   repositorio oficial, y la ficha refleja lo que dice.
+   * - 'fuente oficial': el dato viene de un sitio oficial (una noticia de
+   *   gobierno, una ficha de programa), pero no del texto de la norma.
+   * - 'fuente secundaria': prensa, doctrina o estudios privados.
+   */
+  verificacion?: 'texto oficial leído' | 'fuente oficial' | 'fuente secundaria';
   descripcion: string;
   nota?: string;
   fuente?: string;

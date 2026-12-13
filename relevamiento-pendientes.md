@@ -1,0 +1,739 @@
+# Relevamiento ecofiscal — pendientes
+
+Segunda pasada sobre `relevamiento.json`. Lo tachado está resuelto; debajo de
+cada bloque queda lo que sigue abierto y por qué.
+
+**Una aclaración sobre los archivos.** La consigna de esta pasada hablaba de
+un `relevamiento-ecofiscal-2026-10-14.csv` y de este mismo archivo de
+pendientes. Ninguno de los dos existe en el repositorio ni en su historial. La
+base real es `relevamiento.json`, en la raíz, y el CSV es la exportación que
+genera la propia landing: `SearchAndFilters.tsx` arma las columnas `id,
+jurisdiccion, nivel, municipio, norma, titulo, tipo, estado, verificacion,
+descripcion, nota, fuente`, que son exactamente las doce de la consigna. Se
+trabajó sobre el JSON, que es lo que `src/data/relevamiento.ts` declara como
+fuente única.
+
+## Niveles de verificación
+
+Se agregó un tercer nivel, más fuerte que los dos que había:
+
+- **`texto oficial leído`** — se leyó el articulado en el boletín, el digesto
+  o el repositorio oficial, y la ficha refleja lo que dice.
+- **`fuente oficial`** — el dato viene de un sitio oficial (una noticia de
+  gobierno, una ficha de programa), pero nadie leyó la norma.
+- **`fuente secundaria`** — prensa, doctrina o estudios privados.
+
+La distinción importaba: había fichas marcadas «fuente oficial» cuya fuente
+era un diario, y otras cuyo contenido sí salía del articulado sin que se
+pudiera distinguir una cosa de la otra.
+
+---
+
+## Santa Fe
+
+### Leyes provinciales a leer
+
+- ~~**Ley 14.019, arts. 14, 20 y 35** (sf-02, sf-03, sf-04). Se apoyaban en un
+  newsletter de estudio jurídico y no declaraban verificación.~~ Leídas en el
+  Boletín Oficial. Corregido: el art. 20 **obliga** («deberán») y alcanza a
+  municipios y comunas, no sólo a la Provincia; la ficha decía que «prevé
+  incorporar» criterios.
+- ~~**Decreto 959/2026 y el Plan Provincial** (sf-05).~~ Leídos el decreto y
+  su Anexo I, de 285 páginas. Corregido el horizonte —es el Plan 2025, no
+  «hacia 2030»— y agregado su art. 5: el decreto no implica erogación
+  presupuestaria adicional. De paso quedaron confirmados el crédito AFD de
+  65.000.000 de euros (sf-29) y el convenio CFI por $1.000.000.000 (sf-12).
+- ~~**Ley 12.692, arts. 5 a 12** (sf-07, sf-08, sf-09).~~ Leído el texto
+  actualizado. La ficha sf-07 omitía las Tasas Retributivas de Servicios, que
+  el art. 7 sí enumera entre los tributos alcanzados.
+- ~~**Ley 14.259** (sf-11), que estaba tomada de un diario pero marcada
+  «fuente oficial».~~ Leído el texto oficial: el contenido era correcto y
+  ahora están el número, la sanción, el decreto de promulgación y la
+  publicación.
+
+- ~~**Ley 12.503** (sf-06).~~ Leída. No tiene contenido fiscal propio, como
+  decía la ficha, con dos precisiones: su art. 8 inc. r) manda proponer los
+  proyectos de ley de «incentivo y exención impositiva» —la Ley 12.692 es su
+  resultado— y su art. 11 autoriza adecuaciones presupuestarias.
+- ~~**Ley 13.781** (sf-19).~~ Leída. La ficha la citaba por su art. 4, que
+  sólo define los vehículos alcanzados; el régimen de beneficios es el
+  **art. 7**, con cuatro incentivos por diez años prorrogables. Sancionada el
+  20/09/2018, publicada el 22/10/2018.
+- ~~**Ley 10.552, arts. 43 a 47** (sf-21).~~ Leída, y responde la pregunta de
+  fondo: el art. 45 manda fijar anualmente en la ley de presupuesto los
+  porcentajes de Inmobiliario Rural e Ingresos Brutos que financian el Fondo,
+  y el Presupuesto 2026 no los fija. El Fondo existe por ley y su fuente
+  principal de recursos no se activa.
+- ~~**Ley 11.111** (sf-25), en cuanto a si el Fondo Forestal opera.~~ No
+  aparece ninguna mención en el Presupuesto 2026.
+
+Siguen abiertas:
+
+- **Ley 12.691** (sf-13). Fuente secundaria. No se consiguió el texto
+  oficial. La ficha razona que la adhesión quedó sin objeto tras la derogación
+  de la Ley 26.093 por la Ley 27.640, y eso conviene verificarlo con el texto
+  a la vista.
+- **El texto de la Ley 11.111** (sf-25). El Sistema de Información de
+  Normativa no la devuelve y las únicas referencias halladas son secundarias.
+  Falta precisar qué disponen sus arts. 3, 7, 8 y 13.
+
+### Un patrón que conviene mirar junto
+
+Buscando en el texto completo del Presupuesto 2026 —327 páginas, con texto
+extraíble en todas— aparece que la provincia activa un solo instrumento
+fiscal del bloque suelos y bosques:
+
+| Norma | ¿Figura en el Presupuesto 2026? |
+|---|---|
+| Ley 10.552, art. 24 (desgravación del Inmobiliario Rural) | **Sí**, cupo de $173.376.672 |
+| Ley 10.552, art. 45 (porcentajes que financian el Fondo de Suelos) | No |
+| Ley 11.111 (Plan Forestal y Fondo Forestal) | No |
+| Ley 13.836 (Ley del Árbol: bonificaciones y Fondo de Arbolado) | No |
+
+Tres fondos creados por ley sin asignación presupuestaria. Es un hallazgo
+para el informe, no sólo una ficha.
+
+### Presupuesto 2026
+
+- ~~Confirmar que la Legislatura no cambió los cupos del art. 7 respecto del
+  proyecto (sf-26).~~ Leída la Ley 14.424 sancionada, 327 páginas: los cinco
+  cupos coinciden peso por peso. Se agregaron los dos que faltaban en la
+  descripción (leyes 10.554 y 8.225) y el presupuesto 2026 del Ministerio de
+  Ambiente y Cambio Climático, $19.605.653.000.
+- ~~Cotejar la numeración del art. 42 de endeudamiento en el texto sancionado
+  (sf-28).~~ Se mantuvo. Se agregó una advertencia de lectura: no es una
+  autorización de deuda verde, es una autorización general que menciona los
+  proyectos verdes entre los destinos posibles, sin cupo propio.
+
+Sigue abierto:
+
+- **Anexo de gasto climático 2026** (sf-27). El articulado sancionado no lo
+  trae, pero eso no cierra la pregunta: el Anexo VII acompaña el mensaje del
+  Ejecutivo, no la ley. **Pendiente manual**: pedirlo a la Dirección General
+  de Presupuesto.
+- **Cupos del Presupuesto 2025** (Ley 14.385) y grado de uso efectivo del cupo
+  de la Ley 12.692.
+
+### Prosumidores
+
+- ~~Valor actual del cargo del art. 11 de la Ley 12.692 (sf-08).~~ La EPE lo
+  publica mes a mes: $230,81 mensuales para todos los usuarios en octubre de
+  2026, contra los $0,20 de 2006 y los $0,43 del Decreto 2949/2014.
+- ~~Verificar que el mecanismo de actualización del incentivo funcione
+  (sf-10).~~ Funciona: los $20 y $12 por kWh del Decreto 0889/2024 son hoy
+  $52,50 (Productivos) y $31,44 (No Productivos).
+
+Sigue abierta:
+
+- **Prórroga del programa más allá del 30/06/2026** (sf-32). La página oficial
+  de descargas sólo publica las tres normas de 2025 —Decretos 0336 y 2958 y
+  Resolución 1860—, ninguna de 2026. El programa opera igual: los valores
+  mensuales llegan hasta octubre de 2026. **Pendiente manual**: pedir la norma
+  de prórroga a la Secretaría de Energía; puede existir sin estar publicada
+  ahí.
+
+### Rosario
+
+Hecho. Se consultó el buscador oficial de normativa de la Municipalidad
+(`rosario.gob.ar/normativa`), que está al día: contiene ordenanzas sancionadas
+hasta noviembre de 2026.
+
+- ~~**sf-17**, «tasa de antenas» citada como Ordenanza 9.506/2015, sin
+  fuente.~~ Era un error de cita: esa ordenanza es «Precios básicos de la
+  tierra». El régimen de antenas era la Ordenanza 8.367/2008, derogada por la
+  **10.741/2024**, que es la vigente.
+- ~~**sf-m01**: año de la Ordenanza 8.784.~~ Es **2011**. Vigente.
+- ~~**sf-m02**: Ordenanza 9.237/2014.~~ Número, año y asunto correctos.
+- ~~**sf-m03**: año de la Ordenanza 8.335 «Basura Cero».~~ Es **2008**.
+  Vigente, y relacionada con las Ordenanzas 10.277/2021, 10.355/2022 y
+  10.526/2023.
+- ~~**sf-m05**: número de la ordenanza del Presupuesto Participativo.~~ Es la
+  **7.326/2002**. Vigente, modificada tres veces y suspendida durante 2020.
+
+Siguen abiertas:
+
+- **sf-m06**, la ordenanza de arbolado que la prensa ubicó en diciembre de
+  2025: **no está en el digesto**, y no es un retraso de carga. Las
+  sancionadas ese mes son las 10.882 a 10.891 y ninguna es de la materia.
+  **Pendiente manual**: consultarlo en el Concejo Municipal.
+- **sf-m04**, el canje de reciclables: no se localizó ordenanza. Puede
+  apoyarse en la de Basura Cero.
+- **El articulado de todas ellas.** Las normas de Rosario están publicadas
+  como imagen escaneada: lo verificado es el registro oficial —número, año,
+  asunto, fechas, estado y relaciones—, no el texto de los artículos. Para
+  sf-m03 queda confirmar que los arts. 29 y 30 son los de compras públicas, y
+  para sf-17 el artículo del Código Tributario que fija la tasa.
+
+### Rafaela
+
+- ~~**sf-m17**: «Ordenanzas 4.449 y 4.847 (años a confirmar)».~~ Leída la
+  Ordenanza 4.757 en el sitio del Concejo Municipal, que reconstruye la
+  cadena: la 4.449 autorizó el aporte de fortalecimiento institucional a las
+  cooperativas del Relleno Sanitario, la **4.620 del 18/10/2013** modificó los
+  montos y la **4.757 del 03/09/2015** los redefinió. Los considerandos
+  cuantifican el servicio en unas 120 toneladas mensuales que no ingresan a la
+  celda. El año de la 4.449 queda acotado a antes de octubre de 2013.
+
+Sigue abierto:
+
+- El Instituto para el Desarrollo Sustentable publica una lista de 16
+  ordenanzas ambientales y **9 no están en el relevamiento**: 2.992 (Crecer
+  Juntos), 3.243 (condiciones de empresas), 4.392 (creación del Arboretum),
+  4.433 (monumento al suelo), 4.439 (reglamentación de aceite vegetal usado),
+  4.452 y 4.467 (parque tecnológico), 5.057 (estacionamientos de bicicletas) y
+  5.096 (bicicletas eléctricas). No se agregaron como fichas porque sólo se
+  conoce su título: habría que leerlas para saber si tienen contenido fiscal y
+  de qué tipo. **Pendiente manual**: el servidor del IDSR responde con una
+  pantalla de verificación antibot y no permite descargar los PDF.
+
+### Municipios y comunas sin relevar
+
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre nueve:
+Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa Fe, Santo Tomé,
+Sunchales y Venado Tuerto.
+
+**Villa Gobernador Gálvez** es el primer candidato y quedó a medias: su
+Ordenanza Tributaria 3.209/2025 está publicada como PDF oficial en
+`vggmunicipalidad.gov.ar`, pero son 36 páginas escaneadas sin texto
+extraíble. **Pendiente manual**: leerla con OCR o pedir la versión digital.
+
+Otros candidatos por tamaño, todos con concejo deliberante propio:
+Reconquista, Funes, Granadero Baigorria, Casilda, Cañada de Gómez, Firmat,
+Rufino, San Jorge, Las Parejas, Arroyo Seco.
+
+### Programas municipales sin norma identificada
+
+Cinco fichas describen programas que funcionan pero a los que no se les
+encontró ordenanza: sf-m19 (San Lorenzo, «Tu casa, 2 árboles»), sf-m20 (Santo
+Tomé, Eco Canje), sf-m21 (Esperanza, Plan de Acción Climática), sf-m22 (Pérez,
+Fondo de Juventudes y Acción Climática) y sf-m23 (Sunchales, EcoEstación
+Reaquila). Conviene decidir una regla: si tras buscar en el digesto respectivo
+no aparece norma, la ficha debería decir «sin norma identificada» en lugar de
+quedar «a verificar» indefinidamente, que sugiere que falta trabajo cuando lo
+que falta puede ser la norma misma.
+
+### Otros de Santa Fe
+
+- **sf-35**: transferencias a consorcios regionales de residuos (GIRSU), sin
+  norma general identificada.
+- **sf-m19, sf-m20, sf-m22, sf-m23**: programas municipales sin ordenanza ni
+  norma identificada. Puede que no la tengan, y entonces corresponde decirlo
+  en la ficha en vez de dejarla «a verificar».
+
+---
+
+## Resto de las jurisdicciones
+
+En curso, de la más débil a la más fuerte, por cantidad de fichas al empezar
+esta pasada:
+
+| Fichas | Jurisdicción |
+|---|---|
+| 7 | San Juan (hecha; tenía 2) |
+| 8 | San Luis (hecha; tenía 2) |
+| 10 | La Pampa (hecha; tenía 3) |
+| 7 | Chaco (hecha; tenía 3) |
+| 5 | Formosa (hecha; tenía 3) |
+| 11 | Tucumán (hecha; tenía 6) |
+| 13 | Catamarca (hecha; tenía 6) |
+| 13 | Santiago del Estero (hecha; tenía 7) |
+| 17 | Chubut (hecha; tenía 7) |
+| 15 | La Rioja (hecha; tenía 8) |
+
+Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
+reflejar sólo cuánto se buscó en cada provincia.
+
+### San Juan
+
+De 2 fichas a 7, todas con texto oficial leído.
+
+**Fuentes.** El Digesto (`digestosanjuan.gob.ar`) responde 503 en todos los
+intentos. El Boletín Oficial funciona y su archivo arranca en noviembre de
+2018. La fuente que destrabó todo es el repositorio de la Cámara de Diputados
+en `minio.legsanjuan.gob.ar/normasconsolidaciones/`: un bucket público con
+listado navegable (17.259 archivos) que publica el texto consolidado de cada
+ley, el original firmado y una «tabla de antecedentes» con sus
+modificaciones. Esa tabla sirve para saber si una ley fue modificada sin
+recorrer el Boletín.
+
+- ~~**sanj-01, Ley 1705-A.**~~ Leída en el original firmado. El resumen de
+  Microjuris era correcto. La tabla de antecedentes confirma que no tiene
+  modificaciones: pasa a «vigente».
+- ~~**Fichas nuevas:**~~
+  - **sanj-03**: arancel diferenciado por vertido de residuos (Ley Impositiva
+    2026, art. 30). El residuo mezclado paga el doble que el separado, y quedan
+    exentos el reciclable y los municipios que cumplen metas de separación.
+    Es el instrumento más claramente ecofiscal de la provincia.
+  - **sanj-04**: tasas a generadores de residuos peligrosos y patogénicos,
+    escalonadas por volumen (art. 29).
+  - **sanj-05**: Fondo Provincial de Bosques Nativos (Ley 1094-L).
+  - **sanj-06**: Fondo Provincial del Ambiente (Ley 513-L).
+  - **sanj-07**: bombeo de riego fotovoltaico con crédito fiscal (Ley 2304-J).
+- **Descartadas**, leídas:
+  - **Ley 1443-A**: sólo adhiere a las leyes 26.190 y 27.191. Quedó mencionada
+    en la nota de sanj-01.
+  - **Ley 1744-I**: programa general de certificados de crédito fiscal a la
+    inversión, por $1.000 millones. Lo ambiental es apenas uno de cinco
+    criterios de evaluación, así que no es un instrumento ecofiscal.
+
+- ~~**sanj-02, Ley 1878-A.**~~ Leída en el BO del 28/12/2018, junto con el
+  Decreto 0008/2020. Corregida: la ley **no otorga incentivos**, sólo manda
+  definir un programa (art. 4), y el decreto dejó ese artículo «sin
+  reglamentar». El régimen que funciona es el técnico (Res. 706-MOSP-2020 y
+  normas del EPRE). Tipo pasado de «beneficio» a «marco».
+
+Siguen abiertas:
+
+- **Ley Impositiva 2027** (expediente 3142, en comisión desde el 10/12/2026).
+  Cuando se sancione, revisar si mantiene los arts. 29 y 30 (sanj-03 y
+  sanj-04).
+- **sanj-07**: no se encontró el decreto reglamentario de la Ley 2304-J, y la
+  vigencia de diez años del programa corre desde la reglamentación.
+- **sanj-06**: falta saber si el fondo recibe hoy recursos reales.
+- **Ley de Emergencia por Riesgo Hidrometeorológico y Climático**, sancionada
+  el 10/12/2026: 180 días, con prórrogas y planes de pago para damnificados.
+  Todavía no tiene número publicado. Es alivio fiscal de adaptación, no un
+  instrumento ecofiscal en sentido estricto; decidir si entra.
+- **Municipios**: sin relevar. Candidatos: Capital, Rivadavia, Rawson y Santa
+  Lucía.
+
+### San Luis
+
+De 2 fichas a 8.
+
+**Fuentes.** El Boletín Oficial (`boletinoficial.sanluis.gov.ar`) publica
+completas las ediciones recientes, pero las de 2014 ya no están en línea. El
+digesto de la Cámara de Diputados migró a una aplicación nueva: las páginas
+viejas `NormaDetalle.asp` dan 404. Rentas (DPIP) publica en PDF las leyes
+tributarias y de promoción.
+
+- ~~**sanl-01, Ley IX-0697-2009.**~~ Leída. La ficha no sabía si la ley creaba
+  un fondo propio: lo crea, el Fondo de Bosques Nativos Sanluiseño (art. 10).
+- ~~**Fichas nuevas:**~~
+  - **sanl-02**: exención de Ingresos Brutos a renovables que venden al MEM.
+    Aparece en la Ley Impositiva 2026 y se repite en la 2027 (art. 96).
+  - **sanl-03**: bonificación del 25 % del Automotor a eléctricos e híbridos.
+  - **sanl-04**: tasas a residuos peligrosos, escalonadas por peligrosidad y
+    volumen.
+  - **sanl-05**: Plan de Incentivos de Energías Renovables (Ley IX-0921-2014).
+  - **sanl-06**: cargo tarifario afectado y Fondo de Fomento de Energías
+    Renovables (misma ley, arts. 17 a 20).
+  - **sanl-07**: Fomento Forestal (Ley VIII-0249-2004), con el Bono Verde y el
+    crédito por prevención de incendios.
+
+**Hallazgo para el informe.** La Ley IX-0921-2014 crea un cargo sobre la
+factura eléctrica para financiar un fondo de renovables, y manda fijarlo en la
+ley impositiva. Ni la 2026 ni la 2027 lo fijan. Es el mismo patrón de Santa
+Fe: el fondo existe por ley y su fuente de recursos nunca se activa. Con esto
+ya son cuatro casos en dos provincias.
+
+Siguen abiertas:
+
+- **sanl-05 y sanl-06**: texto leído en FAOLEX, no en fuente oficial. Falta el
+  BO del 31/12/2014 y saber si la ley se reglamentó. Una fuente secundaria de
+  2018 dice que no.
+- **sanl-06**: revisar el Código Tributario (Ley VI-0490-2005), donde también
+  podría estar definido el cargo.
+- **sanl-07**: confirmar si el Bono Verde se prorrogó tras su vencimiento de
+  2014 y leer la Ley VIII-0564-2007.
+- **sanl-02**: leer la Resolución 461-CRPEE-2025.
+- **sanl-m01** (municipio de San Luis): sigue débil y sin tocar en esta tanda.
+
+### La Pampa
+
+De 3 fichas a 10.
+
+**Fuentes.** El digesto del Tribunal de Cuentas (`digesto.tcuentaslp.gob.ar`)
+tiene buena parte de las leyes con sus modificaciones. Rentas publica el Código
+Fiscal actualizado. La Ley 3.285 se leyó en la copia de Pampetrol.
+
+- ~~**Fichas nuevas:**~~
+  - **lapa-03 y lapa-04**: beneficios a la generación renovable y a la
+    generación distribuida (Ley 3.285).
+  - **lapa-05**: Fondo Específico para la Transición Energética.
+  - **lapa-06**: deducción para autos eléctricos, que desde 2026 reemplaza a la
+    exención que incluía a los híbridos.
+  - **lapa-07**: Fondo Ambiental Provincial (Ley 3.195).
+  - **lapa-08**: tasa anual a los residuos peligrosos.
+  - **lapa-m02**: tasa de neumáticos de Macachín, invalidada por el STJ.
+
+**Hallazgos para el informe.** El fondo pampeano es el contraejemplo del patrón
+de Santa Fe y San Luis: se nutre del 5 % de la renta petrolera y el decreto
+activó esa fuente desde enero de 2021. Y el caso Macachín marca hasta dónde
+puede llegar una tasa ambiental municipal sin ley que la habilite.
+
+Siguen abiertas:
+
+- **lapa-06**: leer la Impositiva 2027, aprobada el 19/11/2026 y todavía sin
+  texto publicado. Cambia el beneficio para eléctricos, y quizá para híbridos.
+- **lapa-08**: conseguir el anexo de tasas de la Ley 3.636 para saber si la tasa
+  sigue y con qué valores.
+- **lapa-05**: recaudación y ejecución del fondo; porcentaje vigente del cargo.
+- **lapa-02**: siguen sin aparecer los valores del aforo forestal.
+- **lapa-m01** (Santa Rosa): sin tocar en esta tanda.
+- ~~**lapa-m02**: recurso ante la Corte Suprema.~~ Rechazado el 12/11/2026 por el
+  art. 280, sin pronunciarse sobre el fondo.
+
+**Para Santa Fe:** una fuente secundaria informa que el 13/08/2026 quedó firme un
+fallo contra la Comuna de Acebal por una tasa de neumáticos similar
+(Bridgestone). Falta confirmarlo en la Corte y cargarlo.
+
+### Chaco
+
+De 3 fichas a 7.
+
+**Fuentes.** El digesto legislativo, Rentas (ATP) y la Subsecretaría de Energía
+no respondieron a la lectura automática. Se trabajó con SAIJ, FAOLEX y extractos
+del Boletín Oficial y de otros PDF oficiales.
+
+- ~~**chac-02, Ley 3.001-R.**~~ Vigente y reglamentada (Decreto 872/2020). El
+  «668/19» era el número del proyecto.
+- ~~**chac-03, Ley 6.409.**~~ Hoy es la 1.762-R y sigue rigiendo las
+  compensaciones. La actualización de 2024 es la Ley 4.005-R.
+- ~~**Fichas nuevas:**~~ **chac-04** (incentivos a renovables, Ley 2.671-K),
+  **chac-05** (aforos y tasas forestales afectados), **chac-06** (promoción
+  industrial para renovables) y **chac-m01** (Ecotasa de Resistencia).
+
+**Cuidado con el proyecto 480/2024.** La web legislativa lo muestra como
+«Aprobado, Ley 4005R», y crea un fondo provincial de bosques. La ley sancionada
+tiene otro texto y no crea ese fondo.
+
+Siguen abiertas:
+
+- **chac-01**: si hubo prórroga o adecuación del régimen de biocombustibles,
+  cuyo plazo habría vencido en 2025.
+- **chac-02 y chac-04**: alcance de los vetos parciales. De chac-04, además, si
+  se reglamentó.
+- **chac-05**: valores vigentes de aforos y tasas.
+- **chac-m01**: leer la Ordenanza Tributaria 15.495 (2026) y confirmar si la
+  Ecotasa se cobra.
+- Ley Tarifaria 299-F: no se pudo abrir; falta buscar ahí tratamientos
+  ambientales.
+
+### Formosa
+
+De 3 fichas a 5.
+
+**Fuentes.** La Legislatura publica el Código Rural completo y el gobierno
+provincial, la Ley 1.660.
+
+- ~~**form-01.**~~ Corregida. La Ley 1.552 está derogada desde 2018 y la
+  provincia sí tiene un fondo propio: el Fondo Provincial de Bosques.
+- ~~**Fichas nuevas:**~~ **form-04** (exención a renovables, Ley 1.639) y
+  **form-05** (derecho de reforestación y Fondo Forestal, Ley 488).
+
+Siguen abiertas:
+
+- **form-04**: si existe la reglamentación de la que depende la exención.
+- **form-05**: cómo convive el Fondo Forestal de la Ley 488 con el Fondo
+  Provincial de Bosques del Código Rural.
+- **form-02 y form-03**: valor actual de la Unidad Tributaria.
+- No se relevó ningún municipio.
+
+### Tucumán
+
+De 6 fichas a 11.
+
+**Fuentes.** El sistema de leyes de la Legislatura
+(`app2.legislaturadetucuman.gob.ar/leyesydecretos/busquedasimple.php?ley=<n>`)
+da el texto, la vigencia, el Boletín Oficial y los decretos reglamentarios de
+cada ley. Conviene empezar siempre por ahí.
+
+- ~~**tucu-01, Ley 9.159.**~~ Leída: un solo artículo, sin beneficios
+  provinciales. Pasó de beneficio a marco.
+- ~~**tucu-02, Ley 8.994.**~~ Leída y vigente: es el régimen provincial de
+  inyección a la red.
+- ~~**tucu-05, Ley 8.304.**~~ Leída: no crea fondo propio; canaliza el nacional.
+- ~~**Fichas nuevas:**~~ **tucu-06** (bosques cultivados, Ley 7.021),
+  **tucu-07** (Fondo de Conservación de Suelos), **tucu-08** (exención del
+  Inmobiliario a tierras forestadas), **tucu-09** (parques productivos
+  sostenibles) y **tucu-10** (biocombustibles de caña).
+
+**Hallazgo para el informe.** Dos fondos de la misma provincia con reglas
+opuestas: lo que no se gasta en bosques queda para el año siguiente; lo que no
+se gasta en suelos vuelve a Rentas Generales.
+
+Siguen abiertas:
+
+- **tucu-07**: leer el Decreto 3.587/3-2024. Sin él no se sabe si se fijó la
+  alícuota de hasta el 10 % ni si el fondo recauda. El registro oficial de leyes
+  y decretos no entregó el PDF.
+- **tucu-09**: reglamentación de la Ley 10.012, que define los beneficios.
+- **tucu-10**: si el Instituto del Azúcar reglamentó la ley y si el presupuesto
+  le asignó fondos.
+- San Miguel de Tucumán: las ordenanzas tributarias 2026 (5.486 y 5.487) se
+  revisaron por búsqueda de términos y no tienen un instrumento ecofiscal claro.
+  Sólo aparecen el retiro especial de residuos, a costo convenido, y aranceles
+  de arbolado.
+- **tucu-m01** (Yerba Buena): sin tocar en esta tanda.
+
+### Catamarca
+
+De 6 fichas a 13.
+
+**Fuentes.** El digesto (`digesto.catamarca.gob.ar/digesto/crearpdf/ley/<id>` y
+`/decreto/<id>`) se puede leer, aunque su numeración interna no coincide con el
+número de la norma. La verificación automática de enlaces da 403; no están
+caídos. Los decretos figuran sin anexos.
+
+- ~~**cata-04, Ley 5.927.**~~ Leída: eléctricos e híbridos pagan 1,5 % contra 2 %.
+- ~~**cata-02, Ley 5.273 sin relevar.**~~ Leída y cargada como **cata-06**.
+- ~~**cata-03, decreto reglamentario.**~~ Leído: prevé un derecho de desmonte
+  graduado por superficie y zona, sin importes a la vista.
+- ~~**Tasa de neumáticos de Belén.**~~ Cargada como **cata-m02**, cancelada.
+- ~~**Otras fichas nuevas:**~~ **cata-07** (bosques cultivados), **cata-08**
+  (canon de agua con coeficiente minero), **cata-09** (regalías mineras y
+  departamentos que aportan el agua), **cata-10** (residuos peligrosos) y
+  **cata-11** (residuos urbanos, aporte de los productores).
+
+**Hallazgos para el informe.** El canon de agua tiene una señal fuerte en el
+diseño (la minería multiplica por 36) que se licúa porque el valor se actualiza
+de a saltos. Y la provincia tiene una ley que permite la responsabilidad
+extendida del productor (cata-11), pero Belén quiso cobrarla por ordenanza y
+perdió.
+
+Siguen abiertas:
+
+- **cata-08**: leer la Resolución 227/2024 y los anexos del Decreto 1.148/2010;
+  confirmar si hubo actualización en 2026 y si el coeficiente 36 rige también
+  para el agua subterránea.
+- **cata-03**: importes del derecho de desmonte y de las tasas forestales.
+- **cata-10**: si la tasa de residuos peligrosos tiene valor fijado.
+- **cata-11**: reglamentación de las obligaciones de los productores.
+- **cata-04, cata-02, cata-06 y cata-07**: revisar cuando se sancione la
+  Impositiva 2027. El proyecto lleva Sellos a 0 % para todos, y dejaría sin
+  efecto práctico esas exenciones.
+- **cata-m02**: leer la ordenanza y buscar el resultado de las causas de
+  Michelin.
+- **cata-05**: el texto de la Ley 5.948 todavía no está en el digesto.
+- **cata-m01**: leer la Ordenanza Fiscal de la capital.
+- Fideicomiso del Salar del Hombre Muerto: nació de un reclamo por el canon de
+  agua, pero se conoce sólo por fuentes secundarias. Evaluar si merece ficha.
+
+### Santiago del Estero
+
+De 7 fichas a 13. Ojo con los ids: `sant-02` y `sant-03` son de Santa Cruz.
+
+**Fuentes.** Rentas (`dgrsantiago.gov.ar/wp-content/uploads/...`) publica el
+Código Fiscal, las tasas y la Ley 6.841; hay que ir al PDF, porque la portada no
+lista los enlaces. El Concejo de la capital publica la Tarifaria en
+`cdsde.com.ar`. La página de SAIJ del Código de Aguas no abrió.
+
+- ~~**sant-01, Ley 6.841: vigencia y texto.**~~ Leída en la copia de Rentas. El
+  saldo del fondo pasa al año siguiente.
+- ~~**sant-04, ficha de Vida Silvestre.**~~ Leída: montos de 2019 y deforestación.
+- ~~**sant-m01, sant-m02 y sant-m03: cotejo con la Tarifaria.**~~ Hecho con la de
+  2026. Sólo aparecen los cánones por predio de los parques (sant-m03).
+- ~~**Fichas nuevas:**~~ **sant-05** (generación distribuida), **sant-06**
+  (eléctricos e híbridos exentos al 100 %), **sant-07** (tasas forestales),
+  **sant-08** (canon de agua), **sant-09** (fondo de fauna) y **sant-m06**
+  (canon por extracción de árboles).
+
+**Hallazgo para el informe.** Es la provincia del norte con más desmonte en 2026,
+según Greenpeace, y cobra muy poco por sacar productos del monte: las tasas de
+Rentas rondan el 1 % del precio del carbón. Inscribir una empresa de desmonte
+cuesta $ 11.000, sin importar las hectáreas.
+
+Revisadas, sin instrumento fiscal: Ley 6.321 (ambiente; sólo multas) y Ley 5.787
+(áreas protegidas). La resolución de tasas 2026 tampoco trae tasas de ambiente,
+residuos peligrosos ni agua.
+
+Siguen abiertas:
+
+- **sant-08**: leer el Código de Aguas completo y conseguir el valor del canon y
+  de la tarifa de riego del Río Dulce.
+- **sant-07**: norma que fija la guía de la Dirección de Bosques y destino de lo
+  recaudado.
+- **sant-01**: reglamentación del art. 95 (superficie liberada cinco veces mayor).
+- **sant-04**: leer la ley y el decreto; seguir la causa contra la Nación en la
+  Corte.
+- **sant-09**: vigencia y valores de las licencias.
+- **sant-m02**: si la Ordenanza 2.727 fue derogada. **sant-m04**: sin novedades.
+- Promoción industrial: el 09/12/2026 la Legislatura reformó la Ley 6.750. No se
+  encontró el texto; ver si trae incentivos ambientales o energéticos.
+- Residuos peligrosos: la Provincia adhirió a la Ley 24.051 por Ley 6.080. No se
+  encontró una tasa. Tampoco se leyó el Decreto 1.151/10, de vertidos.
+- La Banda: hay un proyecto de ordenanza de higiene urbana (abril de 2026) con
+  aranceles a grandes generadores. No consta que se haya sancionado.
+
+### Chubut
+
+De 7 fichas a 17. Primeras fichas municipales: Puerto Madryn, Esquel y Trelew.
+
+**Fuentes.** El digesto provincial (`sistemas.chubut.gov.ar/digesto`) abre por
+número interno. El Consejo Provincial de Responsabilidad Fiscal publica las
+tarifarias de los municipios en `economia.chubut.gov.ar/cprf-legistribmuni/`.
+
+- ~~**chub-01, Ley XVII 95: cotejo con texto oficial.**~~ Hecho, en extractos.
+- ~~**chub-02: qué tributos abarca la exención.**~~ Resuelto: la Ley XVII 161
+  (2025) reescribió el régimen.
+- ~~**chub-03: si la ley está sin reglamentar.**~~ No lo está: Decretos 1195/24 y
+  1218/24. Lo que no aparece reglamentado es el fondo.
+- ~~**chub-04: discrepancia sobre el módulo.**~~ Resuelta: $ 16 para las tasas de
+  servicios; otros capítulos usan otros módulos.
+- ~~**chub-07: número de la ley de bosques.**~~ Es la Ley XVII 92 (2010).
+- ~~**Fichas nuevas:**~~ **chub-08** (canon de agua), **chub-09** (Sellos para
+  híbridos y eléctricos), **chub-10** (fondos del Código Ambiental), **chub-11**
+  (aforos forestales), **chub-12** (fondo de renovables), **chub-m01 a m03**
+  (Puerto Madryn), **chub-m04** (Esquel) y **chub-m05** (Trelew).
+
+**Hallazgo para el informe.** La tasa a los residuos petroleros es de las mejor
+diseñadas del relevamiento: cobra por metro cúbico y duplica el importe si el
+residuo no se trata a tiempo. Puerto Madryn muestra la tensión contraria: cobra
+por cada aerogenerador y sólo libera el autoconsumo.
+
+Revisada, sin ficha: Trelew, Ordenanza 14.224 (2026). Crea un Fondo de Limpieza
+de Baldíos con el 25 % de lo que recauda esa ordenanza; es higiene urbana.
+
+Siguen abiertas:
+
+- **Todas las de la Ley XXIV 119**: cotejar con las Obligaciones Tributarias 2027,
+  aprobadas el 12/12/2026 y todavía sin texto publicado.
+- **chub-08**: leer la Ley XVII 53 y la ley del fondo de incentivo del Instituto
+  del Agua.
+- **chub-10** y **chub-12**: si los fondos tienen movimientos.
+- **chub-05**: norma de creación de los programas. **chub-06**: la prensa cita
+  también la Ley XI 84 como marco climático; no se leyó.
+- **chub-m05**: importes en la ordenanza tributaria de Trelew para 2027.
+- Comodoro Rivadavia: la Ordenanza 7.584/01 crearía un fondo para contingencias
+  con residuos peligrosos. Sólo se vio en un índice. No se relevó su tarifaria.
+
+### La Rioja
+
+De 8 fichas a 15. En las búsquedas se mezclan normas de La Rioja, España.
+
+**Fuentes.** Los PDF de la Legislatura que habían quedado como «escaneo ilegible»
+se pudieron leer con Perplexity. Conviene probar lo mismo con otros escaneos.
+
+- ~~**lari-01, lari-04, lari-05, lari-07 y lari-08: leer los textos.**~~ Leídos en
+  la copia de la Legislatura. La Ley 9.818 no exime nada por sí misma: delega en
+  el Ejecutivo.
+- ~~**lari-03: fecha y contenido de la Ley 10.150.**~~ Sancionada el 13/12/2018.
+  Su fondo fue derogado en 2022.
+- ~~**lari-06: si la Ley 7.801 crea un fondo o tasas.**~~ No crea tasas; manda las
+  multas al fondo de la Ley 5.555.
+- ~~**lari-07: la cita «Ley XVII-92».**~~ Era la ley de bosques de Chubut. Se
+  retiraron las hectáreas y los planes de esa ficha, por dudosos.
+- ~~**Fichas nuevas:**~~ **lari-09** (híbridos y eléctricos), **lari-10** (tasas
+  forestales), **lari-11** (canon de agua), **lari-12** (canon de vertidos),
+  **lari-13** (fondo de la Ley 5.555), **lari-14** (residuos peligrosos) y
+  **lari-m01** (tasa ambiental de la capital).
+
+**Hallazgo para el informe.** La Rioja cobra el agua en litros de nafta, lo que
+protege el valor del canon frente a la inflación, y rebaja un 25 % a quien riega
+ahorrando. Pero verter efluentes cuesta 48 litros al año, sin importar cuánto se
+vuelque.
+
+Siguen abiertas:
+
+- **lari-09 a lari-12**: cotejar con la Impositiva 2027, aprobada el 10/12/2026 y
+  todavía sin texto publicado.
+- **lari-07**: cotejar hectáreas y planes en el informe nacional de bosques.
+- **lari-03**: leer la Ley 10.150 en la copia del Ministerio.
+- **lari-05**: si el Ejecutivo fijó los beneficios que la ley le delegó.
+- **lari-13**: texto de la Ley 5.555 y movimientos del fondo.
+- **lari-14**: resolución que fija la tasa de residuos peligrosos.
+- **lari-02**: estado de la reestructuración y texto de la Ley 10.810.
+- Chilecito y otros municipios: sin relevar.
+
+---
+
+## Fuentes caídas
+
+Chequeo completo de las 371 fichas, 09/12/2026. Son 312 URL distintas —varias
+fichas comparten fuente—. Método: `HEAD` y, si el servidor lo rechaza, `GET`
+del primer bloque, siguiendo redirecciones.
+
+**Resultado: 331 fichas con fuente que responde y 40 con problema.** De esas
+40 se repararon 12 y quedan 28, el 7,5 % del relevamiento.
+
+### Reparado: las doce fichas de Buenos Aires
+
+Dos causas distintas, un mismo arreglo.
+
+- **Siete fichas** (buen-07, 11, 13, 14, 15, 16, 17) citaban
+  `intranet.hcdiputados-ba.gov.ar`. Ese host **ya no existe**: no resuelve ni
+  desde esta red ni desde una externa. El nombre lo anticipaba.
+- **Cinco fichas** (buen-01, 05, 06, 12 y m08) usaban enlaces cortos del tipo
+  `normas.gba.gob.ar/documentos/<hash>.html`, que caducaron. El mismo sitio
+  sirve las normas en `/ar-b/ley/<año>/<número>/<id>`, que sí es estable: hay
+  tres fichas que ya lo usaban y responden.
+
+Las doce se repusieron contra el buscador oficial de la Provincia, resolviendo
+cada ley por número, y se verificó que las nuevas URL devuelvan 200. Cada
+ficha dice en su nota qué fuente tenía y por qué se cambió.
+
+Un detalle anotado al pasar: el sitio oficial archiva la **Ley 14.888 bajo el
+año 2017**, mientras las fichas buen-06 y buen-07 la fechan en 2016. Puede ser
+sanción en un año y publicación en el otro; conviene confirmarlo.
+
+### Lo que queda, por jurisdicción
+
+| Jurisdicción | Fichas afectadas | De un total de |
+|---|---|---|
+| Misiones | 8 | 36 |
+| Santa Fe | 5 | 58 |
+| Córdoba | 5 | 26 |
+| Catamarca | 3 | 6 |
+| Salta | 2 | 11 |
+| CABA | 2 | 10 |
+| Buenos Aires | 1 | 44 |
+| Entre Ríos | 1 | 16 |
+| Río Negro | 1 | 18 |
+
+### Por tipo de falla
+
+- **404 (6 fichas restantes)** — el documento ya no está. Misiones es el caso
+  más concentrado: cinco fichas apuntan a
+  `digestomisiones.gob.ar/uploads/documentos/leyes/LEY XVI - N 60.pdf` y
+  similares. El digesto se rehízo como aplicación JavaScript y las rutas de
+  los PDF individuales cambiaron; se probaron seis variantes de ruta y ninguna
+  responde. Las fichas que sí funcionan de Misiones apuntan a compendios, no a
+  leyes sueltas. **Pendiente manual**: entrar al buscador del digesto y
+  recuperar la dirección de cada ley.
+- **403 (9 fichas)** — el servidor responde pero bloquea el acceso
+  automatizado: `cordoba.gob.ar` (3), `digesto.catamarca.gob.ar` (3),
+  `rest.hcdn.gob.ar` y `conclusion.com.ar` (2). **No están caídas**: hay que
+  verificarlas a mano desde un navegador.
+- **000 (2 fichas)** — no resuelven: `ministeriodeserviciospublicos.cba.gov.ar`
+  y `www2.cedom.gob.ar` (el digesto de la Legislatura porteña).
+- **500 (2 fichas)** — `santafe.gob.ar/ms/generfe`, el PDF del Decreto 158/07,
+  da error de servidor en intentos separados.
+- **522 (1)** y **400 (1)** — Gualeguaychú y un CDN de La Voz.
+
+### Segunda corrida, 13/12/2026: sólo las URL nuevas
+
+Se probaron las 75 direcciones agregadas desde el chequeo anterior, en el campo
+`fuente` o dentro de las notas. Respondieron 65. Las de Chubut y La Rioja
+funcionan todas, y ninguna redirige a una portada.
+
+- ~~**chac-02 (404).**~~ La noticia de la Legislatura del Chaco ya no está. Se
+  reemplazó por una oficial de la Nación.
+- **Catamarca (403), siete direcciones**: cata-06 a cata-11 y una nota de
+  cata-03. El digesto bloquea el acceso automatizado, igual que en la primera
+  corrida. Hay que abrirlas a mano desde un navegador.
+- **chac-05 (502)**: argentina.gob.ar dio error tres veces desde esta red, pero
+  la página abrió desde un lector externo. No está caída.
+- **chac-03, enlace de la nota**: SAIJ no respondió en la primera prueba y
+  también abrió desde el lector externo.
+
+Que una dirección responda no prueba que el contenido siga siendo el mismo.
+
+### Cómo repetirlo
+
+El script está en el historial de esta rama. Lo que conviene institucionalizar
+no es el script sino la frecuencia: una corrida por semestre alcanza para
+detectar migraciones de sitio como las dos de esta tanda, que entre las dos
+afectaban a doce fichas sin que nada lo avisara.
+
+---
+
+## Pendientes manuales
+
+Lo que no se pudo resolver por web y requiere pedirlo:
+
+1. Anexo de gasto climático del Presupuesto 2026 de Santa Fe — Dirección
+   General de Presupuesto.
+2. Norma de prórroga del Programa Prosumidores 4.0 — Secretaría de Energía.
+3. Ley provincial que autoriza el endeudamiento del crédito AFD de 65 millones
+   de euros (sf-29): no aparece en ninguna fuente consultada.

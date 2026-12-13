@@ -8,6 +8,7 @@ import {
   TIPOS,
   TIPO_COLOR,
   TIPO_LABEL,
+  esOficial,
   fmtFecha,
   instrumentoLocalityId,
   necesitaCotejo,
@@ -399,9 +400,10 @@ export const SearchAndFilters: React.FC<SearchAndFiltersProps> = ({
 
                     <div>
                       <div className="pt-3 border-t border-slate-100 mb-3 text-[11px]">
-                        {x.verificacion === 'fuente oficial' ? (
+                        {esOficial(x) ? (
                           <span className="inline-flex items-center gap-1 text-ucel-700 font-medium">
-                            <CheckCircle className="w-3.5 h-3.5" /> Texto oficial consultado
+                            <CheckCircle className="w-3.5 h-3.5" />{' '}
+                            {x.verificacion === 'texto oficial leído' ? 'Texto oficial leído' : 'Fuente oficial'}
                           </span>
                         ) : necesitaCotejo(x) ? (
                           <span className="text-amber-700 font-medium">Dato a cotejar con el texto oficial</span>
