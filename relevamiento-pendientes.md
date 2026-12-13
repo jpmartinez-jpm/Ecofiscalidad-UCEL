@@ -238,7 +238,7 @@ esta pasada:
 | 13 | Catamarca (hecha; tenía 6) |
 | 13 | Santiago del Estero (hecha; tenía 7) |
 | 17 | Chubut (hecha; tenía 7) |
-| 8 | La Rioja |
+| 15 | La Rioja (hecha; tenía 8) |
 
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
@@ -597,6 +597,44 @@ Siguen abiertas:
 - **chub-m05**: importes en la ordenanza tributaria de Trelew para 2027.
 - Comodoro Rivadavia: la Ordenanza 7.584/01 crearía un fondo para contingencias
   con residuos peligrosos. Sólo se vio en un índice. No se relevó su tarifaria.
+
+### La Rioja
+
+De 8 fichas a 15. En las búsquedas se mezclan normas de La Rioja, España.
+
+**Fuentes.** Los PDF de la Legislatura que habían quedado como «escaneo ilegible»
+se pudieron leer con Perplexity. Conviene probar lo mismo con otros escaneos.
+
+- ~~**lari-01, lari-04, lari-05, lari-07 y lari-08: leer los textos.**~~ Leídos en
+  la copia de la Legislatura. La Ley 9.818 no exime nada por sí misma: delega en
+  el Ejecutivo.
+- ~~**lari-03: fecha y contenido de la Ley 10.150.**~~ Sancionada el 13/12/2018.
+  Su fondo fue derogado en 2022.
+- ~~**lari-06: si la Ley 7.801 crea un fondo o tasas.**~~ No crea tasas; manda las
+  multas al fondo de la Ley 5.555.
+- ~~**lari-07: la cita «Ley XVII-92».**~~ Era la ley de bosques de Chubut. Se
+  retiraron las hectáreas y los planes de esa ficha, por dudosos.
+- ~~**Fichas nuevas:**~~ **lari-09** (híbridos y eléctricos), **lari-10** (tasas
+  forestales), **lari-11** (canon de agua), **lari-12** (canon de vertidos),
+  **lari-13** (fondo de la Ley 5.555), **lari-14** (residuos peligrosos) y
+  **lari-m01** (tasa ambiental de la capital).
+
+**Hallazgo para el informe.** La Rioja cobra el agua en litros de nafta, lo que
+protege el valor del canon frente a la inflación, y rebaja un 25 % a quien riega
+ahorrando. Pero verter efluentes cuesta 48 litros al año, sin importar cuánto se
+vuelque.
+
+Siguen abiertas:
+
+- **lari-09 a lari-12**: cotejar con la Impositiva 2027, aprobada el 10/12/2026 y
+  todavía sin texto publicado.
+- **lari-07**: cotejar hectáreas y planes en el informe nacional de bosques.
+- **lari-03**: leer la Ley 10.150 en la copia del Ministerio.
+- **lari-05**: si el Ejecutivo fijó los beneficios que la ley le delegó.
+- **lari-13**: texto de la Ley 5.555 y movimientos del fondo.
+- **lari-14**: resolución que fija la tasa de residuos peligrosos.
+- **lari-02**: estado de la reestructuración y texto de la Ley 10.810.
+- Chilecito y otros municipios: sin relevar.
 
 ---
 

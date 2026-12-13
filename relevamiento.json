@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 423,
+  "total": 430,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -226,6 +226,13 @@
    "jurisdiccion": "La Pampa",
    "lat": -36.6203,
    "lng": -64.2906,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "La Rioja",
+   "jurisdiccion": "La Rioja",
+   "lat": -29.41,
+   "lng": -66.86,
    "instrumentos": 1
   },
   {
@@ -1354,9 +1361,10 @@
    "titulo": "Promoción de energías renovables y biocombustibles",
    "tipo": "beneficio",
    "estado": "vigente",
-   "descripcion": "Declara de interés provincial las energías renovables, adhiere al régimen nacional de biocombustibles (Ley 26.093) y exime por cinco años de Ingresos Brutos, Inmobiliario y Sellos a los proyectos aprobados. Para los proyectos asociativos de biocombustibles suma apoyos como provisión de semillas y subsidios a cargas patronales y al consumo eléctrico.",
-   "nota": "Sancionada el 20/9/2007. La Ley 10.614 (difundida en 2023) la nombra entre las normas cuya aplicación corresponde al Ministerio de Agua y Energía, lo que indica que sigue vigente. El texto de FAOLEX es un escaneo con errores de OCR. Además, el régimen nacional 26.093 fue reemplazado por la Ley 27.640 (2021).",
-   "fuente": "https://faolex.fao.org/docs/pdf/arg153463.pdf"
+   "verificacion": "texto oficial leído",
+   "descripcion": "Declara de interés provincial las energías renovables. Exime por cinco años de Ingresos Brutos, Inmobiliario, Sellos y demás tributos provinciales a los proyectos aprobados. A los proyectos asociativos de biocombustibles les suma semillas, subsidios de hasta el 50 % de los aportes patronales y parte del consumo eléctrico. Los riojanos pueden recibir hasta el doble de los beneficios.",
+   "nota": "Sancionada el 20/09/2007; leída en la copia de la Legislatura. Sigue vigente: la Ley 10.614 la menciona entre las que aplica el Ministerio de Agua y Energía. Gira en torno al cultivo de jatropha, y prevé un fondo anual de hasta $ 10 millones por cuatro años, ya vencido, y otro con el 2 % de las utilidades de los proyectos de biocombustibles. El régimen nacional al que adhiere (Ley 26.093) fue reemplazado por la Ley 27.640. No se relevó si hubo proyectos aprobados.",
+   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/wp-content/uploads/2026/08/L8190.pdf"
   },
   {
    "id": "lari-02",
@@ -1367,20 +1375,21 @@
    "tipo": "mercado",
    "estado": "suspendido",
    "descripcion": "Título internacional por US$ 300 millones colocado en febrero de 2017 como bono verde para financiar inversiones con impacto ambiental positivo, sobre todo la ampliación del Parque Eólico Arauco. En 2021 se canjeó por un título de US$ 318 millones que vence en febrero de 2028.",
-   "nota": "'Suspendido' se refiere al pago de la deuda, no a una norma: la provincia está en default desde febrero de 2024, con fallos en contra en Nueva York (septiembre de 2024 y julio de 2025) y, en marzo de 2026, acreedores intentando ejecutar en Massachusetts las acciones del Banco Rioja y de Parque Eólico Arauco. Dos leyes recientes afectan al emisor subyacente: la Ley 10.614 (15/12/2022) declaró de interés provincial los proyectos del Parque Eólico Arauco S.A.P.E.M. y autorizó mecanismos de financiamiento para infraestructura renovable; la Ley 10.810 (03/07/2025) eliminó desde el período fiscal 2025 las exenciones de impuestos provinciales de las sociedades estatales (SAPEM, SRL y SAU con mayoría estatal), salvo Aguas Riojanas S.A.U. y EDELaR, lo que alcanzaría al Parque Eólico Arauco S.A.P.E.M. (a confirmar en el texto, cuyo PDF oficial es un escaneo). No se pudo verificar en esta pasada el estado actual del bono ni la reestructuración de 2021.",
+   "nota": "'Suspendido' se refiere al pago de la deuda, no a una norma. La Provincia no paga desde febrero de 2024 y tiene fallos en contra en Nueva York (septiembre de 2024 y julio de 2025). En marzo de 2026 los acreedores pidieron en Massachusetts las acciones del Banco Rioja y de Parque Eólico Arauco. En agosto de 2026 anunció que tampoco pagaría ese vencimiento, y según la prensa la Legislatura autorizó una nueva reestructuración, sin acuerdo conocido (https://www.fenix951.com.ar/noticia.php?id=350042). La Nación informa que el parque financiado con el bono se vendió a Pampa Energía por US$ 171 millones. La Ley 10.810 (03/07/2025) eliminó exenciones impositivas de las sociedades estatales, lo que alcanzaría a Parque Eólico Arauco S.A.P.E.M.; falta confirmarlo en el texto.",
    "fuente": "https://www.argentina.gob.ar/sites/default/files/resultados-reestructuracion_de_deudas_provinciales.pdf"
   },
   {
    "id": "lari-03",
    "jurisdiccion": "La Rioja",
    "nivel": "provincial",
-   "norma": "Ley 10.150 (año sin confirmar; anterior a junio de 2019)",
+   "norma": "Ley 10.150 (2018), modificada por Ley 10.614 (2022)",
    "titulo": "Adhesión a la Ley 27.424 de generación distribuida",
    "tipo": "beneficio",
-   "estado": "a verificar",
-   "descripcion": "Adhiere al régimen nacional de generación distribuida renovable, lo que permite a los usuarios-generadores riojanos acceder a los incentivos nacionales.",
-   "nota": "El número lo confirman la Secretaría de Energía de la Nación (listado de adhesiones de 2019) y Beccar Varela. El buscador oficial de la Legislatura riojana (consulta-de-leyes) no devuelve la Ley 10.150, por lo que no se accedió al texto ni se confirmó si concede exenciones provinciales. La Ley 10.614 (15/12/2022) modificó el régimen de generación distribuida y, según la ficha oficial, otorga beneficios fiscales a los usuarios-generadores, de modo que el contenido fiscal actual del régimen debe leerse en esa ley (cargada como ficha nueva). La adhesión a las Leyes 26.190/27.191 se hizo por la Ley 9.818 (12/05/2016), también cargada como ficha nueva, cuyo texto escaneado no pudo leerse.",
-   "fuente": "https://argentina.gob.ar/sites/default/files/2do_seminario_en_linea_-_despegue_del_mercado_de_generacion_distribuida.pdf"
+   "estado": "vigente",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Adhiere al régimen nacional de generación distribuida renovable y regula el derecho a inyectar excedentes a la red. Creaba un fondo provincial para la generación renovable, que la Ley 10.614 derogó en 2022.",
+   "nota": "Sancionada el 13/12/2018, BO 04/01/2019. Se leyó en extractos de una recopilación privada. El Ministerio de Agua y Energía la publica (https://aguayenergia.larioja.gob.ar/secretaria-de-energia/normativa/), pero no se pudo abrir el documento. La derogación del fondo sí se leyó en texto oficial (Ley 10.614, art. 12). Las exenciones vigentes están en lari-04.",
+   "fuente": "https://www.ecofield.net/Legales/LaRioja/ley10150_LRioja.htm"
   },
   {
    "id": "chac-01",
@@ -3699,13 +3708,13 @@
    "jurisdiccion": "La Rioja",
    "nivel": "provincial",
    "norma": "Ley 10.614 (2022)",
-   "titulo": "Política provincial de energías renovables: beneficios fiscales a usuarios-generadores y financiamiento de infraestructura",
+   "titulo": "Política provincial de energías renovables: exenciones a usuarios-generadores y financiamiento de Arauco",
    "tipo": "beneficio",
-   "estado": "a verificar",
-   "verificacion": "fuente oficial",
-   "descripcion": "Fija la política provincial de desarrollo de energías renovables, designa al Ministerio de Agua y Energía como autoridad de aplicación, regula los grandes proyectos de generación renovable, modifica el régimen de generación distribuida de la Ley 10.150, otorga beneficios fiscales a los usuarios-generadores y declara de interés provincial los proyectos del Parque Eólico Arauco S.A.P.E.M., autorizando mecanismos de financiamiento para la infraestructura renovable.",
-   "nota": "Sancionada el 15/12/2022 por iniciativa de la Función Ejecutiva; resumen tomado de la ficha oficial del buscador de la Legislatura. El PDF oficial (L10614-137.pdf) es un escaneo sin texto legible, por lo que no se confirmaron los impuestos alcanzados, los plazos ni los montos de financiamiento. La ficha lari-01 ya la cita como norma que confirma la vigencia de la Ley 8.190.",
-   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/leyes/ley-10614/"
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Exime de Ingresos Brutos los ingresos por inyectar excedentes a la red y de Sellos los instrumentos de la generación distribuida. Autoriza a la Provincia a tomar deuda por hasta US$ 250 millones para ampliar los parques solar y eólico de Arauco. Deroga el fondo provincial de generación renovable.",
+   "nota": "Sancionada el 15/12/2022, BO 17/02/2023. Leída completa en la copia de la Legislatura. Las exenciones (arts. 13 y 14) no tienen plazo. El endeudamiento (art. 21) se pensó con financiamiento chino; la Provincia está en cesación de pagos desde 2024 (ver lari-02) y no se verificó si llegó a usarse. La norma cambia un fondo por exenciones: pasa de apoyar con gasto a apoyar con impuestos que no se cobran.",
+   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/wp-content/uploads/2026/05/L10614-137.pdf"
   },
   {
    "id": "lari-05",
@@ -3714,11 +3723,11 @@
    "norma": "Ley 9.818 (2016)",
    "titulo": "Adhesión al régimen nacional de fomento de energías renovables (Leyes 26.190 y 27.191)",
    "tipo": "beneficio",
-   "estado": "a verificar",
-   "verificacion": "fuente oficial",
-   "descripcion": "La Provincia adhirió al régimen nacional de fomento del uso de fuentes renovables para generación eléctrica y a su modificatoria, lo que habilita a los proyectos radicados en La Rioja a acceder a los beneficios nacionales y, según el esquema de la Ley 27.191, compromete a la Provincia a acompañar con beneficios locales.",
-   "nota": "Sancionada el 12/05/2016 (iniciativa de la Función Ejecutiva). El PDF oficial (L9818.pdf) es un escaneo ilegible, por lo que no se confirmó si concede exenciones de ingresos brutos, sellos o inmobiliario. La ficha lari-03 ya la mencionaba sin cargarla.",
-   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/leyes/ley-9818/"
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adhiere al régimen nacional de fomento de las renovables. No concede por sí misma ninguna exención: los beneficiarios de la Ley 27.191 tendrán en la provincia los beneficios impositivos «que determine la Función Ejecutiva».",
+   "nota": "Sancionada el 12/05/2016; leída en la copia de la Legislatura. No se encontró un decreto que fije esos beneficios, aunque tampoco se hizo una búsqueda exhaustiva en el Boletín Oficial. Delegar en el Ejecutivo la definición de exenciones es discutible frente al principio de legalidad tributaria.",
+   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/wp-content/uploads/2026/06/L9818.pdf"
   },
   {
    "id": "lari-06",
@@ -3727,24 +3736,24 @@
    "norma": "Ley 7.801 (2004)",
    "titulo": "Ley General del Ambiente de La Rioja",
    "tipo": "marco",
-   "estado": "a verificar",
+   "estado": "vigente",
    "verificacion": "fuente oficial",
-   "descripcion": "Ley ambiental general que asigna el control a la Dirección General de Medio Ambiente y Desarrollo Sustentable, crea el sistema de información ambiental y el ordenamiento territorial, exige evaluación de impacto ambiental previa y fija reglas de protección y recomposición de agua, suelo, aire, flora, fauna y áreas protegidas.",
-   "nota": "Sancionada el 14/12/2004. El PDF oficial es un escaneo sin texto, así que no se pudo identificar si crea un fondo ambiental, tasas de evaluación o incentivos, que es lo que la haría instrumento ecofiscal. Se carga como marco pendiente, igual que la Ley 11.717 de Santa Fe (sf-14).",
-   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/leyes/ley-7801/"
+   "descripcion": "Ley ambiental general: crea el sistema de información ambiental, exige evaluación de impacto previa y fija reglas para proteger agua, suelo, aire, flora y fauna. Prevé un fondo de recuperación para actividades que provoquen desmonte. Las multas y las indemnizaciones por daño ambiental van al Fondo Especial de Recursos Naturales Renovables.",
+   "nota": "Sancionada el 14/12/2004, BO 29/03/2005. Leída en extractos del texto actualizado (arts. 44, 93 a 97 y 107). No crea tasas. Sigue como «marco» porque el instrumento económico es el fondo al que remite (ver lari-13). No se encontró que el fondo por desmonte del art. 44 se haya puesto en marcha.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-7801-123456789-0abc-defg-108-7000fvorpyel/actualizacion"
   },
   {
    "id": "lari-07",
    "jurisdiccion": "La Rioja",
    "nivel": "provincial",
    "norma": "Ley 9.711 (2015)",
-   "titulo": "OTBN de La Rioja: canal de los fondos de compensación de la Ley 26.331",
-   "tipo": "gasto",
-   "estado": "a verificar",
-   "verificacion": "fuente oficial",
-   "descripcion": "Marco provincial de protección y manejo sustentable de bosques nativos, con el mapa de ordenamiento como anexo, sobre 1.030.821 ha (30% rojo, 66% amarillo, 4% verde). Habilita a la Provincia a recibir el fondo nacional de bosques y financiar planes de manejo y conservación, aunque entre 2010 y 2018 solo se le atribuyen 25 planes financiados, la cifra más baja del NOA.",
-   "nota": "Sancionada el 23/07/2015 (el informe nacional 2020 la cita como Ley XVII-92 del 01/09/2015, quizá fecha de promulgación o numeración del digesto); sin actualización según el informe nacional 2023. El PDF oficial es ilegible, por lo que no se confirmó si crea un fondo provincial o compensaciones propias.",
-   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/leyes/ley-9711/"
+   "titulo": "Ordenamiento de bosques y Fondo Provincial de Bosques Nativos",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Crea un Fondo Provincial de Bosques Nativos con el fondo nacional, permisos, multas, presupuesto y donaciones; los saldos pasan al año siguiente. De lo que llega de la Nación, el 70 % compensa a los titulares de bosques, con pagos mayores cuanto más estricta es la categoría de conservación, y el 30 % queda para la Secretaría de Ambiente. Prevé multas de 100 a 700.000 litros de nafta súper.",
+   "nota": "Sancionada el 23/07/2015; leída en la copia de la Legislatura. Derogó la Ley 9.188 (2012). Permite además aportes provinciales extraordinarios (art. 14), sin monto. Pasó de «gasto» a «fondo» porque crea uno propio. Corrige esta ficha: la «Ley XVII-92» que se le atribuía es la de Chubut. Las cifras que traía (1.030.821 ha y 25 planes entre 2010 y 2018) salían del mismo informe nacional y pueden corresponder a otra fila de la tabla; la ley anterior hablaba de más de 6 millones de hectáreas, así que se retiraron hasta cotejarlas. El mapa anexo no se leyó. No se encontraron datos de ejecución del fondo.",
+   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/wp-content/uploads/2026/06/L9711.pdf"
   },
   {
    "id": "lari-08",
@@ -3753,11 +3762,105 @@
    "norma": "Ley 10.589 (2022)",
    "titulo": "Fondo Apícola Provincial",
    "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Crea el Fondo Apícola Provincial, con cuenta propia. Recibe cada año un aporte de la Provincia equivalente al 5 % del valor de las colmenas activas, todas las multas, decomisos y peritajes, y donaciones. La ley protege a los polinizadores y regula el uso de agroquímicos cerca de los apiarios.",
+   "nota": "Sancionada el 17/11/2022; leída en la copia de la Legislatura (arts. 25 y 26). Es un fondo productivo con fin ambiental parcial, por lo que su inclusión es discutible. No se encontró la reglamentación ni si el aporte anual se cumple.",
+   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/wp-content/uploads/2026/05/L10589.pdf"
+  },
+  {
+   "id": "lari-09",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 10.852 (Impositiva 2026), art. 6, categoría D",
+   "titulo": "Patente reducida para híbridos y eléctricos",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los vehículos híbridos y eléctricos no pagan patente el primer año de radicación en la provincia. El segundo año pagan el 12,5 por mil, la mitad de la alícuota general.",
+   "nota": "Hay que pedirlo; no es automático. Cambia en 2027: según la Legislatura, la nueva ley impositiva deja una alícuota permanente del 1,5 % para estos vehículos (https://legislaturalarioja.gob.ar/noticias/2026/Con-presupuesto-aprobado-la-Provincia-garantiza-planificacion-y-previsibilidad-para-2027.php). Frente al 2,5 % general es un descuento menor, pero sin vencimiento: en la suma de alícuotas conviene desde el cuarto año (cálculo propio, sin contar la baja de valor del auto). No se encontró el texto de la ley nueva.",
+   "fuente": "https://www.dgiplarioja.gob.ar/archivos/Legislacion/Leyes%20Impositivas/LEY%20IMPOSITIVA%202026.pdf"
+  },
+  {
+   "id": "lari-10",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 10.852 (Impositiva 2026), art. 53; Leyes 3.974 y 5.555",
+   "titulo": "Tasas por productos forestales",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Secretaría de Ambiente cobra un 25 % por inspección y otro 25 % por la guía de transporte, sobre valores fijos por producto. La leña verde de quebracho blanco o algarrobo vale $ 8.000 por tonelada y la seca, $ 2.700; el carbón, $ 8.500. Los rollizos de álamo, eucalipto y sauce no pagan.",
+   "nota": "Si se suman ambos conceptos, la tonelada de leña verde paga $ 4.000, la seca $ 1.350 y el carbón $ 4.250 (cálculo propio). La señal es buena: cortar madera verde cuesta el triple que juntar la seca, y lo implantado no paga. Pagan igual los bosques privados y los fiscales. La ley vincula estas tasas al fondo de la Ley 5.555 (lari-13). La Cámara de Diputados aprobó la Ley Impositiva 2027 el 10/12/2026, con actualizaciones por inflación; no se encontró el texto.",
+   "fuente": "https://www.dgiplarioja.gob.ar/archivos/Legislacion/Leyes%20Impositivas/LEY%20IMPOSITIVA%202026.pdf"
+  },
+  {
+   "id": "lari-11",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 10.852 (Impositiva 2026), arts. 54 a 65; Decreto-Ley 4.295/83",
+   "titulo": "Canon de agua en litros de nafta, con rebaja por riego eficiente",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Todo uso del agua paga un canon anual en litros de nafta súper: 8 litros la vivienda, 50 la industria sin red, hasta 62 la minería y 26 por hectárea el riego. Quien riega con agua superficial y prueba un ahorro efectivo paga un 25 % menos. Otro aporte, más chico, va a un Fondo Solidario de Emergencias Hídricas.",
+   "nota": "La unidad en litros de nafta se actualiza sola. La rebaja por ahorro es el incentivo más directo, aunque exige un certificado anual y no alcanza al agua subterránea. El canon minero es fijo: 62 litros al año, sin relación con los metros cúbicos. Aparte hay una tarifa por volumen (art. 65). Lo recaudado va al Fondo Provincial del Agua. Se leyeron estos artículos, no el Decreto-Ley 4.295. La transferencia del cobro al Ministerio (Ley 9.078) sigue pendiente, según la propia ley. La Cámara de Diputados aprobó la Ley Impositiva 2027 el 10/12/2026, con actualizaciones por inflación; no se encontró el texto.",
+   "fuente": "https://www.dgiplarioja.gob.ar/archivos/Legislacion/Leyes%20Impositivas/LEY%20IMPOSITIVA%202026.pdf"
+  },
+  {
+   "id": "lari-12",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 10.852 (Impositiva 2026), arts. 57 y 59",
+   "titulo": "Canon anual de vertidos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien vierte efluentes paga 48 litros de nafta súper por año. Lo recaudado se destina a mejorar y proteger la calidad del agua.",
+   "nota": "Es un importe fijo: paga lo mismo quien vuelca poco que quien vuelca mucho, así que casi no desalienta la contaminación. El canon por la red cloacal muestra otra rareza: es de 12 litros si el efluente se vuelca sin tratar y de 24 si se trata todo. Refleja el costo del servicio, no el daño. La ley menciona tarifas por contaminante (art. 54), pero no se encontró su valor. La Cámara de Diputados aprobó la Ley Impositiva 2027 el 10/12/2026, con actualizaciones por inflación; no se encontró el texto.",
+   "fuente": "https://www.dgiplarioja.gob.ar/archivos/Legislacion/Leyes%20Impositivas/LEY%20IMPOSITIVA%202026.pdf"
+  },
+  {
+   "id": "lari-13",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 5.555 (1991); Ley 7.801, arts. 95, 97 y 107; Ley 7.138, art. 47",
+   "titulo": "Fondo Especial de Recursos Naturales Renovables",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "fuente oficial",
+   "descripcion": "Es la caja ambiental de la provincia. Recibe las multas y las indemnizaciones de la ley general del ambiente, y los permisos, tasas, concesiones y multas de las áreas protegidas. Las tasas forestales también se vinculan a él.",
+   "nota": "BO 09/08/1991. No se encontró el texto de la Ley 5.555: los recursos surgen de las leyes que remiten al fondo. La Impositiva 2026 la sigue citando, lo que indica que está vigente. La Ley 9.253 (2012) exceptuó del fondo las tasas del municipio de Vinchina, según el índice del Boletín Oficial. No se encontraron datos de recaudación ni de gasto.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-7801-123456789-0abc-defg-108-7000fvorpyel/actualizacion"
+  },
+  {
+   "id": "lari-14",
+   "jurisdiccion": "La Rioja",
+   "nivel": "provincial",
+   "norma": "Ley 8.735 (2010), arts. 4 y 6",
+   "titulo": "Tasa por residuos peligrosos",
+   "tipo": "tributario",
    "estado": "a verificar",
    "verificacion": "fuente oficial",
-   "descripcion": "El régimen de incentivo y normalización de la apicultura crea un Fondo Apícola Provincial y una comisión intersectorial, con políticas de agroecología, protección de polinizadores y preservación de la biodiversidad y la flora nativa; la autoridad de aplicación es la Secretaría de Ganadería.",
-   "nota": "Sancionada el 17/11/2022. Clasificación discutible: es un fondo sectorial productivo con finalidad ambiental parcial (polinizadores). No se leyó el PDF (escaneo) ni se verificó la integración y el funcionamiento del fondo.",
-   "fuente": "https://legislaturalarioja.gob.ar/consulta-de-leyes/leyes/ley-10589/"
+   "descripcion": "Adhiere a la ley nacional de residuos peligrosos y delega en la Secretaría de Ambiente fijar el valor y la periodicidad de la tasa, dentro de los límites del art. 16 de la Ley 24.051. También prevé una tasa para los transportistas que cruzan la provincia.",
+   "nota": "Sancionada el 22/04/2010; leída en extractos. No se encontró la resolución que fija los valores, así que no se sabe si se cobra. La Ley Impositiva 2026 sólo trae trámites de registro de residuos sólidos, a $ 3.500 (art. 42).",
+   "fuente": "https://ambiente.larioja.gob.ar/wp-content/uploads/2023/02/Residuos-Peligrosos-Ley-8735-1.pdf"
+  },
+  {
+   "id": "lari-m01",
+   "jurisdiccion": "La Rioja",
+   "nivel": "municipal",
+   "municipio": "La Rioja",
+   "norma": "Ordenanza 6.759/2025 (Impositiva 2026), arts. 120 y 121",
+   "titulo": "Tasa Ambiental de la capital",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "fuente oficial",
+   "descripcion": "La pagan por adelantado los comercios, industrias y centros de salud por el retiro y la disposición de sus residuos. Los residuos de centros de salud pagan por peso, de 230 UTM al mes ($ 11.500) hasta 20 kilos a 10.000 UTM ($ 500.000) desde los 6.001. Los comercios pagan por viaje y las industrias, según la frecuencia. Hay otra escala por peso para los residuos electrónicos.",
+   "nota": "Leída en extractos. Pesos: cálculo propio con la UTM de $ 50. Por kilo, la escala de salud baja a medida que crece la cantidad: premia el volumen en lugar de desalentarlo. Es una tasa por un servicio, pese al nombre. La ordenanza cobra además por evaluar impacto ambiental (1.000 UTM más 120 de timbrado, art. 124).",
+   "fuente": "https://concejodeliberantelarioja.gob.ar/digesto/archivos/12156_C.D.-6759-2025_310277.pdf",
+   "lat": -29.41,
+   "lng": -66.86
   },
   {
    "id": "misi-04",
