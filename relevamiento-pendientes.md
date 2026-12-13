@@ -232,7 +232,7 @@ esta pasada:
 | 7 | San Juan (hecha; tenía 2) |
 | 8 | San Luis (hecha; tenía 2) |
 | 10 | La Pampa (hecha; tenía 3) |
-| 3 | Chaco |
+| 7 | Chaco (hecha; tenía 3) |
 | 3 | Formosa |
 | 6 | Tucumán |
 | 6 | Catamarca |
@@ -375,6 +375,38 @@ Siguen abiertas:
 - **lapa-05**: recaudación y ejecución del fondo; porcentaje vigente del cargo.
 - **lapa-02**: siguen sin aparecer los valores del aforo forestal.
 - **lapa-m01** (Santa Rosa): sin tocar en esta tanda.
+
+### Chaco
+
+De 3 fichas a 7.
+
+**Fuentes.** El digesto legislativo, Rentas (ATP) y la Subsecretaría de Energía
+no respondieron a la lectura automática. Se trabajó con SAIJ, FAOLEX y extractos
+del Boletín Oficial y de otros PDF oficiales.
+
+- ~~**chac-02, Ley 3.001-R.**~~ Vigente y reglamentada (Decreto 872/2020). El
+  «668/19» era el número del proyecto.
+- ~~**chac-03, Ley 6.409.**~~ Hoy es la 1.762-R y sigue rigiendo las
+  compensaciones. La actualización de 2024 es la Ley 4.005-R.
+- ~~**Fichas nuevas:**~~ **chac-04** (incentivos a renovables, Ley 2.671-K),
+  **chac-05** (aforos y tasas forestales afectados), **chac-06** (promoción
+  industrial para renovables) y **chac-m01** (Ecotasa de Resistencia).
+
+**Cuidado con el proyecto 480/2024.** La web legislativa lo muestra como
+«Aprobado, Ley 4005R», y crea un fondo provincial de bosques. La ley sancionada
+tiene otro texto y no crea ese fondo.
+
+Siguen abiertas:
+
+- **chac-01**: si hubo prórroga o adecuación del régimen de biocombustibles,
+  cuyo plazo habría vencido en 2025.
+- **chac-02 y chac-04**: alcance de los vetos parciales. De chac-04, además, si
+  se reglamentó.
+- **chac-05**: valores vigentes de aforos y tasas.
+- **chac-m01**: leer la Ordenanza Tributaria 15.495 (2026) y confirmar si la
+  Ecotasa se cobra.
+- Ley Tarifaria 299-F: no se pudo abrir; falta buscar ahí tratamientos
+  ambientales.
 
 ---
 

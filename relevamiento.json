@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 389,
+  "total": 393,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -121,6 +121,13 @@
    "jurisdiccion": "Catamarca",
    "lat": -28.4696,
    "lng": -65.7852,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Resistencia",
+   "jurisdiccion": "Chaco",
+   "lat": -27.4514,
+   "lng": -58.9867,
    "instrumentos": 1
   },
   {
@@ -1357,25 +1364,82 @@
    "id": "chac-02",
    "jurisdiccion": "Chaco",
    "nivel": "provincial",
-   "norma": "Ley 3.001-R (2019)",
+   "norma": "Ley 3.001-R (2019); Decreto 872/2020",
    "titulo": "Adhesión a la Ley 27.424 de generación distribuida",
    "tipo": "beneficio",
-   "estado": "a verificar",
+   "estado": "vigente",
    "descripcion": "Adhesión del Chaco al régimen nacional de generación distribuida renovable, requisito para que los usuarios-generadores de la provincia accedan a los incentivos nacionales.",
-   "nota": "Marval O'Farrell & Mairal (mayo de 2019) la identifica como 3001-R; el material oficial de la Secretaría de Energía (2019) la cita como 'Ley 668/19'. No se accedió al texto ni se confirmaron beneficios fiscales provinciales.",
-   "fuente": "https://www.marval.com/archive/a_newsletters/energy_mayo_2019.html"
+   "nota": "Sancionada el 8/5/2019 con un veto parcial cuyo alcance no se pudo leer, y reglamentada en agosto de 2020. El número «668/19» con que la cita la Secretaría de Energía es el del proyecto de ley, no otra norma. Según la reseña de la Legislatura, la ley adhiere, fija autoridad de aplicación e invita a los municipios; no menciona exenciones provinciales propias. El texto completo no se pudo leer: los sitios del digesto y de Energía del Chaco no respondieron.",
+   "fuente": "https://legislaturachaco.gob.ar/sitio/noticia.php?not_id=6496",
+   "verificacion": "fuente oficial"
   },
   {
    "id": "chac-03",
    "jurisdiccion": "Chaco",
    "nivel": "provincial",
-   "norma": "Ley 6.409 (2009)",
+   "norma": "Ley 1.762-R (antes 6.409, de 2009), art. 12; OTBN actualizado por Leyes 4.005-R y 4.152-R (2024)",
    "titulo": "OTBN: compensación a titulares que conservan bosque",
    "tipo": "gasto",
+   "estado": "vigente",
+   "descripcion": "Ordena los bosques nativos y fija cómo se reparten las compensaciones de la Ley 26.331: pago anual por hectárea según el monto disponible, con un valor base para la categoría II, un adicional para la categoría I y un pago menor cuando hay aprovechamiento silvopastoril. Para cobrar hay que tener el plan aprobado y la inscripción marginal en el Registro de la Propiedad. Admite otras fuentes de pago por servicios ambientales.",
+   "nota": "La Ley 4.005-R (BO 10/5/2024), modificada por la 4.152-R (BO 20/12/2024), actualizó el mapa y las categorías, pero no tocó las compensaciones ni derogó la 1.762-R, a la que remite. Ojo: el proyecto 480/2024, que figura en la web legislativa como antecedente aprobado de la 4.005-R, creaba un Fondo Provincial con reparto del 70 % a titulares (arts. 43 y 44); ese fondo no está en el texto sancionado. El STJ suspendió la ley en diciembre de 2025 y en febrero de 2026 rechazó las acciones de inconstitucionalidad y la dejó vigente (sentencia 19/26, por mayoría). La Nación acreditó el OTBN por Disposición 734/2025. Los pagos dependen del fondo nacional; no se verificaron montos. La Ley 6.409 se leyó en la copia de FAOLEX y la 4.005-R en SAIJ (https://www.saij.gob.ar/LPH1904005).",
+   "fuente": "https://faolex.fao.org/docs/pdf/arg125463.pdf",
+   "verificacion": "texto oficial leído"
+  },
+  {
+   "id": "chac-04",
+   "jurisdiccion": "Chaco",
+   "nivel": "provincial",
+   "norma": "Ley 2.671-K (2017), arts. 7 a 10",
+   "titulo": "Programa de incentivos a las energías renovables",
+   "tipo": "beneficio",
    "estado": "a verificar",
-   "descripcion": "Aprueba el ordenamiento de los bosques nativos y prevé compensaciones anuales a los titulares que conservan bosque, según el monto disponible en cada período. También admite otras fuentes de pago por servicios ambientales.",
-   "nota": "Sancionada el 23/9/2009 (art. 12). Los pagos salen sobre todo del fondo nacional de la Ley 26.331. En abril de 2024 la Legislatura aprobó una actualización del OTBN, cuyo número no se confirmó; no se verificó si modifica o reemplaza esta ley.",
-   "fuente": "https://faolex.fao.org/docs/pdf/arg125463.pdf"
+   "verificacion": "fuente oficial",
+   "descripcion": "Exime por diez años del 90 % de Ingresos Brutos y de su adicional a la generación renovable para autoconsumo con eventual inyección a la red, al transporte, distribución y uso de esa energía y a la provisión de equipos, siempre que la planta esté en la provincia. El 10 % restante se destina a un fondo de innovación tecnológica. Exime por igual plazo del 90 % de Sellos a los actos ligados a la producción de electricidad renovable, y establece que la provincia no cobra regalías por el uso de estas energías.",
+   "nota": "Sancionada el 30/8/2017 y publicada en el BO 10.146 del 20/10/2017, junto con la resolución que aceptó un veto parcial cuyo alcance no se pudo confirmar. La ley mandaba reglamentarla en 90 días; un trabajo de la UNR la da por no reglamentada y no se encontró decreto. Si el plazo de diez años corre desde la publicación, vencería en octubre de 2027. Los artículos se leyeron en extractos del PDF oficial, no en el texto completo.",
+   "fuente": "https://chaco.gob.ar/uploads/boletines/boletin-10146-65aad5de82d13766981828.pdf"
+  },
+  {
+   "id": "chac-05",
+   "jurisdiccion": "Chaco",
+   "nivel": "provincial",
+   "norma": "Ley 350-R (antes 2.386, de 1979), arts. 28, 29 y 31 de la numeración original",
+   "titulo": "Aforos y tasas forestales afectados a la política de bosques",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El Poder Ejecutivo fija aforos, tasas de inspección y derechos de forestación y reforestación, que puede diferenciar por especie o región para alentar el aprovechamiento racional del bosque. Lo recaudado está afectado: las tasas y multas, a un fondo especial de la Dirección de Bosques; los aforos y demás derechos, a investigación, tecnología y promoción forestal. Permite desgravar o eximir la transformación de la madera dentro de la provincia.",
+   "nota": "Se leyó el texto actualizado de argentina.gob.ar (SAIJ), que usa el número viejo; la numeración de artículos cambia en el digesto chaqueño. Los valores los fija el Poder Ejecutivo y no se relevaron, como tampoco la recaudación. Un trabajo académico cita como reglamentario el Decreto 1.195/08, que no se leyó.",
+   "fuente": "https://www.argentina.gob.ar/normativa/provincial/ley-2386-123456789-0abc-defg-683-2000hvorpyel/actualizacion"
+  },
+  {
+   "id": "chac-06",
+   "jurisdiccion": "Chaco",
+   "nivel": "provincial",
+   "norma": "Ley 7.843 (2016), art. 6",
+   "titulo": "Promoción industrial para inversiones en renovables",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "Adhiere al régimen nacional de la Ley 27.191 y extiende a las inversiones en generación renovable los beneficios de la promoción industrial provincial (Ley 4.453, hoy 937-I), más los que fije la reglamentación.",
+   "nota": "Promulgada por Decreto 1.897/2016 y publicada en el BO 9.982 del 12/9/2016. No crea beneficios propios: remite a un régimen industrial general, cuyas exenciones llegan hasta diez años. No se encontró la reglamentación ni el número actual de la ley en el digesto. Se leyó en extractos del Boletín Oficial.",
+   "fuente": "https://chaco.gob.ar/uploads/boletines/boletin-9982-65b10a3601fd7492120905.pdf"
+  },
+  {
+   "id": "chac-m01",
+   "jurisdiccion": "Chaco",
+   "nivel": "municipal",
+   "municipio": "Resistencia",
+   "norma": "Código Ambiental de Resistencia, arts. 11 a 16, 199, 200, 241 y 242",
+   "titulo": "Ecotasa, Fondo Municipal del Ambiente y descuentos verdes",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Crea una Ecotasa a cargo de las actividades que generan residuos especiales o grandes volúmenes (diez toneladas o más al año), afectada al Fondo Municipal del Ambiente, con un descuento del 50 % para quien separa y reduce residuos inorgánicos en origen. Prevé un 5 % de descuento en el Inmobiliario para quien incorpore energías renovables, con autorización del Concejo.",
+   "nota": "Se leyó en extractos de una copia del Código Ambiental subida a Scribd, sin número de ordenanza a la vista. El propio código manda regular la Ecotasa en la Ordenanza Tributaria; la de 2026 (N° 15.495) está publicada en resistencia.gob.ar pero no se leyó, así que no consta que la Ecotasa se cobre.",
+   "fuente": "https://es.scribd.com/document/523782010/Codigo-Ambiental-Ciudad-de-Resistencia",
+   "lat": -27.4514,
+   "lng": -58.9867
   },
   {
    "id": "corr-01",
