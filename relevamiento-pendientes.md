@@ -224,13 +224,13 @@ que falta puede ser la norma misma.
 
 ## Resto de las jurisdicciones
 
-Todavía sin tocar en esta pasada. Las de cobertura más débil, por cantidad de
-fichas:
+En curso, de la más débil a la más fuerte, por cantidad de fichas al empezar
+esta pasada:
 
 | Fichas | Jurisdicción |
 |---|---|
-| 7 | San Juan (completada, ver abajo) |
-| 2 | San Luis |
+| 7 | San Juan (hecha; tenía 2) |
+| 8 | San Luis (hecha; tenía 2) |
 | 3 | La Pampa |
 | 3 | Chaco |
 | 3 | Formosa |
@@ -296,6 +296,48 @@ Siguen abiertas:
   instrumento ecofiscal en sentido estricto; decidir si entra.
 - **Municipios**: sin relevar. Candidatos: Capital, Rivadavia, Rawson y Santa
   Lucía.
+
+### San Luis
+
+De 2 fichas a 8.
+
+**Fuentes.** El Boletín Oficial (`boletinoficial.sanluis.gov.ar`) publica
+completas las ediciones recientes, pero las de 2014 ya no están en línea. El
+digesto de la Cámara de Diputados migró a una aplicación nueva: las páginas
+viejas `NormaDetalle.asp` dan 404. Rentas (DPIP) publica en PDF las leyes
+tributarias y de promoción.
+
+- ~~**sanl-01, Ley IX-0697-2009.**~~ Leída. La ficha no sabía si la ley creaba
+  un fondo propio: lo crea, el Fondo de Bosques Nativos Sanluiseño (art. 10).
+- ~~**Fichas nuevas:**~~
+  - **sanl-02**: exención de Ingresos Brutos a renovables que venden al MEM.
+    Aparece en la Ley Impositiva 2026 y se repite en la 2027 (art. 96).
+  - **sanl-03**: bonificación del 25 % del Automotor a eléctricos e híbridos.
+  - **sanl-04**: tasas a residuos peligrosos, escalonadas por peligrosidad y
+    volumen.
+  - **sanl-05**: Plan de Incentivos de Energías Renovables (Ley IX-0921-2014).
+  - **sanl-06**: cargo tarifario afectado y Fondo de Fomento de Energías
+    Renovables (misma ley, arts. 17 a 20).
+  - **sanl-07**: Fomento Forestal (Ley VIII-0249-2004), con el Bono Verde y el
+    crédito por prevención de incendios.
+
+**Hallazgo para el informe.** La Ley IX-0921-2014 crea un cargo sobre la
+factura eléctrica para financiar un fondo de renovables, y manda fijarlo en la
+ley impositiva. Ni la 2026 ni la 2027 lo fijan. Es el mismo patrón de Santa
+Fe: el fondo existe por ley y su fuente de recursos nunca se activa. Con esto
+ya son cuatro casos en dos provincias.
+
+Siguen abiertas:
+
+- **sanl-05 y sanl-06**: texto leído en FAOLEX, no en fuente oficial. Falta el
+  BO del 31/12/2014 y saber si la ley se reglamentó. Una fuente secundaria de
+  2018 dice que no.
+- **sanl-06**: revisar el Código Tributario (Ley VI-0490-2005), donde también
+  podría estar definido el cargo.
+- **sanl-07**: confirmar si el Bono Verde se prorrogó tras su vencimiento de
+  2014 y leer la Ley VIII-0564-2007.
+- **sanl-02**: leer la Resolución 461-CRPEE-2025.
+- **sanl-m01** (municipio de San Luis): sigue débil y sin tocar en esta tanda.
 
 ---
 
