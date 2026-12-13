@@ -231,7 +231,7 @@ esta pasada:
 |---|---|
 | 7 | San Juan (hecha; tenía 2) |
 | 8 | San Luis (hecha; tenía 2) |
-| 3 | La Pampa |
+| 10 | La Pampa (hecha; tenía 3) |
 | 3 | Chaco |
 | 3 | Formosa |
 | 6 | Tucumán |
@@ -239,6 +239,10 @@ esta pasada:
 | 7 | Santiago del Estero |
 | 7 | Chubut |
 | 8 | La Rioja |
+
+Para cuando toque Catamarca: cargar la tasa de neumáticos de Belén (Ordenanza
+1.283/2022), que la Corte de Justicia provincial invalidó en noviembre de 2026
+(sentencias 6, 7 y 8/26).
 
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
@@ -338,6 +342,39 @@ Siguen abiertas:
   2014 y leer la Ley VIII-0564-2007.
 - **sanl-02**: leer la Resolución 461-CRPEE-2025.
 - **sanl-m01** (municipio de San Luis): sigue débil y sin tocar en esta tanda.
+
+### La Pampa
+
+De 3 fichas a 10.
+
+**Fuentes.** El digesto del Tribunal de Cuentas (`digesto.tcuentaslp.gob.ar`)
+tiene buena parte de las leyes con sus modificaciones. Rentas publica el Código
+Fiscal actualizado. La Ley 3.285 se leyó en la copia de Pampetrol.
+
+- ~~**Fichas nuevas:**~~
+  - **lapa-03 y lapa-04**: beneficios a la generación renovable y a la
+    generación distribuida (Ley 3.285).
+  - **lapa-05**: Fondo Específico para la Transición Energética.
+  - **lapa-06**: deducción para autos eléctricos, que desde 2026 reemplaza a la
+    exención que incluía a los híbridos.
+  - **lapa-07**: Fondo Ambiental Provincial (Ley 3.195).
+  - **lapa-08**: tasa anual a los residuos peligrosos.
+  - **lapa-m02**: tasa de neumáticos de Macachín, invalidada por el STJ.
+
+**Hallazgos para el informe.** El fondo pampeano es el contraejemplo del patrón
+de Santa Fe y San Luis: se nutre del 5 % de la renta petrolera y el decreto
+activó esa fuente desde enero de 2021. Y el caso Macachín marca hasta dónde
+puede llegar una tasa ambiental municipal sin ley que la habilite.
+
+Siguen abiertas:
+
+- **lapa-06**: leer la Impositiva 2027, aprobada el 19/11/2026 y todavía sin
+  texto publicado. Cambia el beneficio para eléctricos, y quizá para híbridos.
+- **lapa-08**: conseguir el anexo de tasas de la Ley 3.636 para saber si la tasa
+  sigue y con qué valores.
+- **lapa-05**: recaudación y ejecución del fondo; porcentaje vigente del cargo.
+- **lapa-02**: siguen sin aparecer los valores del aforo forestal.
+- **lapa-m01** (Santa Rosa): sin tocar en esta tanda.
 
 ---
 
