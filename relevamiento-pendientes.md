@@ -194,13 +194,14 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre treinta y siete. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre cuarenta y tres. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
 Gobernador Gálvez (sf-m25 a sf-m38), después Juan B. Molina y Reconquista, y en la
 tercera tanda otras catorce (sf-m45 a sf-m58). La cuarta sumó Ramona, María Teresa,
-Bustinza y Álvarez (sf-m59 a sf-m70).
+Bustinza y Álvarez (sf-m59 a sf-m70), y la quinta, Ceres, Monte Vera, Llambi
+Campbell, Helvecia, Arroyo Leyes y Arroyo Seco (sf-m71 a sf-m78).
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -295,7 +296,46 @@ Sud). Falta:
 - **San Jerónimo Sud (sf-m67)**: valor de la unidad fiscal e importe cobrado.
 - **María Teresa (sf-m62)**: Ordenanza 56/10, sobre bolsas, y cantidad de inscriptos.
 
-Método que dio mejor resultado: buscar en la web limitando el dominio a
+Quinta tanda (sf-m71 a sf-m78: Ceres, Monte Vera, Llambi Campbell, Helvecia,
+Arroyo Leyes, Arroyo Seco y una ficha nueva de Máximo Paz). Falta:
+
+- **Ceres (sf-m71)**: ver si se sigue cobrando la tasa de neumáticos y si hay
+  juicios (hay decretos contra Pirelli y Titan de 2022). La Ordenanza 1.906/2026
+  adhiere a un consorcio de residuos, sin aportes fijados.
+- **Monte Vera, Llambi Campbell y Arroyo Leyes (sf-m72, sf-m73 y sf-m75)**: valor
+  en pesos de la unidad. En Llambi Campbell, además, el destino de la Eco Tasa.
+- **Máximo Paz (sf-m76)**: valor del agro y si se cobra el arancel. Para sf-m45,
+  leer la Ordenanza 1.109/2022 y la Resolución 50/2022, sobre neumáticos.
+- **Arroyo Seco (sf-m77 y sf-m78)**: recaudación del fondo y reglamentación del
+  registro de actividades extractivas.
+- **Suardi**: leer las Ordenanzas 344/2026 y 354/2026 (convenio de residuos).
+- **El Trébol**: la Ordenanza 1.129/2016, art. 25, anuncia una «tasa ecológica» que
+  fijaría la tributaria; no se encontró.
+- **Calefones solares**: el Decreto provincial 1.098/2020 preveía que cada municipio
+  dictara una ordenanza con beneficios. No se buscó cuáles lo hicieron.
+
+Leídas en la quinta tanda y descartadas:
+
+- **Arroyo Seco**: Ordenanza 3.601/2026 (tasa fija a generadoras de electricidad,
+  «cualquiera sea la fuente»: no distingue renovables) y 3.663/2026 (reserva
+  costera: prevé proponer un fondo, no lo crea). De la 3.590/2026 (camiones de
+  arena) y la 3.502/2025 («Adoptá un Árbol») sólo se vio el extracto oficial.
+- **Sólo multas**: Monte Vera (1.467/13, 1.471/13 y 1.305/11), San Guillermo
+  (650/2026), San Javier (27/2026), El Trébol (1.389 y 1.523), Máximo Paz
+  (1.040/2021) y Serodino (10/2026).
+- **Sin instrumento, por palabras clave**: Villa Trinidad, La Criolla, Coronel
+  Domínguez (16/2025), Piamonte (36/22), Humberto Primo (2025) y Ceres (tributaria
+  2026).
+
+Método de la quinta tanda, el que más rindió: recorrer el índice de ordenanzas del
+sitio de cada municipio o del concejo. El de Arroyo Seco tiene un digesto con
+buscador (`arroyoseco.gov.ar/digesto`). Sin índice legible en forma automática,
+para revisar a mano: Hughes, Tostado, Pavón Arriba, Cayastá, Salto Grande, Villa
+Eloísa, San Jorge, San Jerónimo Norte, Roldán, Funes, Recreo, Laguna Paiva, Villa
+Constitución, Villa Ocampo, María Susana, Desvío Arijón y Las Rosas. No usar la
+página de ordenanzas de Coronel Arnold: está tomada por contenido basura.
+
+Método de la cuarta tanda: buscar en la web limitando el dominio a
 `santafe.gob.ar`, y revisar los sitios comunales, que a veces publican la
 tributaria completa (`ramona.gob.ar/ordenanzas.html`, `mariateresa.gob.ar/archivos`,
 `soldini.gob.ar/archivos`). Recorrer el Boletín edición por edición rinde poco.
@@ -304,7 +344,7 @@ Revisadas por palabras clave y descartadas: las tributarias de Humberto Primo,
 Villa Saralegui (35/2025), Margarita y Jacinto L. Arauz. Se miraron además, sin
 hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/2026.
 
-Buscados sin encontrar instrumentos: Arroyo Seco, Firmat, Las Parejas,
+Buscados sin encontrar instrumentos: Firmat, Las Parejas,
 Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no
 prueba que no existan. Sin buscar a fondo: Cañada de Gómez y Granadero
 Baigorria.
