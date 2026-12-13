@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 400,
+  "total": 407,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -115,6 +115,13 @@
    "lat": -34.0981,
    "lng": -59.0286,
    "instrumentos": 3
+  },
+  {
+   "municipio": "Belén",
+   "jurisdiccion": "Catamarca",
+   "lat": -27.65,
+   "lng": -67.03,
+   "instrumentos": 1
   },
   {
    "municipio": "San Fernando del Valle de Catamarca",
@@ -1274,8 +1281,9 @@
    "titulo": "Adhesión a la Ley 27.424 de generación distribuida",
    "tipo": "beneficio",
    "estado": "vigente",
+   "verificacion": "texto oficial leído",
    "descripcion": "Adhiere al régimen nacional de generación distribuida y declara exentos de impuestos provinciales durante cinco años a las actividades, bienes y servicios certificados en los fondos FODIS y FANSIGED, y a las inversiones certificadas que no usen esos fondos. Además ordena al Ejecutivo adecuar la Ley Impositiva y el Código Tributario con reducciones de alícuotas, diferimientos o certificados fiscales.",
-   "nota": "Sancionada el 28/11/2018 (Decreto 1759). Deroga lo que se oponga de la Ley 4.834 e invita a los municipios a adherir.",
+   "nota": "Sancionada el 28/11/2018 (Decreto 1759), BO 12/02/2019. Deroga lo que se oponga de la Ley 4.834 e invita a los municipios a adherir. La orden de adecuar la Ley Impositiva no se ve cumplida en la de 2026: en el texto de la Ley 5.927 no aparece ninguna mención a la generación distribuida ni a las energías renovables.",
    "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/792"
   },
   {
@@ -1286,20 +1294,22 @@
    "titulo": "Adhesión a la Ley 27.191 de energías renovables",
    "tipo": "beneficio",
    "estado": "vigente",
+   "verificacion": "texto oficial leído",
    "descripcion": "Adhiere al régimen nacional de fomento de renovables para generar electricidad y exime de Sellos y de Ingresos Brutos a las actividades que abarca. Excluye a quienes tengan deudas fiscales provinciales exigibles o condenas por delitos tributarios o económicos.",
-   "nota": "Sancionada el 31/10/2016, BO 11/11/2016. Complementa la Ley provincial 5.273, que no se relevó.",
+   "nota": "Sancionada el 31/10/2016, BO 11/11/2016. Complementa la Ley 5.273 (cata-06), que ya daba las mismas exenciones a la energía eólica, la solar y las demás actividades de la Ley 26.190. El proyecto de Ley Impositiva 2027, enviado el 30/11/2026, lleva a 0 % el Impuesto de Sellos para todas las operaciones; si se aprueba, la parte de Sellos de este beneficio pierde efecto práctico.",
    "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/154"
   },
   {
    "id": "cata-03",
    "jurisdiccion": "Catamarca",
    "nivel": "provincial",
-   "norma": "Ley 5.311 (2010)",
+   "norma": "Ley 5.311 (2010), arts. 36 a 38; Decreto 1.663/2011",
    "titulo": "Fondo Provincial de Bosques Nativos",
    "tipo": "fondo",
    "estado": "vigente",
-   "descripcion": "Junto con el ordenamiento de los bosques nativos crea un fondo provincial que sólo puede usarse para aplicar la ley. Se financia con tasas por permisos, inspecciones y guías forestales, multas, partidas presupuestarias y el 30% de lo que la provincia recibe del fondo nacional de la Ley 26.331.",
-   "nota": "Arts. 36 a 38. Reglamentada por Decreto 1663/2011. El informe nacional 2023 no registra actualización del OTBN; la ficha de Fundación Vida Silvestre 2022 lo da por vencido con una propuesta de actualización en curso y ordena 2.433.682 ha (24% rojo, 63% amarillo, 13% verde). A mayo de 2021 la Provincia había recibido $104.477.455 del fondo nacional, con $78.198.183 (75%) de rendiciones aprobadas, y le correspondía el 4,4% del reparto según la Res. COFEMA 497/2022; 25.764 ha estaban bajo planes vigentes en 2021. La Ley 5.927 (impositiva 2026) y la Ley 5.948 (plástico reciclado, 2026) se cargan como fichas nuevas.",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Junto con el ordenamiento de los bosques nativos crea un fondo provincial que sólo puede usarse para aplicar la ley. Se financia con tasas, multas, partidas presupuestarias, venta de productos forestales y el 30% de lo que la provincia recibe del fondo nacional de la Ley 26.331. El decreto prevé tasas anuales por inscripción de carpinterías, aserraderos, acopiadores, transportistas y grandes consumidores de leña, tasas de inspección y un derecho de desmonte que se gradúa según la superficie, la zona y la complejidad de la tarea.",
+   "nota": "Los saldos no usados quedan en el fondo. El decreto deja varios incisos «sin reglamentar» y no se encontraron los importes de las tasas ni del derecho de desmonte, que es la pieza más claramente ecofiscal. El decreto está en https://digesto.catamarca.gob.ar/digesto/crearpdf/decreto/4499. El informe nacional 2023 no registra actualización del OTBN; la ficha de Fundación Vida Silvestre 2022 lo da por vencido con una propuesta de actualización en curso y ordena 2.433.682 ha (24% rojo, 63% amarillo, 13% verde). A mayo de 2021 la Provincia había recibido $104.477.455 del fondo nacional, con $78.198.183 (75%) de rendiciones aprobadas, y le correspondía el 4,4% del reparto según la Res. COFEMA 497/2022; 25.764 ha estaban bajo planes vigentes en 2021.",
    "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/47"
   },
   {
@@ -3481,14 +3491,14 @@
    "id": "cata-04",
    "jurisdiccion": "Catamarca",
    "nivel": "provincial",
-   "norma": "Ley 5.927 (2025), Ley Impositiva 2026 y modificaciones al Código Tributario",
-   "titulo": "Categoría propia para vehículos eléctricos en el Impuesto a los Automotores",
+   "norma": "Ley 5.927 (2025), Ley Impositiva 2026, art. 10",
+   "titulo": "Alícuota menor para vehículos eléctricos e híbridos en el Impuesto a los Automotores",
    "tipo": "beneficio",
-   "estado": "a verificar",
-   "verificacion": "fuente secundaria",
-   "descripcion": "La ley impositiva 2026 fija la unidad tributaria en $101,50 y alícuotas de ingresos brutos entre 0,75% y 7%, e introduce en el impuesto automotor categorías diferenciadas para vehículos convencionales, productivos y eléctricos.",
-   "nota": "Dato tomado de un boletín profesional (Auren, diciembre de 2025) y de la ficha del Blog del Contador (09/01/2026, vinculada al Decreto 1.679), ambos sin el texto. No se confirmó si la categoría de eléctricos implica una alícuota menor o una exención, ni la fecha de BO; el texto completo es pago o está en el BO de Catamarca, que no abrió.",
-   "fuente": "https://auren.com/ar/wp-content/uploads/2025/12/RSNF-867.pdf"
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los autos, motos y ciclomotores híbridos, eléctricos o con otras energías alternativas, originales de fábrica, pagan una alícuota del 1,5 % (Categoría D), contra el 2 % de los autos y motos convencionales.",
+   "nota": "Sancionada el 04/12/2025 (Decreto 1.679 del 16/12/2025), Ed. Compl. N° 3 del BO 101 del 19/12/2025. La ventaja es de medio punto y es la misma alícuota que pagan camiones y colectivos. Trata igual a híbridos y eléctricos puros. Además, los vehículos de veinte años o más están exentos, sea cual sea su tecnología, lo que juega en contra de la señal ambiental. El proyecto de Impositiva 2027, enviado el 30/11/2026, mantiene categorías y alícuotas según El Ancasti; al 13/12/2026 no se vio sancionado.",
+   "fuente": "https://dgrentas.arcat.gob.ar/leyes_Decretos/2026/legislacion_leyes%20y%20decretos_2026_ley5927.pdf"
   },
   {
    "id": "cata-05",
@@ -3502,6 +3512,84 @@
    "descripcion": "Obliga a que los envases plásticos (en especial PET) que ingresan por primera vez al mercado provincial contengan al menos 25% de material reciclado, con mínimos menores (20%, 15% y 10%) cuando el residuo se recolecta, se recicla o se envasa en Catamarca. La autoridad de aplicación (Ministerio de Agua, Energía y Medio Ambiente) lleva un registro y emite certificados; las multas no bajan de cinco salarios mínimos por kilogramo y los municipios que participen del control pueden recibir parte de lo recaudado por sanciones. Anuncia beneficios e incentivos para quienes reciclan, a definir por reglamentación.",
    "nota": "Publicada en el BO el 21/07/2026 según el resumen profesional (fecha de sanción no informada); reglamentación prevista en 90 días y período de adecuación de 12 meses. El contenido fiscal es débil (reparto de multas e incentivos a reglamentar): puede no calificar como instrumento ecofiscal hasta que se dicten los incentivos.",
    "fuente": "https://beccarvarela.com/novedades/fomento-del-uso-de-plastico-reciclado-en-envases-comercializados-en-la-provincia-de-catamarca-ley-n-5-948/"
+  },
+  {
+   "id": "cata-06",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 5.273 (2009), arts. 2 a 4; Decreto 712",
+   "titulo": "Exenciones a la energía eólica, solar y demás renovables",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Primera ley catamarqueña del tema: adhiere a las Leyes nacionales 25.019 y 26.190 y exime de Sellos y de Ingresos Brutos a las actividades y proyectos que abarcan. Prevé líneas de crédito provinciales para financiarlos. Quedan afuera quienes deban impuestos provinciales o tengan condenas por delitos tributarios o económicos.",
+   "nota": "La Ley 5.490 (cata-02) la complementa para el régimen posterior de la Ley 27.191. En los artículos leídos no hay plazo para las exenciones. No se verificó si las líneas de crédito se abrieron ni qué proyectos usan el beneficio.",
+   "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/444"
+  },
+  {
+   "id": "cata-07",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 4.977 (1999), art. 2; Decreto 1.086",
+   "titulo": "Adhesión a la Ley 25.080: exenciones a los bosques cultivados",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adhiere al régimen nacional de inversiones en bosques cultivados y exime de Sellos, del Impuesto Inmobiliario sobre la superficie forestada y la aledaña, y de Ingresos Brutos a los productos de los proyectos provinciales beneficiados.",
+   "nota": "Sancionada el 29/07/1999, publicada el 07/09/1999; el digesto la da por vigente. No accede quien tenga deudas exigibles de impuestos provinciales. No se relevaron proyectos beneficiados. La Impositiva 2026 suma, aparte, alícuota 0 % de Ingresos Brutos a la plantación y conservación de bosques, pero en iguales términos que a otras actividades primarias.",
+   "fuente": "https://digesto.catamarca.gob.ar/ley/ley_detail/499"
+  },
+  {
+   "id": "cata-08",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 2.577 (Ley de Aguas), arts. 234 y 237; Decreto OSP 1.148/2010, modificado por Decreto OP 1.593/2014; Resolución MAEMA 104/2024",
+   "titulo": "Canon por uso del agua pública, con coeficiente minero",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "fuente oficial",
+   "descripcion": "Todos los usuarios de agua pública pagan un canon, en general por volumen. En 2024 se fijó en $ 3,69 por metro cúbico para el agua subterránea y en $ 0,35 a $ 0,52 de valor base para la superficial de uso industrial, minero o de poblaciones. El valor base de la superficial se multiplica según el uso: 1 para riego y ganadería, 3 para abastecimiento de poblaciones, 16 para industria y 36 para minería. En las zonas de tutela el canon subterráneo se duplica, y el superficial puede duplicarse.",
+   "nota": "El decreto de 2010 justifica el cobro volumétrico en la protección del recurso y obliga a instalar caudalímetros. Los dos decretos se leyeron en el digesto, sin sus anexos; la resolución, en una copia del BO 42 del 24/05/2024 subida a Scribd (https://es.scribd.com/document/965049507). Una página sectorial informa que la Resolución 227/2024 llevó el valor superficial minero también a $ 3,69; no se pudo leer. Fundar calcula que, con el coeficiente 36, la minería paga $ 132,84 por metro cúbico (diciembre de 2025) y señala que el canon no se actualizó entre 2014 y 2021 ni entre mayo de 2024 y el cierre de su informe. No se confirmó si hubo actualización en 2026, ni un destino ambiental de lo recaudado.",
+   "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/decreto/4810"
+  },
+  {
+   "id": "cata-09",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 5.642 (2020), arts. 3 y 5; Decreto 1.118",
+   "titulo": "Regalías mineras: reparto que reconoce a los departamentos que aportan el agua",
+   "tipo": "presupuestario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Distribuye las regalías mineras: 35 % para el departamento donde está el yacimiento, 5 % para los departamentos que aportan recursos hídricos a un yacimiento ubicado en otro, y el resto para la Provincia. Todo se canaliza por fondos fiduciarios con rendición semestral.",
+   "nota": "BO 07/07/2020. El 5 % compensa a quien pone el agua, pero el dinero no tiene destino ambiental: va a obras y desarrollo productivo. Por eso su carácter ecofiscal es parcial. El Presupuesto 2026 (Ley 5.928, art. 5) estima $ 7.256.897.984 de regalías. En octubre de 2026 un diputado provincial denunció una diferencia de $ 3.251 millones en los fondos, según la prensa; no se verificó.",
+   "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/265"
+  },
+  {
+   "id": "cata-10",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 4.865 (1995); Decreto 85",
+   "titulo": "Adhesión al régimen de residuos peligrosos y su tasa",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "Adhiere a la Ley nacional 24.051 y crea el registro provincial de generadores y operadores de residuos peligrosos. La ley nacional prevé una tasa anual de evaluación y fiscalización, con un tope del 1 % de la utilidad presunta de la actividad que genera los residuos (art. 16).",
+   "nota": "No se encontró ninguna norma provincial que fije el valor de la tasa ni constancia de que se cobre: que se aplique en Catamarca es una inferencia a partir de la adhesión.",
+   "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/497"
+  },
+  {
+   "id": "cata-11",
+   "jurisdiccion": "Catamarca",
+   "nivel": "provincial",
+   "norma": "Ley 5.681 (2020), modificada por Decreto Acuerdo 218/2023; Decreto 2.515",
+   "titulo": "Residuos urbanos: aporte de los productores y sistema de depósito y devolución",
+   "tipo": "marco",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "Permite que la reglamentación obligue a quienes ponen productos en el mercado a gestionar los residuos que generan, a contribuir a los costos del sistema público de gestión o a aplicar un sistema de depósito y devolución, en el que el usuario recupera el dinero al devolver el envase. Crea la agencia provincial del área, que se financia entre otros recursos con las multas.",
+   "nota": "No se encontró que la reglamentación haya activado ninguna de esas obligaciones. Las multas por no separar residuos van de 3.000 a 5.000 unidades tributarias para particulares y de 5.000 a 9.000 para comercios e industrias. Importa para el informe: es la base legal provincial más cercana a la responsabilidad extendida del productor, justamente lo que le faltó a la tasa de neumáticos de Belén (cata-m02). Se leyó en extractos del digesto.",
+   "fuente": "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/9"
   },
   {
    "id": "sant-04",
@@ -5585,10 +5673,26 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "El municipio capitalino sostiene con inversión propia un sistema de recolección diferenciada, Puntos GIRO para reciclables, voluminosos y especiales, y una planta en Valle Chico que transforma plástico en madera plástica. Desde junio de 2026 las escuelas municipales funcionan como puntos verdes y reciben, a cambio del plástico juntado, bancos, mesas y cestos de madera plástica equivalentes al material entregado, con premios para la escuela que más junte; en la misma jornada se entregaron más de 300 árboles del vivero municipal.",
-   "nota": "No se identificó la norma que crea el programa GIRO ni su presupuesto (la nota de lanzamiento habla de una 'importante inversión' sin monto): https://www.catamarcaciudad.gob.ar/gustavo-saadi-lanzo-el-programa-giro-que-cambiara-el-metodo-de-recoleccion-de-residuos-en-la-ciudad/ . El municipio presentó al Concejo una nueva Ordenanza Fiscal 2026 (19/11/2025) que no pudo leerse; conviene revisar si incorpora tasas o beneficios ambientales.",
+   "nota": "No se identificó la norma que crea el programa GIRO ni su presupuesto (la nota de lanzamiento habla de una 'importante inversión' sin monto): https://www.catamarcaciudad.gob.ar/gustavo-saadi-lanzo-el-programa-giro-que-cambiara-el-metodo-de-recoleccion-de-residuos-en-la-ciudad/ . Se revisó por búsqueda de términos la Ordenanza Impositiva 2026 (N° 8849/25, Boletín Municipal 91/2025), en una copia que puede estar incompleta, y no aparecieron tasas ni beneficios ambientales. La Ordenanza Fiscal no se leyó.",
    "fuente": "https://www.catamarcaciudad.gob.ar/el-intendente-gustavo-saadi-encabezo-el-juramento-ambiental-2026-e-inauguro-el-sistema-de-ecocanje-en-las-escuelas-municipales/",
    "lat": -28.4696,
    "lng": -65.7852
+  },
+  {
+   "id": "cata-m02",
+   "jurisdiccion": "Catamarca",
+   "nivel": "municipal",
+   "municipio": "Belén",
+   "norma": "Ordenanza 1.283/2022",
+   "titulo": "Tasa por almacenamiento, traslado y reciclado de neumáticos (declarada ilegítima)",
+   "tipo": "tributario",
+   "estado": "cancelado",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio cobraba a los fabricantes una tasa por almacenar, trasladar y reciclar los neumáticos fuera de uso. La Corte de Justicia de Catamarca declaró ilegítima la ordenanza y anuló los decretos y las liquidaciones. Entendió que el municipio no tiene competencia para imponer la responsabilidad extendida del productor y que no acreditó haber prestado el servicio.",
+   "nota": "Sentencia definitiva 8/26 del 12/11/2026 (Corte 069/2022, Bridgestone), leída en su parte resolutiva y votos finales; las liquidaciones de esa causa sumaban $ 23.482.560. Hay otras dos sentencias sobre la misma tasa (6/26 y 7/26). No se vio el resultado de las causas de Michelin. No se leyó la ordenanza ni se comprobó si el municipio la derogó. Sigue la línea del caso Macachín (lapa-m02).",
+   "fuente": "https://jurisprudencia.juscatamarca.gob.ar/consulta/public/sentencia/5507",
+   "lat": -27.65,
+   "lng": -67.03
   },
   {
    "id": "sant-m01",

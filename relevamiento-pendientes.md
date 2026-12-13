@@ -235,14 +235,10 @@ esta pasada:
 | 7 | Chaco (hecha; tenía 3) |
 | 5 | Formosa (hecha; tenía 3) |
 | 11 | Tucumán (hecha; tenía 6) |
-| 6 | Catamarca |
+| 13 | Catamarca (hecha; tenía 6) |
 | 7 | Santiago del Estero |
 | 7 | Chubut |
 | 8 | La Rioja |
-
-Para cuando toque Catamarca: cargar la tasa de neumáticos de Belén (Ordenanza
-1.283/2022), que la Corte de Justicia provincial invalidó en noviembre de 2026
-(sentencias 6, 7 y 8/26).
 
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
@@ -464,6 +460,49 @@ Siguen abiertas:
   Sólo aparecen el retiro especial de residuos, a costo convenido, y aranceles
   de arbolado.
 - **tucu-m01** (Yerba Buena): sin tocar en esta tanda.
+
+### Catamarca
+
+De 6 fichas a 13.
+
+**Fuentes.** El digesto (`digesto.catamarca.gob.ar/digesto/crearpdf/ley/<id>` y
+`/decreto/<id>`) se puede leer, aunque su numeración interna no coincide con el
+número de la norma. La verificación automática de enlaces da 403; no están
+caídos. Los decretos figuran sin anexos.
+
+- ~~**cata-04, Ley 5.927.**~~ Leída: eléctricos e híbridos pagan 1,5 % contra 2 %.
+- ~~**cata-02, Ley 5.273 sin relevar.**~~ Leída y cargada como **cata-06**.
+- ~~**cata-03, decreto reglamentario.**~~ Leído: prevé un derecho de desmonte
+  graduado por superficie y zona, sin importes a la vista.
+- ~~**Tasa de neumáticos de Belén.**~~ Cargada como **cata-m02**, cancelada.
+- ~~**Otras fichas nuevas:**~~ **cata-07** (bosques cultivados), **cata-08**
+  (canon de agua con coeficiente minero), **cata-09** (regalías mineras y
+  departamentos que aportan el agua), **cata-10** (residuos peligrosos) y
+  **cata-11** (residuos urbanos, aporte de los productores).
+
+**Hallazgos para el informe.** El canon de agua tiene una señal fuerte en el
+diseño (la minería multiplica por 36) que se licúa porque el valor se actualiza
+de a saltos. Y la provincia tiene una ley que permite la responsabilidad
+extendida del productor (cata-11), pero Belén quiso cobrarla por ordenanza y
+perdió.
+
+Siguen abiertas:
+
+- **cata-08**: leer la Resolución 227/2024 y los anexos del Decreto 1.148/2010;
+  confirmar si hubo actualización en 2026 y si el coeficiente 36 rige también
+  para el agua subterránea.
+- **cata-03**: importes del derecho de desmonte y de las tasas forestales.
+- **cata-10**: si la tasa de residuos peligrosos tiene valor fijado.
+- **cata-11**: reglamentación de las obligaciones de los productores.
+- **cata-04, cata-02, cata-06 y cata-07**: revisar cuando se sancione la
+  Impositiva 2027. El proyecto lleva Sellos a 0 % para todos, y dejaría sin
+  efecto práctico esas exenciones.
+- **cata-m02**: leer la ordenanza y buscar el resultado de las causas de
+  Michelin.
+- **cata-05**: el texto de la Ley 5.948 todavía no está en el digesto.
+- **cata-m01**: leer la Ordenanza Fiscal de la capital.
+- Fideicomiso del Salar del Hombre Muerto: nació de un reclamo por el canon de
+  agua, pero se conoce sólo por fuentes secundarias. Evaluar si merece ficha.
 
 ---
 
