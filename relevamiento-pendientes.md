@@ -152,16 +152,18 @@ hasta noviembre de 2026.
 
 Siguen abiertas:
 
-- **sf-m06**, la ordenanza de arbolado que la prensa ubicó en diciembre de
-  2025: **no está en el digesto**, y no es un retraso de carga. Las
-  sancionadas ese mes son las 10.882 a 10.891 y ninguna es de la materia.
-  **Pendiente manual**: consultarlo en el Concejo Municipal.
+- ~~**sf-m06**, la ordenanza de arbolado que la prensa ubicó en diciembre de
+  2025.~~ Sí existe y está en el digesto: es la **10.874/2025**, sancionada el
+  4/12/2025 y promulgada el 30/12/2025. La búsqueda anterior sólo había mirado
+  las 10.882 a 10.891. Crea el Fondo Municipal de Arbolado (arts. 44 y 45).
+  Falta saber cuánto se presupuestó y ejecutó.
 - **sf-m04**, el canje de reciclables: no se localizó ordenanza. Puede
   apoyarse en la de Basura Cero.
 - **El articulado de todas ellas.** Las normas de Rosario están publicadas
   como imagen escaneada: lo verificado es el registro oficial —número, año,
   asunto, fechas, estado y relaciones—, no el texto de los artículos. Para
-  sf-m03 queda confirmar que los arts. 29 y 30 son los de compras públicas, y
+  sf-m03 (los escaneos ya se pueden leer con OCR local: falta descargar el
+  PDF) queda confirmar que los arts. 29 y 30 son los de compras públicas, y
   para sf-17 el artículo del Código Tributario que fija la tasa.
 
 ### Rafaela
@@ -176,6 +178,10 @@ Siguen abiertas:
 
 Sigue abierto:
 
+- **sf-m24** (Ordenanza 5.331/2021, fitosanitarios): el Concejo aprobó una
+  modificación de ocho artículos el **10/12/2026**. Sólo se la conoce por la
+  prensa, que no menciona cambios en el canon. Cotejar el texto cuando se
+  publique, junto con la Tributaria 2027 (valor de la UCM).
 - El Instituto para el Desarrollo Sustentable publica una lista de 16
   ordenanzas ambientales y **9 no están en el relevamiento**: 2.992 (Crecer
   Juntos), 3.243 (condiciones de empresas), 4.392 (creación del Arboretum),
@@ -188,18 +194,52 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre nueve:
-Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa Fe, Santo Tomé,
-Sunchales y Venado Tuerto.
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre diecisiete. A
+los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
+Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
+Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
+Gobernador Gálvez (sf-m25 a sf-m38).
 
-**Villa Gobernador Gálvez** es el primer candidato y quedó a medias: su
-Ordenanza Tributaria 3.209/2025 está publicada como PDF oficial en
-`vggmunicipalidad.gov.ar`, pero son 36 páginas escaneadas sin texto
-extraíble. **Pendiente manual**: leerla con OCR o pedir la versión digital.
+**Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
+tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
+y marzo: `santafe.gob.ar/boletinoficial/ver.php?seccion=AAAA/AAAA-MM-DDavisospriv.html`.
+Es la mejor fuente para localidades sin digesto propio.
 
-Otros candidatos por tamaño, todos con concejo deliberante propio:
-Reconquista, Funes, Granadero Baigorria, Casilda, Cañada de Gómez, Firmat,
-Rufino, San Jorge, Las Parejas, Arroyo Seco.
+Quedó abierto en las fichas nuevas:
+
+- **Timbúes (sf-m28 a sf-m30)**: se leyó la Tributaria 2023. La 2026
+  (Ordenanza 160/2025) está publicada en `timbues.gob.ar` (detalle 1250), pero
+  el PDF no abre. **Pendiente manual**: descargarlo con el navegador y
+  comprobar si sigue la tasa ambiental y con qué valores.
+- **Ricardone (sf-m31 y sf-m32)**: se leyó la impositiva 2025; falta hallar la
+  2026, el valor vigente de la Tasa de Volcamiento y las Ordenanzas 24/2008,
+  10/2012, 33/2012 y 14/2018.
+- ~~**Villa Gobernador Gálvez**: Tributaria 3.209/2025 escaneada.~~ Leída con
+  OCR (sf-m26 y sf-m27). Faltan la modificatoria 3.212/2025 y la Ordenanza
+  2.304/2015 de antenas.
+- **San Jerónimo Sud (sf-m34)**: falta el valor de la Unidad Fiscal.
+
+Leídas y descartadas, para no repetir el trabajo:
+
+- **Timbúes, Ordenanza 135/2025** (competitividad portuaria): menciona
+  energías renovables y estándares ambientales, pero sólo da facilidades
+  administrativas y excluye ampliar el beneficio fiscal por ese motivo.
+- **General Lagos, Ordenanza 2/2026** (antenas, art. 37, y tasa de $13.900 por
+  camión, art. 38) y **Avellaneda, Ordenanza 2.211** (antenas, arts. 180 a
+  187): retribuyen control edilicio o infraestructura, sin componente
+  ambiental. La de Villa Gobernador Gálvez sí se cargó porque mide radiaciones.
+
+Pistas con norma ubicada y sin leer: Tartagal (Ordenanza 460/2026, que remite a
+la 241/2011 de fitosanitarios; Boletín del 4/2/2026), Sunchales (Ordenanza
+3.221/2025, presupuesto con fondo para la planta de residuos, y 3.268/2025),
+Santa Isabel (Ordenanza 60/2024, cargo por poda), Reconquista (Ordenanzas
+7.920/2016 y 9.255/2024), Funes (Ordenanza 1.913/2025) y Máximo Paz (Ordenanza
+1.244/2026).
+
+Buscados sin encontrar instrumentos: Arroyo Seco, Casilda, Firmat, Las Parejas,
+Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no
+prueba que no existan. Sin buscar a fondo: Cañada de Gómez y Granadero
+Baigorria.
 
 ### Programas municipales sin norma identificada
 
