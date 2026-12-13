@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 477,
+  "total": 485,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -355,6 +355,20 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Arroyo Leyes",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.5604,
+   "lng": -60.5192,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Arroyo Seco",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.1581,
+   "lng": -60.5119,
+   "instrumentos": 2
+  },
+  {
    "municipio": "Avellaneda",
    "jurisdiccion": "Santa Fe",
    "lat": -29.1175,
@@ -373,6 +387,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.0447,
    "lng": -61.1642,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Ceres",
+   "jurisdiccion": "Santa Fe",
+   "lat": -29.8819,
+   "lng": -61.9451,
    "instrumentos": 1
   },
   {
@@ -411,10 +432,24 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Helvecia",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.1024,
+   "lng": -60.0889,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Juan B. Molina",
    "jurisdiccion": "Santa Fe",
    "lat": -33.4938,
    "lng": -60.5108,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Llambi Campbell",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.1842,
+   "lng": -60.7477,
    "instrumentos": 1
   },
   {
@@ -436,13 +471,20 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.4832,
    "lng": -60.9561,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Melincué",
    "jurisdiccion": "Santa Fe",
    "lat": -33.6611,
    "lng": -61.457,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Monte Vera",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.5168,
+   "lng": -60.6787,
    "instrumentos": 1
   },
   {
@@ -3295,6 +3337,134 @@
    "fuente": "https://www.on24.com.ar/politica-secciones/santa-fe-la-comuna-de-alvarez-dispuso-la-creacion-de-una-insolita-tasa-de-neumaticos/",
    "lat": -33.1281,
    "lng": -60.8062
+  },
+  {
+   "id": "sf-m71",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Ceres",
+   "norma": "Ordenanza 1.686/2020 (13/11/2020), art. 6, modificada por la Ordenanza 1.778/2022 (11/8/2022)",
+   "titulo": "Tasa por almacenamiento, traslado y reciclado de neumáticos fuera de uso",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor. Están exentos los contribuyentes de Ceres inscriptos en el registro de inspección local. Desde agosto de 2022 va de $600 por moto, $2.500 por auto y $3.200 por camioneta a $330.000 por neumático fuera de ruta; las bicicletas no pagan. Quemar o volcar neumáticos se multa con diez veces la tasa.",
+   "nota": "Leídas las dos ordenanzas en el sitio del Concejo (la modificatoria: https://concejodeceres.com/?p=4624). Se llegó a cobrar: el Decreto 462/2022 le determinó $623.700 a Pirelli (https://ceres.gob.ar/decretos/2022/julio/DECRETO-0462-2022.pdf) y el 475/2022 rechazó la impugnación de Titan Argentina. No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas sobre neumáticos de otras diez localidades (ver sf-m48 a sf-m57). La tributaria 2026 (Ordenanza 1.901/2025) no la menciona, y no se comprobó si se sigue cobrando.",
+   "fuente": "https://concejodeceres.com/?p=4048",
+   "lat": -29.8819,
+   "lng": -61.9451
+  },
+  {
+   "id": "sf-m72",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Monte Vera",
+   "norma": "Ordenanza Tributaria 74/2026 (6/1/2026), art. 13",
+   "titulo": "Ecoarancel para el ambiente y los residuos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cargo mensual de 4 unidades fiscales para los inmuebles urbanos, suburbanos y rurales. Se destina al cuidado del ambiente y a pagar parte de la gestión de residuos. Es igual para todos: no depende de cuántos residuos genera cada uno.",
+   "nota": "La unidad fiscal se actualiza cada trimestre con una fórmula (art. 3). No se encontró su valor en pesos.",
+   "fuente": "https://www.montevera.gob.ar/imagenes/ordenanzas/920.pdf",
+   "lat": -31.5168,
+   "lng": -60.6787
+  },
+  {
+   "id": "sf-m73",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Llambi Campbell",
+   "norma": "Ordenanza Tributaria 2.585/25 (15/12/2025, ejercicio 2026), art. 36, inc. b",
+   "titulo": "Eco Tasa por inmueble",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cargo fijo de 0,78 unidades tributarias por inmueble, igual para todas las categorías, que se suma a la tasa de inmuebles.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Fuera del nombre, la norma no explica para qué se cobra ni a qué se destina: el componente ambiental está sin confirmar. La unidad se ajusta cada trimestre según el cemento, el gasoil y los precios al consumidor (art. 121); no se encontró su valor en pesos.",
+   "fuente": "https://llambicampbell.com.ar/ordenanzatributaria2026.pdf",
+   "lat": -31.1842,
+   "lng": -60.7477
+  },
+  {
+   "id": "sf-m74",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Helvecia",
+   "norma": "Ordenanza Tributaria 3/2025 (30/12/2025, ejercicio 2026), derechos de actuación, punto 44",
+   "titulo": "Arancel por autorizar aplicaciones de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Evaluar o autorizar una aplicación de fitosanitarios cuesta $32.110.",
+   "nota": "Retribuye un trámite: no varía según la superficie ni el producto.",
+   "fuente": "https://www.helvecia.gob.ar/wp-content/uploads/2025/04/ORD.003-2025-tributaria-2026-.pdf",
+   "lat": -31.1024,
+   "lng": -60.0889
+  },
+  {
+   "id": "sf-m75",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arroyo Leyes",
+   "norma": "Ordenanza 19/2026 (20/8/2026), art. 8",
+   "titulo": "Cargo por retirar restos de poda fuera de temporada",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Retirar restos de poda fuera de la temporada cuesta 30 unidades fijas por camionada de hasta 5 metros cúbicos. Entre junio y agosto, el retiro no tiene cargo adicional. El servicio se puede negar si la poda está mezclada con otros residuos.",
+   "nota": "Vale 30 unidades o lo que fije la tributaria vigente. No se encontró el valor de la unidad en pesos. La ordenanza también prevé multas de 30 a 700 unidades y la obligación de reponer ejemplares.",
+   "fuente": "https://www.arroyoleyes.gob.ar/imagenes/ordenanzas/32.pdf",
+   "lat": -31.5604,
+   "lng": -60.5192
+  },
+  {
+   "id": "sf-m76",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Máximo Paz",
+   "norma": "Ordenanza 992/2020 (5/5/2020), art. 6",
+   "titulo": "Arancel por aplicación de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada aplicación paga 40 agros si el lote tiene menos de 30 hectáreas y 60 agros si es más grande. El agro es una unidad cuyo valor fija el Colegio de Ingenieros Agrónomos.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. El art. 9 exime del arancel a la aplicación aérea, que está prohibida en los primeros 1.500 metros desde el límite agronómico. No se encontró el valor del agro. La tributaria 2026 (1.244/2026) no menciona este arancel y no se comprobó si se cobra.",
+   "fuente": "https://www.maximopaz.gob.ar/uploads/ordenanzas/2020-992%20Nueva%20FITOSANITARIOS%202020.pdf",
+   "lat": -33.4832,
+   "lng": -60.9561
+  },
+  {
+   "id": "sf-m77",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arroyo Seco",
+   "norma": "Ordenanza Tributaria 3.256/2024, art. 30, según la Ordenanza 3.499/2025 (11/11/2025), art. 5",
+   "titulo": "Fondo Saneamiento, para obras de medio ambiente",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los contribuyentes de las tasas municipales pagan un aporte obligatorio de $301,29 por mes. Se destina a obras de infraestructura para el mantenimiento del medio ambiente y la ecología en general.",
+   "nota": "El nombre del fondo sale del texto ordenado que publica el digesto municipal (https://arroyoseco.gov.ar/digesto/normativa.php?id=90). El destino está definido en términos amplios. No se relevó cuánto recauda ni en qué se gastó, ni si el importe cambió después de noviembre de 2025.",
+   "fuente": "https://arroyoseco.gov.ar/digesto/descargar.php?id=261",
+   "lat": -33.1581,
+   "lng": -60.5119
+  },
+  {
+   "id": "sf-m78",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arroyo Seco",
+   "norma": "Ordenanza 3.589/2026 (16/6/2026), que agrega los arts. 125 bis a 125 septies a la Ordenanza Tributaria 3.256/2024",
+   "titulo": "Tasa de fiscalización de excavaciones, extracción de suelo y cavas",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien extrae suelo con fines comerciales paga 31.000 módulos tributarios al inscribirse en un registro y 90 módulos por cada metro cúbico extraído. La tasa paga los controles, incluidos los de protección ambiental y los de recomposición de los predios. Extraer sin permiso se multa con hasta cinco veces el valor de la habilitación.",
+   "nota": "Con el módulo a $257 (Ordenanza 3.515/2026) son unos $7.967.000 por la inscripción y $23.130 por metro cúbico (cálculo propio). No se encontró la reglamentación del registro ni se comprobó si ya se cobra.",
+   "fuente": "https://arroyoseco.gov.ar/digesto/descargar.php?id=322",
+   "lat": -33.1581,
+   "lng": -60.5119
   },
   {
    "id": "buen-04",
