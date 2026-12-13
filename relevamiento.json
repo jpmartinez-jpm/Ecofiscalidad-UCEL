@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 393,
+  "total": 395,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -1469,13 +1469,14 @@
    "id": "form-01",
    "jurisdiccion": "Formosa",
    "nivel": "provincial",
-   "norma": "Ley 1.552 (2010), actualizada por Ley 1.660 (2018)",
-   "titulo": "OTBN: canal de compensaciones de la Ley 26.331",
-   "tipo": "gasto",
-   "estado": "a verificar",
-   "descripcion": "Ordenamiento territorial de los bosques nativos que permite a la provincia canalizar las compensaciones del fondo nacional de la Ley 26.331 hacia titulares con planes aprobados.",
-   "nota": "No se pudo confirmar que la ley provincial tenga contenido fiscal propio (fondo, tasa o exención), y el informe nacional 2023 indica que en 2021 la provincia no tenía planes activos. Se incluye sólo como punto de partida y podría no calificar como instrumento ecofiscal. Es la jurisdicción con información más débil.",
-   "fuente": "https://argentina.gob.ar/sites/default/files/inf._de_implementacion_2023_-_reporte_5.pdf"
+   "norma": "Ley 1.314 (Código Rural, 2000), arts. 135 y 136; Ley 1.660 (2018), arts. 32 y 47",
+   "titulo": "Fondo Provincial de Bosques",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "descripcion": "Fondo acumulativo que se integra con aforos, derechos de inspección, tasas de guías, multas, decomisos y partidas presupuestarias, y se destina a bosques fiscales, investigación, arbolado de caminos y fomento de la forestación privada. La ley de ordenamiento territorial le sumó los aportes nacionales de la Ley 26.331, las garantías ejecutadas, las multas por desmonte y la indemnización sustitutiva que se exige cuando el ambiente dañado no puede recomponerse.",
+   "nota": "La ficha original trataba a la Ley 1.552 como vigente y suponía que no había contenido fiscal propio; las dos cosas eran erróneas. La Ley 1.660, sancionada el 8/2/2018, derogó la 1.552 (art. 66) e incorporó el fondo al presupuesto. Las multas por desmonte sin autorización van de 250 a 1.430 unidades fijas por hectárea según la superficie; cada unidad equivale a un litro de gasoil. La ley menciona la compensación de servicios ambientales como objetivo, pero el artículo del fondo no fija un reparto a titulares. No se verificaron recursos ni ejecución; el informe nacional 2023 indica que en 2021 la provincia no tenía planes activos.",
+   "fuente": "https://www.formosa.gob.ar/modulos/produccion/templates/Ley%20N1660%20-%20POT%20FOR.pdf",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "misi-01",
@@ -3902,6 +3903,32 @@
    "descripcion": "La Ley Impositiva grava con el 10 por mil del valor de la operación, o del aforo mínimo que fije Rentas si es mayor, la extensión de guías, certificados y controles de productos forestales, agropecuarios, minerales e hidrocarburos (art. 18), y fija tasas en Unidades Tributarias por la guía de transporte y removido de productos forestales según unidad o tonelada: palmas, postes, madera en rollos (17 U.T. por tonelada), tablones, tablas y muebles (art. 20). La Ley 1.611 sumó el art. 18 bis con tasas de 10 y 15 U.T. por el pesaje de los transportes.",
    "nota": "Son tasas de control del tráfico forestal sin afectación ambiental expresa. El Código Fiscal (Ley 1.589, https://www.atpformosa.gob.ar/descargas/docs/ley-1589.pdf) y la Ley Impositiva no contienen exenciones ni alícuotas diferenciales ambientales o energéticas en Inmobiliario ni en Sellos; el título de Ingresos Brutos no pudo leerse completo en el PDF oficial.",
    "fuente": "https://www.atpformosa.gob.ar/descargas/docs/ley-1590.pdf"
+  },
+  {
+   "id": "form-04",
+   "jurisdiccion": "Formosa",
+   "nivel": "provincial",
+   "norma": "Ley 1.639 (2016), art. 2",
+   "titulo": "Exención general a la generación eléctrica renovable",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adhiere a las Leyes 26.190 y 27.191 y exime de impuestos, tasas y contribuciones a quienes produzcan electricidad a partir de fuentes renovables, desde que las autoridades nacional y provincial aprueban el proyecto.",
+   "nota": "Sancionada el 11/8/2016. La exención es muy amplia: no enumera tributos ni fija plazo, y remite a una reglamentación del Ministerio de Economía que no se encontró, de modo que no consta que sea operativa. Se leyó el texto completo en la copia de FAOLEX.",
+   "fuente": "https://faolex.fao.org/docs/pdf/arg125082.pdf"
+  },
+  {
+   "id": "form-05",
+   "jurisdiccion": "Formosa",
+   "nivel": "provincial",
+   "norma": "Ley 488 (t.o.), arts. 50, 52 y 55",
+   "titulo": "Derecho de reforestación y Fondo Forestal Provincial",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "El aprovechamiento de bosques fiscales y privados paga un derecho de reforestación no menor al 10 % del valor del aforo. Ese derecho, junto con aforos, tasas y multas, integra un Fondo Forestal que financia créditos para forestar y reforestar e investigación.",
+   "nota": "La Ley 1.660 modificó esta ley en 2018, así que en ese momento seguía en vigor. Falta aclarar cómo convive este fondo con el Fondo Provincial de Bosques del Código Rural (form-01), que se nutre de recursos parecidos, y qué porcentaje fija hoy la reglamentación. Se leyó en extractos del PDF que publica el gobierno provincial.",
+   "fuente": "https://archivos.formosa.gob.ar/media/uploads/documentos/documento_55.pdf"
   },
   {
    "id": "neuq-04",

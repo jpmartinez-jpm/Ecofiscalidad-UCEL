@@ -233,7 +233,7 @@ esta pasada:
 | 8 | San Luis (hecha; tenía 2) |
 | 10 | La Pampa (hecha; tenía 3) |
 | 7 | Chaco (hecha; tenía 3) |
-| 3 | Formosa |
+| 5 | Formosa (hecha; tenía 3) |
 | 6 | Tucumán |
 | 6 | Catamarca |
 | 7 | Santiago del Estero |
@@ -407,6 +407,26 @@ Siguen abiertas:
   Ecotasa se cobra.
 - Ley Tarifaria 299-F: no se pudo abrir; falta buscar ahí tratamientos
   ambientales.
+
+### Formosa
+
+De 3 fichas a 5.
+
+**Fuentes.** La Legislatura publica el Código Rural completo y el gobierno
+provincial, la Ley 1.660.
+
+- ~~**form-01.**~~ Corregida. La Ley 1.552 está derogada desde 2018 y la
+  provincia sí tiene un fondo propio: el Fondo Provincial de Bosques.
+- ~~**Fichas nuevas:**~~ **form-04** (exención a renovables, Ley 1.639) y
+  **form-05** (derecho de reforestación y Fondo Forestal, Ley 488).
+
+Siguen abiertas:
+
+- **form-04**: si existe la reglamentación de la que depende la exención.
+- **form-05**: cómo convive el Fondo Forestal de la Ley 488 con el Fondo
+  Provincial de Bosques del Código Rural.
+- **form-02 y form-03**: valor actual de la Unidad Tributaria.
+- No se relevó ningún municipio.
 
 ---
 
