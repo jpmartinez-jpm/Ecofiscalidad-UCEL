@@ -236,7 +236,7 @@ esta pasada:
 | 5 | Formosa (hecha; tenía 3) |
 | 11 | Tucumán (hecha; tenía 6) |
 | 13 | Catamarca (hecha; tenía 6) |
-| 7 | Santiago del Estero |
+| 13 | Santiago del Estero (hecha; tenía 7) |
 | 7 | Chubut |
 | 8 | La Rioja |
 
@@ -509,6 +509,52 @@ Siguen abiertas:
 - **cata-m01**: leer la Ordenanza Fiscal de la capital.
 - Fideicomiso del Salar del Hombre Muerto: nació de un reclamo por el canon de
   agua, pero se conoce sólo por fuentes secundarias. Evaluar si merece ficha.
+
+### Santiago del Estero
+
+De 7 fichas a 13. Ojo con los ids: `sant-02` y `sant-03` son de Santa Cruz.
+
+**Fuentes.** Rentas (`dgrsantiago.gov.ar/wp-content/uploads/...`) publica el
+Código Fiscal, las tasas y la Ley 6.841; hay que ir al PDF, porque la portada no
+lista los enlaces. El Concejo de la capital publica la Tarifaria en
+`cdsde.com.ar`. La página de SAIJ del Código de Aguas no abrió.
+
+- ~~**sant-01, Ley 6.841: vigencia y texto.**~~ Leída en la copia de Rentas. El
+  saldo del fondo pasa al año siguiente.
+- ~~**sant-04, ficha de Vida Silvestre.**~~ Leída: montos de 2019 y deforestación.
+- ~~**sant-m01, sant-m02 y sant-m03: cotejo con la Tarifaria.**~~ Hecho con la de
+  2026. Sólo aparecen los cánones por predio de los parques (sant-m03).
+- ~~**Fichas nuevas:**~~ **sant-05** (generación distribuida), **sant-06**
+  (eléctricos e híbridos exentos al 100 %), **sant-07** (tasas forestales),
+  **sant-08** (canon de agua), **sant-09** (fondo de fauna) y **sant-m06**
+  (canon por extracción de árboles).
+
+**Hallazgo para el informe.** Es la provincia del norte con más desmonte en 2026,
+según Greenpeace, y cobra muy poco por sacar productos del monte: las tasas de
+Rentas rondan el 1 % del precio del carbón. Inscribir una empresa de desmonte
+cuesta $ 11.000, sin importar las hectáreas.
+
+Revisadas, sin instrumento fiscal: Ley 6.321 (ambiente; sólo multas) y Ley 5.787
+(áreas protegidas). La resolución de tasas 2026 tampoco trae tasas de ambiente,
+residuos peligrosos ni agua.
+
+Siguen abiertas:
+
+- **sant-08**: leer el Código de Aguas completo y conseguir el valor del canon y
+  de la tarifa de riego del Río Dulce.
+- **sant-07**: norma que fija la guía de la Dirección de Bosques y destino de lo
+  recaudado.
+- **sant-01**: reglamentación del art. 95 (superficie liberada cinco veces mayor).
+- **sant-04**: leer la ley y el decreto; seguir la causa contra la Nación en la
+  Corte.
+- **sant-09**: vigencia y valores de las licencias.
+- **sant-m02**: si la Ordenanza 2.727 fue derogada. **sant-m04**: sin novedades.
+- Promoción industrial: el 09/12/2026 la Legislatura reformó la Ley 6.750. No se
+  encontró el texto; ver si trae incentivos ambientales o energéticos.
+- Residuos peligrosos: la Provincia adhirió a la Ley 24.051 por Ley 6.080. No se
+  encontró una tasa. Tampoco se leyó el Decreto 1.151/10, de vertidos.
+- La Banda: hay un proyecto de ordenanza de higiene urbana (abril de 2026) con
+  aranceles a grandes generadores. No consta que se haya sancionado.
 
 ---
 

@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 407,
+  "total": 413,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -380,7 +380,7 @@
    "jurisdiccion": "Santiago del Estero",
    "lat": -27.7834,
    "lng": -64.2642,
-   "instrumentos": 5
+   "instrumentos": 6
   },
   {
    "municipio": "Ushuaia",
@@ -1316,13 +1316,14 @@
    "id": "sant-01",
    "jurisdiccion": "Santiago del Estero",
    "nivel": "provincial",
-   "norma": "Ley 6.841 (2006)",
+   "norma": "Ley 6.841 (2006), arts. 92 a 103",
    "titulo": "Régimen forestal: Fondo Forestal y exenciones",
    "tipo": "fondo",
-   "estado": "a verificar",
-   "descripcion": "Ley de conservación y uso múltiple de las áreas forestales. Crea un Fondo Forestal (presupuesto, aranceles, multas, donaciones y fondos federales e internacionales) destinado al desarrollo forestal y la investigación, y exime de Inmobiliario Rural y de la contribución territorial a los bosques protectores y a las forestaciones nuevas.",
-   "nota": "Sancionada el 20/12/2006 y promulgada el 8/1/2007. El texto se leyó en FAOLEX, pero no se pudo cotejar su vigencia actual con el digesto provincial. La ley de bosques (Ley 6.942/2009) quedó afuera porque sólo ratifica el mapa del Decreto 1830/08, sin contenido fiscal.",
-   "fuente": "https://faolex.fao.org/docs/pdf/arg135555.pdf"
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Crea un Fondo Forestal en cuenta especial, con partidas del presupuesto, aranceles, tasas y aforos, multas, ventas, ayuda federal y donaciones; los saldos pasan al ejercicio siguiente. Exceptúa de la contribución territorial a los bosques protectores, en la superficie forestada. A los establecimientos sin cobertura forestal que implanten bosques les libera del Inmobiliario Rural una superficie cinco veces mayor que la forestada. Exime de Sellos, Inmobiliario Rural y guías a las actividades de la Ley nacional 25.080.",
+   "nota": "Sancionada el 20/12/2006 y promulgada el 8/1/2007. Leída en la copia que publica la Dirección General de Rentas. El fondo paga desarrollo forestal, asistencia técnica, investigación y equipamiento del organismo. El multiplicador por cinco (art. 95) depende de requisitos que fija la reglamentación, que no se encontró. Además, quien corta en forma ilegal debe reforestar una superficie igual (art. 111). No se relevó cuánto recauda el fondo ni cuántos inmuebles usan las exenciones. La Ley 6.878 (BO 4/1/2008) modificó el art. 114.",
+   "fuente": "http://www.dgrsantiago.gov.ar/wp-content/uploads/2017/11/Ley-6841.pdf"
   },
   {
    "id": "lari-01",
@@ -3601,8 +3602,73 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "La ley ratificó el mapa de ordenamiento de bosques nativos (Decreto 1.830/08) sobre 7.108.203 ha (14% rojo, 82% amarillo, 4% verde), la mayor superficie ordenada del NOA, y el Decreto 3.133/2015 lo actualizó con acreditación nacional en 2018-2019. Por esta vía la Provincia recibe y distribuye el fondo nacional de bosques entre titulares de planes de manejo y conservación; la tabla 7 del informe nacional de 2020 le atribuye 639 planes financiados entre 2010 y 2018.",
-   "nota": "El relevamiento anterior excluyó esta ley por no tener contenido fiscal propio (ver sant-01); se incluye como canal de gasto porque Santiago es el principal receptor del NOA. No se leyeron los textos ni se obtuvieron montos por año (la ficha de Vida Silvestre 2022 no abrió). La cifra de planes sale de la extracción del informe 2020 (https://argentina.gob.ar/sites/default/files/informe_implementacion_bosques_correg25_02.pdf), cuya tabla mostró columnas desalineadas: cotejar.",
+   "nota": "No se leyeron los textos de la ley ni del decreto. Según la ficha de Fundación Vida Silvestre (https://wwfar.awsassets.panda.org/downloads/ficha_lbn__sgodelestero_nacional.pdf), en 2019 la Provincia recibió $ 78.166.026, el 13,7 % de lo repartido en el país, pero sólo el 4,7 % de lo que le habría tocado con el fondo completo. La misma ficha cuenta 557.036 ha deforestadas entre 2009 y 2018, de las cuales 457.875 en zonas amarillas y rojas. Greenpeace informa otras 35.368 ha entre enero y septiembre de 2026, la mayor superficie del norte. La Provincia demandó a la Nación por la disolución del fideicomiso Fobosque (Decreto 888/24); según la prensa, la Corte Suprema aceptó su competencia originaria en mayo de 2026 y dejó la cautelar para después de la respuesta del Estado. No se encontró una resolución posterior. La cifra de 639 planes sale de la extracción del informe nacional 2020, cuya tabla mostró columnas desalineadas: cotejar.",
    "fuente": "https://argentina.gob.ar/sites/default/files/inf._de_implementacion_2023_-_r2.pdf"
+  },
+  {
+   "id": "sant-05",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "provincial",
+   "norma": "Ley 7.322 (2021)",
+   "titulo": "Generación distribuida: exención de Ingresos Brutos y Sellos",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adhiere al régimen nacional de generación distribuida renovable (Ley 27.424). Exime de Ingresos Brutos a los ingresos que obtienen los usuarios por inyectar excedentes a la red y de Sellos a los instrumentos del régimen.",
+   "nota": "Sancionada el 31/08/2021, BO 07/09/2021. Texto de SAIJ (LPG0007322), leído en una copia. No fija plazo para las exenciones. El Poder Ejecutivo debe designar la autoridad de aplicación; no se verificó si lo hizo ni cuántos usuarios hay conectados.",
+   "fuente": "https://www.sinergiaverde.com.ar/wp-content/uploads/SANTIAGO-DEL-ESTERO-Ley-7322-2021.pdf"
+  },
+  {
+   "id": "sant-06",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "provincial",
+   "norma": "Código Fiscal (Ley 6.792), art. 356 inc. h), según Ley 7.358 (2022)",
+   "titulo": "Exención total del Impuesto a los Automotores para eléctricos e híbridos",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los vehículos eléctricos y los híbridos con motor eléctrico y de combustión están exentos del Impuesto a los Automotores al 100 %.",
+   "nota": "La Ley 7.358 (BO 31/10/2022) subió la exención, que antes era del 50 %. El inciso no pone plazo, tope de valor ni requisitos, y trata igual a un híbrido que a un eléctrico puro. Contrasta con Catamarca (cata-04), donde la ventaja es de medio punto de alícuota. Leído en el Código Fiscal que publica Rentas, actualizado a 2026. No se relevó el costo fiscal.",
+   "fuente": "http://www.dgrsantiago.gov.ar/wp-content/uploads/2026/06/DESCARGAR-CODIGO-FISCAL.pdf"
+  },
+  {
+   "id": "sant-07",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "provincial",
+   "norma": "Ley 7.285 (2019), arts. 13 a 15; Resolución General DGR 6/2026; Código Fiscal, arts. 330 a 332",
+   "titulo": "Tasas por extracción y guías de productos forestales",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada tonelada de leña, rollizo, madera aserrada o carbón paga $ 600 de tasa por el contralor de la extracción; los postes de quebracho colorado y los durmientes, $ 1.000. La guía de traslado suma $ 600 por tonelada, más un adicional de $ 600 «en defensa de la madera autóctona». La evaluación de planes y permisos y la inscripción de productores, aserraderos y empresas de desmonte cuestan $ 11.000 cada una.",
+   "nota": "Valores de la resolución del 27/02/2026, que actualiza los importes de la ley. La señal de precio es muy baja: si los tres conceptos se suman, el carbón paga $ 1.800 por tonelada, entre el 0,7 % y el 0,9 % de su precio en boca de horno ($ 200.000 a $ 270.000 en abril de 2026, https://fcf.unse.edu.ar/wp-content/uploads/2026/04/Boletin-Forestal-2026.pdf). Ese boletín informa aparte una guía de la Dirección de Bosques, de $ 6.898,88 por tonelada de carbón; sumada, la carga llegaría a entre el 3,2 % y el 4,3 % (cálculo propio). No se encontró la norma que fija esa guía. La inscripción de una empresa de desmonte cuesta lo mismo que la de un productor forestal, sin relación con las hectáreas. La resolución no dice a dónde va lo recaudado; la Ley 6.841 incluye tasas y aforos entre los recursos del Fondo Forestal (sant-01).",
+   "fuente": "http://www.dgrsantiago.gov.ar/wp-content/uploads/2026/02/DECARGAR-RG-6-2026-ANEXO-TRS.pdf"
+  },
+  {
+   "id": "sant-08",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "provincial",
+   "norma": "Ley 4.869 (1980), Código de Aguas",
+   "titulo": "Canon por el uso del agua pública",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "fuente oficial",
+   "descripcion": "El Código de Aguas prevé un canon por el uso del agua pública. Para calcularlo manda considerar las obras, el costo de operación, la incidencia en el usuario y la rentabilidad del producto, sobre la base del costo anual del agua en cada sistema.",
+   "nota": "Sancionada el 21/04/1980, BO 22/05/1980; SAIJ la da por vigente, con modificaciones de la Ley 4.939. Se leyó en extractos (arts. 6, 31, 79 y 80), porque la página no abrió completa. No se encontraron los valores vigentes del canon ni de la tarifa de riego del Río Dulce. Según el INTA (2025), en ese sistema el agua se entrega por turno fijo y tiempo por hectárea; si el cobro sigue esa lógica, no premia el ahorro, pero no se pudo confirmar.",
+   "fuente": "https://www.saij.gob.ar/LPG0004869"
+  },
+  {
+   "id": "sant-09",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "provincial",
+   "norma": "Ley 4.802 (1979), arts. 100 a 103",
+   "titulo": "Fondo de Protección y Conservación de la Fauna",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "Fondo en cuenta especial para proteger la fauna silvestre. Se integra con licencias de caza y pesca, guías de tránsito, multas, una suma anual del presupuesto, venta de decomisos y donaciones. Sólo puede usarse para los fines que enumera la ley, como adquirir tierras para reservas y refugios o repoblar ambientes.",
+   "nota": "BO 11/12/1979. Se leyeron los artículos del fondo en la copia de la Universidad Nacional de Santiago del Estero. Un índice oficial nacional la lista como norma provincial de fauna, pero no se confirmó su vigencia artículo por artículo, los valores de las licencias ni si la cuenta se usa.",
+   "fuente": "https://fcf.unse.edu.ar/archivos/biblioteca/cartillas%20articulacion/provinciales/4802.doc"
   },
   {
    "id": "lari-04",
@@ -5705,7 +5771,7 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "La distribuidora EDESE paga al municipio un importe por cada planta que poda bajo líneas eléctricas, en concepto de permiso de poda y canon de inspección (8 pesos por planta en el texto), que deposita mensualmente en la cuenta 7466/5 'Fondo Arbolado Urbano' del Banco de la Provincia. Las podas que no respetan los criterios técnicos generan multas a cargo de la empresa y las podas sin permiso habilitan a rescindir el convenio con gastos a cargo de EDESE.",
-   "nota": "El convenio está compilado en el digesto municipal (sección Medio Ambiente 1) sin fecha visible y con el texto cortado en la cláusula séptima; el valor por planta es antiguo y no se verificó si se actualizó ni si la cuenta sigue operativa. La Ordenanza 1.580 (citada como de 1986 y 1988) no figura en el digesto en línea.",
+   "nota": "El convenio está compilado en el digesto municipal (sección Medio Ambiente 1) sin fecha visible y con el texto cortado en la cláusula séptima; el valor por planta es antiguo y no se verificó si se actualizó ni si la cuenta sigue operativa. La Ordenanza Tarifaria 2026 no menciona a EDESE ni al fondo (búsqueda de términos); sólo fija un canon general por extracción de árboles (sant-m06). La Ordenanza 1.580 (citada como de 1986 y 1988) no figura en el digesto en línea.",
    "fuente": "https://www.santiagociudad.gov.ar/docs/digesto/i_medioambiente1.pdf",
    "lat": -27.7834,
    "lng": -64.2642
@@ -5721,7 +5787,7 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "Los permisionarios con fines de lucro instalados en parques y paseos pagan un canon mensual por uso del suelo calculado como 50 pesos más 0,15 pesos por m2 de superficie cubierta y descubierta, que liquida y cobra la Dirección de Rentas. El 60% de lo recaudado se transfiere a la Cuenta Especial para el Mantenimiento y Desarrollo de Espacios Verdes, a cargo de la Dirección de Parques y Paseos; la falta de pago hace caducar el permiso.",
-   "nota": "Montos de 1996 sin actualización visible. La ordenanza remite a las Ordenanzas 2.941 y 2.988, que no están en el PDF, y el régimen de concesiones de espacios públicos (Ord. 4.121/2007, reordenada por la 5.552/2018) pudo haberla desplazado; conviene cotejar con la Ordenanza Impositiva vigente, que no está en el digesto en línea.",
+   "nota": "Montos de 1996 sin actualización visible. La Ordenanza Tarifaria 2026 no menciona la Ordenanza 2.727 ni un canon por metro cuadrado en espacios verdes (búsqueda de términos): para los parques fija importes por predio (art. 73, ver sant-m03). Es un indicio de que el régimen fue desplazado, pero no se encontró una derogación expresa. Tampoco se sabe si sobrevive la afectación del 60 %. La ordenanza remite además a las Ordenanzas 2.941 y 2.988, que no están en el PDF.",
    "fuente": "https://www.santiagociudad.gov.ar/docs/digesto/i_medioambiente3.pdf",
    "lat": -27.7834,
    "lng": -64.2642
@@ -5737,7 +5803,7 @@
    "estado": "vigente",
    "verificacion": "fuente oficial",
    "descripcion": "El régimen de concesiones de espacios públicos empadrona a los concesionarios del Parque Aguirre para cobrarles tasas y contribuciones destinadas al mantenimiento del parque, además del canon que fija la Secretaría de Economía según superficie y ubicación y percibe Rentas. El incumplimiento del canon o de las tasas es causal de extinción de la concesión.",
-   "nota": "La 5.552/2018 reordenó el régimen y hubo prórrogas de concesiones por Ordenanzas 5.730 y 5.749 (2019) y 6.388 (2024, kartódromo), lo que confirma que sigue aplicándose. No se verificó el monto de los cánones ni cómo se contabiliza la afectación al parque.",
+   "nota": "La Ordenanza Tarifaria 2026 (art. 73) fija importes por predio en los parques Aguirre y otros de la ciudad: de $ 197.000 (bares del Domo y del Óvalo) a $ 1.116.000 (Casa del Folklorista y Casa del Inmigrante). El texto leído no deja ver si son mensuales. Tampoco dice que se destinen al parque: la afectación surge sólo del régimen de concesiones y no se verificó cómo se contabiliza. La 5.552/2018 reordenó el régimen y hubo prórrogas por Ordenanzas 5.730 y 5.749 (2019) y 6.388 (2024, kartódromo). Tarifaria: https://cdsde.com.ar/wp-content/uploads/2025/12/TARIFARIA-2026.pdf",
    "fuente": "https://www.santiagociudad.gov.ar/docs/digesto/i_medioambiente3.pdf",
    "lat": -27.7834,
    "lng": -64.2642
@@ -5769,8 +5835,24 @@
    "estado": "a verificar",
    "verificacion": "fuente oficial",
    "descripcion": "El municipio adhiere al régimen nacional de inversiones en bosques cultivados y a la ley provincial que lo complementa, con lo que habilita en su jurisdicción la estabilidad fiscal, la exención del impuesto inmobiliario sobre la superficie forestada y los aportes no reintegrables de hasta el 80% del costo de implantación previstos en esas leyes. El Instituto Municipal de Ecología coordina los estudios y programas.",
-   "nota": "Es una adhesión: no crea beneficios municipales propios y no indica qué tributos municipales se eximen. La Ley 25.080 fue prorrogada por la Ley 27.487 (ver ficha nac-10) y en Santiago rige además el régimen forestal de la Ley 6.841 (ficha sant-01).",
+   "nota": "Es una adhesión: no crea beneficios municipales propios y no indica qué tributos municipales se eximen. La Ley 25.080 fue prorrogada por la Ley 27.487 (ver ficha nac-10). No se encontró el texto de la Ley provincial 6.466; la exención provincial que se pudo leer es la del art. 99 de la Ley 6.841 (sant-01), que cubre Sellos, Inmobiliario Rural y guías.",
    "fuente": "https://www.santiagociudad.gov.ar/docs/digesto/i_medioambiente1.pdf",
+   "lat": -27.7834,
+   "lng": -64.2642
+  },
+  {
+   "id": "sant-m06",
+   "jurisdiccion": "Santiago del Estero",
+   "nivel": "municipal",
+   "municipio": "Santiago del Estero",
+   "norma": "Ordenanza Tarifaria 2026 (Expte. 16773-13-2025), art. 112 incs. a) y b)",
+   "titulo": "Canon por extracción de árboles y por arbolado de nuevos barrios",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "fuente oficial",
+   "descripcion": "Extraer un árbol de la vía pública cuesta entre $ 37.000 y $ 178.000, según su desarrollo y estado, con el retiro incluido. Los nuevos barrios pagan además un canon de arbolado de $ 37.000.",
+   "nota": "Es más el precio de un servicio que un impuesto ambiental, aunque el importe crece con el tamaño del árbol. La ordenanza no aclara si el canon de los nuevos barrios es por árbol, lote o barrio, ni dice que lo recaudado se use para reponer árboles. El texto publicado por el Concejo no muestra el número de ordenanza.",
+   "fuente": "https://cdsde.com.ar/wp-content/uploads/2025/12/TARIFARIA-2026.pdf",
    "lat": -27.7834,
    "lng": -64.2642
   },
