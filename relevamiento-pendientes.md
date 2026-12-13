@@ -194,14 +194,15 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre cuarenta y tres. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre cuarenta y siete. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
 Gobernador Gálvez (sf-m25 a sf-m38), después Juan B. Molina y Reconquista, y en la
 tercera tanda otras catorce (sf-m45 a sf-m58). La cuarta sumó Ramona, María Teresa,
-Bustinza y Álvarez (sf-m59 a sf-m70), y la quinta, Ceres, Monte Vera, Llambi
-Campbell, Helvecia, Arroyo Leyes y Arroyo Seco (sf-m71 a sf-m78).
+Bustinza y Álvarez (sf-m59 a sf-m70); la quinta, Ceres, Monte Vera, Llambi
+Campbell, Helvecia, Arroyo Leyes y Arroyo Seco (sf-m71 a sf-m78), y la sexta,
+Firmat, San Jorge, Villa Constitución y Gálvez (sf-m79 a sf-m90).
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -327,12 +328,41 @@ Leídas en la quinta tanda y descartadas:
   Domínguez (16/2025), Piamonte (36/22), Humberto Primo (2025) y Ceres (tributaria
   2026).
 
+Sexta tanda (sf-m79 a sf-m90: Firmat, San Jorge, Villa Constitución y Gálvez). Falta:
+
+- **Firmat (sf-m79 y sf-m81)**: reglamentación y partida del aporte para
+  termotanques; ordenanza fiscal vigente, para los aranceles de fitosanitarios.
+- **San Jorge (sf-m82 a sf-m84)**: valor actual de la unidad tributaria.
+- **Villa Constitución (sf-m85 a sf-m87)**: valor del canon a grandes generadores,
+  ejecución de la partida del vivero e Impositiva 2027, en trámite en diciembre de
+  2026. Sin leer: 5.207/2022 y 5.404/2025 (partidas para residuos) y los convenios
+  con recicladores 5.052/2021, 5.261/2023 y 5.353/2024.
+- **Gálvez (sf-m88 y sf-m90)**: texto de la 4.622/2020 y si se cobra la tasa de
+  neumáticos; Ordenanza 4.165/2015, sobre bolsas. El índice del concejo tiene enlaces
+  de publicidad ajena insertados: usar sólo los PDF de `documentos/digesto/`.
+
+Revisadas en la sexta tanda y descartadas:
+
+- **Roldán**: por palabras clave, la Tributaria 1.101/21 y las ordenanzas de
+  2024 a 2026 publicadas. La 1.319/25 cobra un canon a empresas de volquetes sin
+  residencia local, sin fin ambiental. Sin leer: 738/12 (fitosanitarios) y
+  las de 2010 a 2023.
+- **Armstrong**: unas treinta ordenanzas; sólo multas.
+- **San Cristóbal**: Tributaria 2.210/97 compilada y 4.209/2025, por palabras clave.
+- **Salto Grande**: Ordenanzas 10 a 22 de 2026, por palabras clave. Falta la
+  impositiva 57/2025.
+- **Gálvez**: la 4.931/2025 amplía el vivero con una permuta de terrenos, sin
+  instrumento fiscal.
+
+Sin respuesta del sitio: Granadero Baigorria, Carcarañá, Cañada de Gómez, Vera,
+Frontera y Fray Luis Beltrán.
+
 Método de la quinta tanda, el que más rindió: recorrer el índice de ordenanzas del
 sitio de cada municipio o del concejo. El de Arroyo Seco tiene un digesto con
 buscador (`arroyoseco.gov.ar/digesto`). Sin índice legible en forma automática,
-para revisar a mano: Hughes, Tostado, Pavón Arriba, Cayastá, Salto Grande, Villa
-Eloísa, San Jorge, San Jerónimo Norte, Roldán, Funes, Recreo, Laguna Paiva, Villa
-Constitución, Villa Ocampo, María Susana, Desvío Arijón y Las Rosas. No usar la
+para revisar a mano: Hughes, Tostado, Pavón Arriba, Cayastá, Villa Eloísa, San
+Jerónimo Norte, Funes, Recreo, Laguna Paiva, Villa Ocampo, María Susana, Desvío
+Arijón y Las Rosas. No usar la
 página de ordenanzas de Coronel Arnold: está tomada por contenido basura.
 
 Método de la cuarta tanda: buscar en la web limitando el dominio a
@@ -344,8 +374,8 @@ Revisadas por palabras clave y descartadas: las tributarias de Humberto Primo,
 Villa Saralegui (35/2025), Margarita y Jacinto L. Arauz. Se miraron además, sin
 hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/2026.
 
-Buscados sin encontrar instrumentos: Firmat, Las Parejas,
-Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no
+Buscados sin encontrar instrumentos: Las Parejas,
+Puerto General San Martín y Rufino. Fue una búsqueda web: no
 prueba que no existan. Sin buscar a fondo: Cañada de Gómez y Granadero
 Baigorria.
 
