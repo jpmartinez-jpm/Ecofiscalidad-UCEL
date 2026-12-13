@@ -34,6 +34,7 @@ import {
   nombreProvinciaDesdeIgn,
   urlSegura,
 } from '../data/relevamiento';
+import { agruparPines } from '../utils/agruparPines';
 
 export interface NovedadMapaItem {
   id: number;
@@ -447,19 +448,75 @@ export const UnifiedEcofiscalMap: React.FC<UnifiedEcofiscalMapProps> = ({
 
   // Pines de los municipios relevados
   useEffect(() => {
+    const map = leafletMapRef.current;
     const localityPins = localityPinsGroupRef.current;
-    if (!leafletMapRef.current || !localityPins) return;
+    if (!map || !localityPins) return;
+
+    // Al redibujar se pierde la ventana abierta: se recuerda para volver a abrirla.
+    const conVentana = Object.keys(localityMarkersRef.current).find((id) => localityMarkersRef.current[id].isPopupOpen());
 
     localityPins.clearLayers();
     localityMarkersRef.current = {};
     if (layerMode === 'novedades' || layerMode === 'provincias') return;
 
-    allLocalities.forEach((locality) => {
+    const conNombres = zoom >= 7;
+    const grupos = agruparPines(
+      allLocalities.map((locality) => {
+        const { x, y } = map.project([locality.coordinates.lat, locality.coordinates.lng], zoom);
+        const fijo = locality.id === selectedLocalityId;
+        // Ancho aproximado de la etiqueta: número, márgenes y unos 7 px por letra.
+        return conNombres || fijo
+          ? { item: locality, x, y, ancho: 46 + locality.name.length * 7, alto: 26, fijo }
+          : { item: locality, x, y, ancho: 20, alto: 20, fijo };
+      }),
+      () => (conNombres ? { ancho: 130, alto: 28 } : { ancho: 30, alto: 30 })
+    );
+
+    grupos
+      .filter((g) => g.items.length > 1)
+      .forEach((g) => {
+        const total = g.items.reduce((n, l) => n + (normsByLocality[l.id]?.length || 0), 0);
+        const fondo = g.items.some((l) => l.provinceId === activeProvince.id) ? '#022056' : '#1e293b';
+        const icono = conNombres
+          ? L.divIcon({
+              className: 'custom-loc-pin',
+              html: `
+          <div style="display:inline-flex;align-items:center;gap:5px;background:#ffffff;color:${fondo};padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;border:2px solid ${fondo};box-shadow:0 3px 8px rgba(0,0,0,0.35);white-space:nowrap;cursor:pointer;transform:translate(-50%,-50%);position:absolute;left:0;top:0;">
+            <span style="background:${fondo};color:#ffffff;padding:1px 6px;border-radius:999px;font-size:9px;font-weight:800;">${total}</span>
+            <span>${g.items.length} municipios</span>
+          </div>`,
+              iconSize: [0, 0],
+              iconAnchor: [0, 0],
+            })
+          : L.divIcon({
+              className: 'custom-loc-pin',
+              html: `<div style="width:28px;height:28px;border-radius:50%;background:#ffffff;border:3px solid ${fondo};box-shadow:0 2px 6px rgba(0,0,0,0.35);color:${fondo};font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;cursor:pointer;">${total}</div>`,
+              iconSize: [28, 28],
+              iconAnchor: [14, 14],
+            });
+
+        const nombres = g.items.map((l) => l.name).sort((a, b) => a.localeCompare(b, 'es'));
+        const visibles = nombres.slice(0, 12).map(escHtml).join(', ');
+        L.marker(map.unproject([g.x, g.y], zoom), { icon: icono, zIndexOffset: 300 })
+          .bindTooltip(
+            `<div class="text-xs p-1" style="width:220px;white-space:normal;"><strong class="text-slate-900">${g.items.length} municipios · ${total} instrumentos</strong><br/><span class="text-slate-500 text-[10px]">${visibles}${nombres.length > 12 ? ` y ${nombres.length - 12} más` : ''}. Clic para acercar.</span></div>`,
+            { sticky: true }
+          )
+          .on('click', () => {
+            const limites = L.latLngBounds(g.items.map((l) => [l.coordinates.lat, l.coordinates.lng] as [number, number]));
+            const destino = Math.max(map.getBoundsZoom(limites, false, L.point(80, 80)), Math.floor(zoom) + 1);
+            map.flyTo(limites.getCenter(), Math.min(destino, map.getMaxZoom()), { duration: 0.8 });
+          })
+          .addTo(localityPins);
+      });
+
+    const sueltos = grupos.filter((g) => g.items.length === 1).map((g) => g.items[0]);
+    sueltos.forEach((locality) => {
       const isSelected = locality.id === selectedLocalityId;
       const isProvinceActive = locality.provinceId === activeProvince.id;
       const fichas = normsByLocality[locality.id] || [];
 
-      const conNombre = zoom >= 7 || isSelected;
+      const conNombre = conNombres || isSelected;
       const fondo = isSelected ? '#802c95' : isProvinceActive ? '#022056' : '#1e293b';
       const pinIcon = conNombre
         ? L.divIcon({
@@ -538,7 +595,9 @@ export const UnifiedEcofiscalMap: React.FC<UnifiedEcofiscalMapProps> = ({
       localityPins.addLayer(marker);
       localityMarkersRef.current[locality.id] = marker;
     });
-  }, [allLocalities, normsByLocality, selectedLocalityId, activeProvince.id, layerMode, zoom >= 7]);
+
+    if (conVentana) localityMarkersRef.current[conVentana]?.openPopup();
+  }, [allLocalities, normsByLocality, selectedLocalityId, activeProvince.id, layerMode, zoom]);
 
   const focusRegion = (regionCode: 'ARG' | 'LATAM' | 'EU' | 'WORLD') => {
     const map = leafletMapRef.current;
@@ -751,6 +810,10 @@ export const UnifiedEcofiscalMap: React.FC<UnifiedEcofiscalMapProps> = ({
             <span className="flex items-center gap-1.5 font-medium text-slate-800">
               <span className="w-4 h-4 rounded-full bg-slate-900 border-2 border-white text-[9px] text-white font-bold inline-flex items-center justify-center">n</span>
               <span>Municipio con n fichas (acercá el mapa para ver los nombres)</span>
+            </span>
+            <span className="flex items-center gap-1.5 font-medium text-slate-800">
+              <span className="w-5 h-5 rounded-full bg-white border-2 border-slate-900 text-[9px] text-slate-900 font-bold inline-flex items-center justify-center">n</span>
+              <span>Varios municipios cercanos que suman n fichas (clic para acercar)</span>
             </span>
             <span className="flex items-center gap-1.5">
               <span className="w-3 h-3 rounded bg-teal-600/40 inline-block border border-ucel-700"></span>
