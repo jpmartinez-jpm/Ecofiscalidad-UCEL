@@ -229,7 +229,7 @@ fichas:
 
 | Fichas | Jurisdicción |
 |---|---|
-| 2 | San Juan |
+| 7 | San Juan (completada, ver abajo) |
 | 2 | San Luis |
 | 3 | La Pampa |
 | 3 | Chaco |
@@ -243,12 +243,38 @@ fichas:
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
 
-### San Juan (en curso)
+### San Juan
 
-Fuentes oficiales disponibles: el Digesto (`digestosanjuan.gob.ar`) responde
-503 en todos los intentos. El Boletín Oficial sí funciona y su archivo arranca
-en noviembre de 2018. La Legislatura publica textos consolidados en
-`minio.legsanjuan.gob.ar/normasconsolidaciones/`.
+De 2 fichas a 7, todas con texto oficial leído.
+
+**Fuentes.** El Digesto (`digestosanjuan.gob.ar`) responde 503 en todos los
+intentos. El Boletín Oficial funciona y su archivo arranca en noviembre de
+2018. La fuente que destrabó todo es el repositorio de la Cámara de Diputados
+en `minio.legsanjuan.gob.ar/normasconsolidaciones/`: un bucket público con
+listado navegable (17.259 archivos) que publica el texto consolidado de cada
+ley, el original firmado y una «tabla de antecedentes» con sus
+modificaciones. Esa tabla sirve para saber si una ley fue modificada sin
+recorrer el Boletín.
+
+- ~~**sanj-01, Ley 1705-A.**~~ Leída en el original firmado. El resumen de
+  Microjuris era correcto. La tabla de antecedentes confirma que no tiene
+  modificaciones: pasa a «vigente».
+- ~~**Fichas nuevas:**~~
+  - **sanj-03**: arancel diferenciado por vertido de residuos (Ley Impositiva
+    2026, art. 30). El residuo mezclado paga el doble que el separado, y quedan
+    exentos el reciclable y los municipios que cumplen metas de separación.
+    Es el instrumento más claramente ecofiscal de la provincia.
+  - **sanj-04**: tasas a generadores de residuos peligrosos y patogénicos,
+    escalonadas por volumen (art. 29).
+  - **sanj-05**: Fondo Provincial de Bosques Nativos (Ley 1094-L).
+  - **sanj-06**: Fondo Provincial del Ambiente (Ley 513-L).
+  - **sanj-07**: bombeo de riego fotovoltaico con crédito fiscal (Ley 2304-J).
+- **Descartadas**, leídas:
+  - **Ley 1443-A**: sólo adhiere a las leyes 26.190 y 27.191. Quedó mencionada
+    en la nota de sanj-01.
+  - **Ley 1744-I**: programa general de certificados de crédito fiscal a la
+    inversión, por $1.000 millones. Lo ambiental es apenas uno de cinco
+    criterios de evaluación, así que no es un instrumento ecofiscal.
 
 - ~~**sanj-02, Ley 1878-A.**~~ Leída en el BO del 28/12/2018, junto con el
   Decreto 0008/2020. Corregida: la ley **no otorga incentivos**, sólo manda
@@ -258,19 +284,18 @@ en noviembre de 2018. La Legislatura publica textos consolidados en
 
 Siguen abiertas:
 
-- **sanj-01, Ley 1705-A** (BO 22/01/2018). Es anterior al archivo del BO.
-  Falta probar el texto consolidado de la Legislatura.
-- **Candidatas a ficha nueva, sin leer todavía:**
-  - Ley 1094-L, de bosques nativos: Fondo Provincial y compensaciones a los
-    titulares, arts. 16 y 27 a 29.
-  - Ley 513-L, General del Ambiente: Fondo Provincial del Ambiente, arts. 18
-    y 19.
-  - Ley Impositiva 2026 (2803-I): aranceles por vertido de residuos (art. 30)
-    y arancel reducido para quien llega en movilidad eléctrica o bicicleta
-    (art. 31).
-  - Ley 1443-A, de adhesión a las leyes 26.190 y 27.191.
-  - Programa de bombeo solar fotovoltaico: certificados de crédito fiscal.
-    Falta confirmar que se sancionó y con qué número.
+- **Ley Impositiva 2027** (expediente 3142, en comisión desde el 10/12/2026).
+  Cuando se sancione, revisar si mantiene los arts. 29 y 30 (sanj-03 y
+  sanj-04).
+- **sanj-07**: no se encontró el decreto reglamentario de la Ley 2304-J, y la
+  vigencia de diez años del programa corre desde la reglamentación.
+- **sanj-06**: falta saber si el fondo recibe hoy recursos reales.
+- **Ley de Emergencia por Riesgo Hidrometeorológico y Climático**, sancionada
+  el 10/12/2026: 180 días, con prórrogas y planes de pago para damnificados.
+  Todavía no tiene número publicado. Es alivio fiscal de adaptación, no un
+  instrumento ecofiscal en sentido estricto; decidir si entra.
+- **Municipios**: sin relevar. Candidatos: Capital, Rivadavia, Rawson y Santa
+  Lucía.
 
 ---
 
