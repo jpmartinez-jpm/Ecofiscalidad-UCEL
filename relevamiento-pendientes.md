@@ -701,6 +701,24 @@ sanción en un año y publicación en el otro; conviene confirmarlo.
   da error de servidor en intentos separados.
 - **522 (1)** y **400 (1)** — Gualeguaychú y un CDN de La Voz.
 
+### Segunda corrida, 13/12/2026: sólo las URL nuevas
+
+Se probaron las 75 direcciones agregadas desde el chequeo anterior, en el campo
+`fuente` o dentro de las notas. Respondieron 65. Las de Chubut y La Rioja
+funcionan todas, y ninguna redirige a una portada.
+
+- ~~**chac-02 (404).**~~ La noticia de la Legislatura del Chaco ya no está. Se
+  reemplazó por una oficial de la Nación.
+- **Catamarca (403), siete direcciones**: cata-06 a cata-11 y una nota de
+  cata-03. El digesto bloquea el acceso automatizado, igual que en la primera
+  corrida. Hay que abrirlas a mano desde un navegador.
+- **chac-05 (502)**: argentina.gob.ar dio error tres veces desde esta red, pero
+  la página abrió desde un lector externo. No está caída.
+- **chac-03, enlace de la nota**: SAIJ no respondió en la primera prueba y
+  también abrió desde el lector externo.
+
+Que una dirección responda no prueba que el contenido siga siendo el mismo.
+
 ### Cómo repetirlo
 
 El script está en el historial de esta rama. Lo que conviene institucionalizar
