@@ -194,11 +194,11 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre diecisiete. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre diecinueve. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
-Gobernador Gálvez (sf-m25 a sf-m38).
+Gobernador Gálvez (sf-m25 a sf-m38), y después Juan B. Molina y Reconquista.
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -229,12 +229,30 @@ Leídas y descartadas, para no repetir el trabajo:
   187): retribuyen control edilicio o infraestructura, sin componente
   ambiental. La de Villa Gobernador Gálvez sí se cargó porque mide radiaciones.
 
-Pistas con norma ubicada y sin leer: Tartagal (Ordenanza 460/2026, que remite a
-la 241/2011 de fitosanitarios; Boletín del 4/2/2026), Sunchales (Ordenanza
-3.221/2025, presupuesto con fondo para la planta de residuos, y 3.268/2025),
-Santa Isabel (Ordenanza 60/2024, cargo por poda), Reconquista (Ordenanzas
-7.920/2016 y 9.255/2024), Funes (Ordenanza 1.913/2025) y Máximo Paz (Ordenanza
-1.244/2026).
+Segunda tanda (sf-m39 a sf-m44, Sunchales, Reconquista y Juan B. Molina):
+
+- **Sunchales (sf-m39)**: falta el texto de la Ordenanza 3.291/2026, que sacó
+  el fondo de la planta de residuos de la tasa de inmuebles, para confirmar si
+  sigue el adicional del Área Industrial.
+- **Sunchales (sf-m40)**: falta el texto de la Ordenanza 3.308/2026.
+- **Sunchales (sf-m42)**: averiguar si se dictó la tabla de exenciones.
+- **Reconquista (sf-m43)**: falta una copia oficial que abra de la Ordenanza
+  9.388/2025. Cotejar con la tributaria 2027, que al 12/12/2026 seguía en
+  trámite.
+- **Juan B. Molina (sf-m44)**: falta la tributaria 2026.
+
+Leídas en la segunda tanda y descartadas:
+
+- **Tartagal, Ordenanza 460/2026**: sólo remite a la 241/2011 de
+  fitosanitarios, que no está publicada en el Boletín leído.
+- **Funes, Ordenanza 1.913/2025**: antenas sin componente ambiental y fondos
+  de obra; el de saneamiento hídrico (Ordenanza 1.016/2015) es de desagües.
+- **Máximo Paz, Ordenanza 1.244/2026**: sin instrumentos ambientales.
+- **Santa Isabel, Ordenanza 60/2024**: la poda es un renglón del costo de la
+  tasa de inmuebles, y el fondo es de calzadas.
+- **Sunchales, Ordenanzas 1.896/2009** (bolsas: anuncia una «eco tasa» que no
+  fija), **2.737/2018** (energía solar: encarga proponer exenciones) y
+  **3.057/2022** (plásticos: sólo multas, sin destino asignado).
 
 Buscados sin encontrar instrumentos: Arroyo Seco, Casilda, Firmat, Las Parejas,
 Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no

@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 445,
+  "total": 451,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -355,6 +355,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Juan B. Molina",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.4938,
+   "lng": -60.5108,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Luis Palacios",
    "jurisdiccion": "Santa Fe",
    "lat": -32.7823,
@@ -381,6 +388,13 @@
    "lat": -31.2526,
    "lng": -61.4867,
    "instrumentos": 6
+  },
+  {
+   "municipio": "Reconquista",
+   "jurisdiccion": "Santa Fe",
+   "lat": -29.1445,
+   "lng": -59.6435,
+   "instrumentos": 1
   },
   {
    "municipio": "Ricardone",
@@ -436,7 +450,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -30.9439,
    "lng": -61.5616,
-   "instrumentos": 1
+   "instrumentos": 5
   },
   {
    "municipio": "Timbúes",
@@ -2643,6 +2657,102 @@
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-02-13avisospriv.html",
    "lat": -32.7823,
    "lng": -60.9046
+  },
+  {
+   "id": "sf-m39",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sunchales",
+   "norma": "Ordenanza Tributaria 2.989/2022, arts. 13, 14 y 29, modificada por la Ordenanza 3.291/2026",
+   "titulo": "Fondo para la Planta de Tratamiento de Residuos Urbanos",
+   "tipo": "fondo",
+   "estado": "parcialmente vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adicional del 3 % sobre la Tasa General de Inmuebles Urbanos, afectado exclusivamente a la planta de tratamiento o relleno sanitario, con rendición anual al Concejo (art. 14). El Concejo lo eliminó el 6/8/2026, junto con el Fondo de Obra Solidario, al rediseñar la tasa con un importe fijo. La ordenanza tiene un segundo adicional del 3 %, sobre la tasa del Área Industrial (art. 29), que la reforma no habría tocado.",
+   "nota": "Leídos los artículos en el texto actualizado del digesto, anterior a la reforma. La supresión surge de la crónica oficial de la sesión (concejosunchales.gob.ar, noticia 2594); el número de la ordenanza, 3.291, lo da la prensa, y su texto no se pudo leer: sólo se sabe que modifica los arts. 6 y 13, y de ahí se infiere que el del Área Industrial sigue. El presupuesto municipal 2026 preveía recaudar $56.554.053,48 por este fondo.",
+   "fuente": "https://concejosunchales.gob.ar/documentos/digesto/digesto.normativa.4405.TA%202989.pdf",
+   "lat": -30.9439,
+   "lng": -61.5616
+  },
+  {
+   "id": "sf-m40",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sunchales",
+   "norma": "Ordenanza 3.303/2026 (1/10/2026), arts. 6 a 8, modificada por la Ordenanza 3.308/2026",
+   "titulo": "Fondo de Prevención y Mitigación de Emergencia Hídrica",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Fondo extraordinario para obras de mitigación y atención de la emergencia hídrica, creado al adherir a la Ley provincial 14.477. Se integra con aportes municipales, provinciales y nacionales, con un adicional del 5 % sobre la Tasa General de Inmuebles Urbanos de noviembre de 2026 a marzo de 2027, y con hasta la mitad de los fondos especiales municipales que la norma permite desafectar. No puede pagar gastos corrientes ajenos a la emergencia.",
+   "nota": "Leída en extractos sobre el PDF del digesto, en su versión original. La Ordenanza 3.308/2026 modificó el art. 6; según las actas del Concejo, exige depositar lo percibido en una cuenta bancaria exclusiva, pero el texto final no se leyó. Es transitorio: el adicional termina en marzo de 2027 y la emergencia, el 30/4/2027. Se incluye como instrumento de adaptación climática.",
+   "fuente": "https://concejosunchales.gob.ar/documentos/digesto/digesto.5438.O%203303%202026.pdf",
+   "lat": -30.9439,
+   "lng": -61.5616
+  },
+  {
+   "id": "sf-m41",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sunchales",
+   "norma": "Ordenanza 2.420/2014, arts. 47 a 49",
+   "titulo": "Multas de arbolado afectadas a la forestación",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Extraer o destruir un árbol se multa con 30 a 5.000 unidades fijas; podarlo o dañarlo, con 20 a 5.000, y las demás infracciones, con 10 a 5.000. Lo recaudado se destina a producir o comprar ejemplares, capacitar al personal, llevar registros y hacer campañas de preservación.",
+   "nota": "Leída en extractos. La norma afecta las multas pero no crea un fondo con ese nombre; se clasifica así por la afectación. Figura en la lista de normativa ambiental del Concejo, sin indicación de derogación. No se encontró información sobre lo recaudado.",
+   "fuente": "https://concejosunchales.gob.ar/documentos/digesto/O%202420%202014.pdf",
+   "lat": -30.9439,
+   "lng": -61.5616
+  },
+  {
+   "id": "sf-m42",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sunchales",
+   "norma": "Ordenanza 2.405/2014 (11/6/2014), art. 29",
+   "titulo": "Exención parcial para el agro con asesoramiento o métodos alternativos",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Dentro del régimen de fitosanitarios, el Ejecutivo debe proponer al Concejo una tabla para eximir parcialmente de tributos a las explotaciones agropecuarias según el área en que estén, si el productor tiene asesoramiento agronómico permanente o practica métodos alternativos de producción.",
+   "nota": "Leída en extractos. El beneficio depende de una tabla que requiere aprobación del Concejo, y no se encontró que se haya dictado: puede estar sin reglamentar. El artículo no dice sobre qué tributo recae.",
+   "fuente": "https://concejosunchales.gob.ar/documentos/digesto/O%202405%202014.pdf",
+   "lat": -30.9439,
+   "lng": -61.5616
+  },
+  {
+   "id": "sf-m43",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Reconquista",
+   "norma": "Ordenanza Tributaria 9.255/2024 (período 2025), art. 1, apartado IX",
+   "titulo": "Fondo Basura Cero («Ecotasa»)",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adicional del 5 % sobre la Tasa General de Inmuebles, ya sumados los demás conceptos de la boleta, para constituir un fondo destinado a cumplir el programa Basura Cero de la Ley provincial 13.055. Figura con la misma alícuota en las tributarias de 2016 y 2017.",
+   "nota": "Leída en extractos, en la copia que publica la Facultad Regional Reconquista de la UTN. La tributaria 2026 es la Ordenanza 9.388/2025 (30/12/2025): reproduciría el apartado con la misma alícuota, pero sólo se la vio en el extracto de un buscador, porque el PDF que publicaba la RAMCC ya no abre. Por eso el estado queda a verificar. La tributaria 2027 seguía en trámite al 12/12/2026. No se encontró cuánto recauda ni cómo se gasta. Es un recargo general: no varía con los residuos que genera cada hogar.",
+   "fuente": "https://frrq.cvg.utn.edu.ar/pluginfile.php/54855/mod_resource/content/0/Ordenzanza%20Rqta%202025.pdf",
+   "lat": -29.1445,
+   "lng": -59.6435
+  },
+  {
+   "id": "sf-m44",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Juan B. Molina",
+   "norma": "Ordenanza 1/2025 (Tributaria 2025)",
+   "titulo": "Extracción de árboles pagada con reposición doble",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide extraer un árbol fuera del plan anual de arbolado necesita autorización previa, y el «costo de esta tasa» no es en dinero: debe plantar el doble de los ejemplares que extrae, de crespón o pezuña de vaca.",
+   "nota": "Leída en extractos. La ordenanza rige hasta que se dicte la que la sustituya; no se buscó la de 2026 y por eso queda a verificar. Es una compensación en especie que la propia norma llama tasa.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-05-08avisospriv.html",
+   "lat": -33.4938,
+   "lng": -60.5108
   },
   {
    "id": "buen-04",
