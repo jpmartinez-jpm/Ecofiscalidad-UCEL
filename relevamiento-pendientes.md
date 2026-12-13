@@ -371,6 +371,12 @@ Siguen abiertas:
 - **lapa-05**: recaudación y ejecución del fondo; porcentaje vigente del cargo.
 - **lapa-02**: siguen sin aparecer los valores del aforo forestal.
 - **lapa-m01** (Santa Rosa): sin tocar en esta tanda.
+- ~~**lapa-m02**: recurso ante la Corte Suprema.~~ Rechazado el 12/11/2026 por el
+  art. 280, sin pronunciarse sobre el fondo.
+
+**Para Santa Fe:** una fuente secundaria informa que el 13/08/2026 quedó firme un
+fallo contra la Comuna de Acebal por una tasa de neumáticos similar
+(Bridgestone). Falta confirmarlo en la Corte y cargarlo.
 
 ### Chaco
 
