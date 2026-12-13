@@ -67,8 +67,8 @@ export const ComplianceInsights: React.FC = () => {
             <p className="flex items-start gap-2 text-sm text-slate-700">
               <CheckCircle2 className="w-4 h-4 text-ucel-600 shrink-0 mt-0.5" />
               <span>
-                <strong>{STATS.fuenteOficial}</strong> fichas se cotejaron con el texto oficial (boletín oficial, legislatura, digesto o sitio de
-                gobierno).
+                <strong>{STATS.fuenteOficial}</strong> fichas se apoyan en una fuente oficial (boletín oficial, legislatura, digesto o sitio de
+                gobierno). En <strong>{STATS.textoLeido}</strong> de ellas se leyó, además, el texto de la norma.
               </span>
             </p>
             <p className="flex items-start gap-2 text-sm text-slate-700">

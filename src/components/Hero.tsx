@@ -58,7 +58,7 @@ export const Hero: React.FC = () => {
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle className="w-3.5 h-3.5 text-ucel-600" />
-                <span>{STATS.fuenteOficial} fichas cotejadas con el texto oficial</span>
+                <span>{STATS.fuenteOficial} fichas con fuente oficial, {STATS.textoLeido} con el texto leído</span>
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle className="w-3.5 h-3.5 text-ucel-600" />
@@ -100,7 +100,7 @@ export const Hero: React.FC = () => {
               <div className="pt-4 border-t border-white/15 flex items-center justify-between text-xs text-ucel-200">
                 <span className="flex items-center gap-1.5">
                   <Database className="w-3.5 h-3.5 text-verde-ucel" />
-                  <span>{STATS.fuenteOficial} fichas con texto oficial consultado</span>
+                  <span>{STATS.fuenteOficial} con fuente oficial, {STATS.textoLeido} con texto leído</span>
                 </span>
                 <a href="#mapa-ecofiscal" className="text-verde-ucel hover:text-white font-semibold flex items-center gap-1">
                   <span>Ver en el mapa</span>
