@@ -194,12 +194,13 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre treinta y tres. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre treinta y siete. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
 Gobernador Gálvez (sf-m25 a sf-m38), después Juan B. Molina y Reconquista, y en la
-tercera tanda otras catorce (sf-m45 a sf-m58).
+tercera tanda otras catorce (sf-m45 a sf-m58). La cuarta sumó Ramona, María Teresa,
+Bustinza y Álvarez (sf-m59 a sf-m70).
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -262,19 +263,46 @@ Andino, sólo la versión de 2021). Falta:
 
 - **Todas las de NFU**: leer completa al menos una sentencia de la Cámara en una
   fuente oficial; hasta ahora se leyeron extractos en bases privadas.
-- **Casilda, Wheelwright, Acebal, Melincué, Empalme Villa Constitución y Chabás
-  (sf-m51 a sf-m56)**: leer las ordenanzas y ver si fueron derogadas.
+- **Casilda, Acebal, Melincué, Empalme Villa Constitución y Chabás
+  (sf-m51 y sf-m53 a sf-m56)**: leer las ordenanzas y ver si fueron derogadas.
 - **Máximo Paz, Franck y San Genaro (sf-m45 a sf-m47)**: averiguar si siguen
   cobrando la tasa y si hay juicios.
 - **Pueblo Andino (sf-m57)**: leer la Ordenanza 3/2022 y ver si fue impugnada.
-- Es probable que haya más localidades con la misma ordenanza.
+- **Soldini (sf-m50)**: mantuvo la tasa en la tributaria de 2026 pese a los
+  fallos. Revisar si las demás localidades con fallo en contra hicieron lo mismo:
+  figuran como «cancelado» sin haber leído sus tributarias vigentes.
+- Es probable que haya más localidades con la misma ordenanza. Según un
+  comentario en la prensa, sin confirmar, el modelo se ofreció a unos cien
+  municipios.
 
 Leídas en la tercera tanda y descartadas (tributarias sin instrumento
 ambiental, buscando por palabras clave): Elisa, Fortín Olmos, Los Laureles y Sa
 Pereira. En Cañada de Gómez, la Ordenanza 9.286/2018 de fitosanitarios
 no fija tasas ni fondos en lo leído. De La Gallareta (665/2025, Boletín del
 16/7/2026), La Pelada (Boletín del 26/3/2026), San Cristóbal y Villa Saralegui
-el Boletín no se abrió en texto: quedan sin leer.
+el Boletín no se abrió en texto: quedan sin leer (Villa Saralegui se leyó en la
+cuarta tanda).
+
+Cuarta tanda (sf-m59 a sf-m70: Ramona, María Teresa, Bustinza, Álvarez, y fichas
+nuevas de Soldini, Villa Gobernador Gálvez, Wheelwright, Avellaneda y San Jerónimo
+Sud). Falta:
+
+- **Ramona (sf-m60 y sf-m61)**: saber si se cobra la tasa de neumáticos y
+  conseguir la Ordenanza 852/21, que no está entre las del sitio comunal.
+- **Álvarez (sf-m70)**: número y texto de la ordenanza de 2024.
+- **Villa Gobernador Gálvez (sf-m64)**: confirmar si la tasa de 2020 sigue.
+- **Wheelwright (sf-m65) y Bustinza (sf-m68 y sf-m69)**: tributarias vigentes.
+- **San Jerónimo Sud (sf-m67)**: valor de la unidad fiscal e importe cobrado.
+- **María Teresa (sf-m62)**: Ordenanza 56/10, sobre bolsas, y cantidad de inscriptos.
+
+Método que dio mejor resultado: buscar en la web limitando el dominio a
+`santafe.gob.ar`, y revisar los sitios comunales, que a veces publican la
+tributaria completa (`ramona.gob.ar/ordenanzas.html`, `mariateresa.gob.ar/archivos`,
+`soldini.gob.ar/archivos`). Recorrer el Boletín edición por edición rinde poco.
+
+Revisadas por palabras clave y descartadas: las tributarias de Humberto Primo,
+Villa Saralegui (35/2025), Margarita y Jacinto L. Arauz. Se miraron además, sin
+hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/2026.
 
 Buscados sin encontrar instrumentos: Arroyo Seco, Firmat, Las Parejas,
 Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no

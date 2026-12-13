@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 465,
+  "total": 477,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -348,11 +348,25 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Álvarez",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.1281,
+   "lng": -60.8062,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Avellaneda",
    "jurisdiccion": "Santa Fe",
    "lat": -29.1175,
    "lng": -59.6585,
-   "instrumentos": 1
+   "instrumentos": 2
+  },
+  {
+   "municipio": "Bustinza",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.7382,
+   "lng": -61.2908,
+   "instrumentos": 2
   },
   {
    "municipio": "Casilda",
@@ -411,6 +425,13 @@
    "instrumentos": 2
   },
   {
+   "municipio": "María Teresa",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.0127,
+   "lng": -61.9148,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Máximo Paz",
    "jurisdiccion": "Santa Fe",
    "lat": -33.4832,
@@ -453,6 +474,13 @@
    "instrumentos": 6
   },
   {
+   "municipio": "Ramona",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.0919,
+   "lng": -61.9025,
+   "instrumentos": 3
+  },
+  {
    "municipio": "Reconquista",
    "jurisdiccion": "Santa Fe",
    "lat": -29.1445,
@@ -492,7 +520,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -32.8794,
    "lng": -61.0277,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "San Justo",
@@ -534,7 +562,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.0276,
    "lng": -60.7568,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Sunchales",
@@ -562,14 +590,14 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.0251,
    "lng": -60.6337,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Wheelwright",
    "jurisdiccion": "Santa Fe",
    "lat": -33.7923,
    "lng": -61.2107,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Santiago del Estero",
@@ -2895,7 +2923,7 @@
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
    "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor. Están exentos los inscriptos en el registro de inspección local, salvo los que tengan su casa central fuera de la localidad: en la práctica, la pagan los de afuera. Desde 2024, de $2.400 por moto y $10.000 por auto a $1.320.000 por neumático fuera de ruta.",
-   "nota": "Leída la modificatoria en el Boletín Oficial del 7/6/2024, pág. 18; no la ordenanza original. No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas iguales de al menos diez localidades (ver sf-m48 a sf-m57). No se comprobó si se sigue cobrando.",
+   "nota": "Leídas la modificatoria, en el Boletín Oficial del 7/6/2024, pág. 18, y la Ordenanza 823/2020 (4/12/2020), que publica el texto ordenado con los importes originales, de $350 a $17.500 (http://www.concejosangenaro.gob.ar/documentos/ordenanzas/2020/ordenanza_823_2020.pdf). No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas iguales de al menos diez localidades (ver sf-m48 a sf-m57). No se comprobó si se sigue cobrando.",
    "fuente": "https://www.santafe.gob.ar/boletinoficial/recursos/boletines/pdf/2024/06/BO07062024.pdf",
    "lat": -32.3717,
    "lng": -61.3599
@@ -2937,13 +2965,13 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Soldini",
-   "norma": "Ordenanza 54/2020, art. 6",
+   "norma": "Ordenanza 54/2020, art. 6, y Ordenanza General Tributaria 69/2025 (18/12/2025, ejercicio 2026), arts. 200 a 202",
    "titulo": "Tasa por almacenamiento, traslado y reciclado de neumáticos fuera de uso (declarada ilegítima)",
    "tipo": "tributario",
-   "estado": "cancelado",
+   "estado": "a verificar",
    "verificacion": "texto oficial leído",
-   "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor. La Justicia contencioso administrativa provincial declaró ilegítima la ordenanza en cuanto crea la tasa, anuló los cobros impugnados y ordenó devolver lo pagado. ",
-   "nota": "Leída la ordenanza en el Boletín Oficial: iba de $420 por moto a $25.000 por neumático fuera de ruta. La Cámara falló el 1/8/2023, por mayoría, en la causa de Pirelli, y la Corte provincial rechazó la queja el 12/11/2024 (https://ar.vlex.com/vid/sentencia-corte-suprema-justicia-1061344074). Hay otro rechazo del 31/8/2026 en la causa de Michelin. En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Decide el caso de la empresa que demandó; no se comprobó si la ordenanza fue derogada. ",
+   "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor. La Justicia contencioso administrativa provincial la declaró ilegítima, anuló los cobros impugnados y ordenó devolver lo pagado. Aun así, la comuna la mantuvo en la tributaria de 2026: de 4,2 unidades tributarias por moto y 8,4 por auto a 250 para la categoría «otros».",
+   "nota": "Leídas las dos ordenanzas; la de 2026, en el sitio de la comuna (http://soldini.gob.ar/archivos/1023_1778852793_2026-TributariacompletaSoldini.pdf). Esa norma fija la unidad en $2.272,96, con ajuste mensual: son unos $19.093 por auto al valor inicial (cálculo propio). La Cámara falló el 1/8/2023, por mayoría, en la causa de Pirelli, y la Corte provincial rechazó la queja el 12/11/2024 (https://ar.vlex.com/vid/sentencia-corte-suprema-justicia-1061344074). Hay otro rechazo del 31/8/2026 en la causa de Michelin. En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Cada fallo decide el caso de la empresa que demandó. No se comprobó si la tasa se cobra a otras.",
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2021/2021-11-01avisospriv.html",
    "lat": -33.0276,
    "lng": -60.7568
@@ -2969,14 +2997,14 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Wheelwright",
-   "norma": "Ordenanza 2.147/2020",
+   "norma": "Ordenanza 2.147/2020 (6/7/2020), art. 6",
    "titulo": "Tasa por almacenamiento, traslado y reciclado de neumáticos fuera de uso (declarada ilegítima)",
    "tipo": "tributario",
    "estado": "cancelado",
-   "verificacion": "fuente secundaria",
-   "descripcion": "Tasa local a cargo del generador y del distribuidor de los neumáticos. La Justicia contencioso administrativa provincial declaró ilegítima la ordenanza en cuanto crea la tasa, anuló los cobros impugnados y ordenó devolver lo pagado. ",
-   "nota": "La Corte provincial rechazó quejas de la comuna desde el 11/6/2024, en causas de Bridgestone y de Pirelli. Hubo disidencia en al menos una. En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Decide el caso de la empresa que demandó; no se comprobó si la ordenanza fue derogada. No se leyó la ordenanza: el dato sale de los extractos de las sentencias en bases privadas.",
-   "fuente": "https://ar.vlex.com/vid/sentencia-corte-suprema-justicia-1048337929",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor. Iba de $350 por moto y $700 por auto a $19.300 por neumático de minería. La Justicia contencioso administrativa provincial declaró ilegítima la ordenanza en cuanto crea la tasa, anuló los cobros impugnados y ordenó devolver lo pagado.",
+   "nota": "La Corte provincial rechazó quejas de la comuna desde el 11/6/2024, en causas de Bridgestone y de Pirelli. Hubo disidencia en al menos una. En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Decide el caso de la empresa que demandó; no se comprobó si la ordenanza fue derogada. Leída la ordenanza en el Boletín Oficial; de las sentencias, sólo extractos en bases privadas (https://ar.vlex.com/vid/sentencia-corte-suprema-justicia-1048337929).",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2020/22-07-2020avisospriv.html",
    "lat": -33.7923,
    "lng": -61.2107
   },
@@ -2991,7 +3019,7 @@
    "estado": "cancelado",
    "verificacion": "fuente secundaria",
    "descripcion": "Tasa local a cargo del generador y del distribuidor de los neumáticos. La Justicia contencioso administrativa provincial declaró ilegítima la ordenanza en cuanto crea la tasa, anuló los cobros impugnados y ordenó devolver lo pagado. ",
-   "nota": "La Cámara falló el 12/3/2024 en la causa de Pirelli. En la de Bridgestone, la Corte provincial dejó firme un fallo igual, según la prensa (Punto Biz, 16/4/2025). En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Decide el caso de la empresa que demandó; no se comprobó si la ordenanza fue derogada. No se leyó la ordenanza: el dato sale de los extractos de las sentencias en bases privadas.",
+   "nota": "La Cámara falló el 12/3/2024 en la causa de Pirelli. En la de Bridgestone, la Cámara falló en igual sentido el 6/9/2022, y el 13/8/2026 la Corte Suprema de la Nación cerró el caso sin pronunciarse sobre el fondo, según dos comentarios publicados (https://tributum.news/la-corte-deja-firme-la-inconstitucionalidad-de-una-tasa-ambiental-municipal-a-fabricantes-sin-presencia-territorial-estudio-tgcq/ y iProfesional, 14/8/2026): quedó firme la decisión provincial, pero no es un precedente de la Corte sobre estas tasas. En la serie de fallos sobre esta tasa, el argumento central es que la comuna no probó haber prestado a la empresa un servicio concreto e individualizado. Decide el caso de la empresa que demandó; no se comprobó si la ordenanza fue derogada. No se leyó la ordenanza: el dato sale de los extractos de las sentencias en bases privadas.",
    "fuente": "https://ar.vlex.com/vid/sentencia-corte-suprema-justicia-1089842463",
    "lat": -33.2418,
    "lng": -60.8365
@@ -3075,6 +3103,198 @@
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-01-19avisospriv.html",
    "lat": -31.7608,
    "lng": -61.1006
+  },
+  {
+   "id": "sf-m59",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Ramona",
+   "norma": "Ordenanza Tributaria 1.001/25 (31/12/2025, ejercicio 2026), art. 41",
+   "titulo": "Eco Tasa por residuos sin clasificar de industrias y comercios",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las industrias y los comercios pagan $20 por cada kilo de residuo sin clasificar que ingresa al Complejo Ambiental de la comuna. Se liquida cada mes según los remitos de cada descarga. Ingresar material sin avisar a la comuna se multa con el equivalente a 2.000 kilos, o sea $40.000 (cálculo propio). Es de los pocos casos relevados en que se paga por cantidad y sólo por lo que no se separó.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. El artículo no indica a qué se destina lo recaudado, y no se relevó cuánto ingresa por esta tasa.",
+   "fuente": "https://ramona.gob.ar/img/ordenanzas/specs/phpnvc8t3.pdf",
+   "lat": -31.0919,
+   "lng": -61.9025
+  },
+  {
+   "id": "sf-m60",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Ramona",
+   "norma": "Ordenanza 970/24 (7/10/2024), arts. 9 a 13",
+   "titulo": "Tasa por Gestión de Neumáticos Fuera de Uso",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La pagan los fabricantes e importadores por cada neumático recibido en el centro comunal de almacenamiento: 3,5 unidades por moto, 11 por auto, 16 por camioneta, 30 por camión, 50 por maquinaria agrícola o vial y 100 por maquinaria minera. Cada unidad equivale a un litro de nafta súper en Buenos Aires. Hay un mínimo de 3.500 unidades por año y por empresa, aunque no se reciba ningún neumático suyo.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Es un modelo distinto del de 2018 a 2022: enumera los servicios que retribuye y se apoya en la responsabilidad extendida del productor. El mínimo anual, que no depende de los neumáticos recibidos, puede ser su punto débil (apreciación propia). No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas sobre neumáticos de otras diez localidades (ver sf-m48 a sf-m57). No se comprobó si se cobra.",
+   "fuente": "https://ramona.gob.ar/img/ordenanzas/specs/phpg2qsru.pdf",
+   "lat": -31.0919,
+   "lng": -61.9025
+  },
+  {
+   "id": "sf-m61",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Ramona",
+   "norma": "Ordenanza 852/21",
+   "titulo": "Exención de un año en la tasa de inmuebles por instalar energía solar",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Los inmuebles que instalan calefones solares u otros equipos de energías renovables quedan exentos por doce meses de la Tasa General de Inmuebles Urbanos. En febrero de 2022 la comuna informaba cuatro familias beneficiadas.",
+   "nota": "No se leyó la ordenanza, que no está entre las publicadas en el sitio comunal: el dato sale de La Voz de San Justo (22/2/2022 y 15/5/2021). El estado contable de abril de 2026 que publica la comuna conserva la cuenta «Subs Energ Solar Ord 852», con saldo cero.",
+   "fuente": "https://www.lavozdesanjusto.com.ar/ramona-afianza-sus-politicas-ambientales-con-la-promocion--del-uso-de-paneles-solares--117902",
+   "lat": -31.0919,
+   "lng": -61.9025
+  },
+  {
+   "id": "sf-m62",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "María Teresa",
+   "norma": "Ordenanza Tributaria 57/22, texto vigente desde el 1/4/2026 (modificada por la Ordenanza 12/2026), art. 16",
+   "titulo": "Registro Plan de Reciclado: 20 % menos o 20 % más en la tasa urbana",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los contribuyentes inscriptos en el Registro Plan de Reciclado pagan un 20 % menos de Tasa General de Inmuebles Urbanos, y los que no están inscriptos, un 20 % más. Para tener el descuento deben contar con un canasto o depósito que evite que las bolsas se desparramen. Combina premio y recargo: a igual tasa base, quien no recicla paga un 50 % más que quien sí lo hace (cálculo propio).",
+   "nota": "Leída en el sitio de la comuna. El artículo no explica cómo se controla la separación. La prensa vincula el beneficio con el programa «Días Limpios», que funciona desde 2010. No se relevó cuántos contribuyentes están inscriptos.",
+   "fuente": "https://www.mariateresa.gob.ar/archivos/811_1775560682_ORDENANZATRIB2026YMODPORORD12-2026VIGENTEAPARTIRDE01-04-26.pdf",
+   "lat": -34.0127,
+   "lng": -61.9148
+  },
+  {
+   "id": "sf-m63",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Soldini",
+   "norma": "Ordenanza General Tributaria 69/2025 (18/12/2025, ejercicio 2026), arts. 206 a 211",
+   "titulo": "Tasa por fiscalización y control de aplicaciones de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los productores que aplican fitosanitarios en el distrito, por tierra o por aire, pagan el equivalente a 27 litros de gasoil por cada hora de control que presta la comuna. La fracción de más de treinta minutos cuenta como hora entera.",
+   "nota": "Leída en el sitio de la comuna. Retribuye el tiempo de control y no la superficie ni el producto aplicado. No se leyeron las normas a las que remite: las Ordenanzas 63/2020 y 26/2010 y la Resolución 9/2018.",
+   "fuente": "http://soldini.gob.ar/archivos/1023_1778852793_2026-TributariacompletaSoldini.pdf",
+   "lat": -33.0276,
+   "lng": -60.7568
+  },
+  {
+   "id": "sf-m64",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Gobernador Gálvez",
+   "norma": "Ordenanza 2.750/2020 (23/12/2020), arts. 6 y 7",
+   "titulo": "Tasa de Gestión Integral de Neumáticos Fuera de Uso",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Tasa por unidad a cargo del generador del neumático, entendido como el fabricante o importador, y solidariamente del distribuidor: de 3,08 unidades tributarias por moto y 6,16 por auto a 153,85 por neumático fuera de ruta. Están exentos los inscriptos en el registro local, salvo los que tengan su casa central en otra localidad. El art. 7 autoriza a destinar lo recaudado a la gestión de los neumáticos.",
+   "nota": "Leída en el sitio del Concejo. Se incorporó como art. 42 bis de la tributaria de 2021. No aparece en la de 2026 (Ordenanza 3.209/2025), buscada por palabras clave sobre el texto reconocido de un PDF escaneado: es posible que ya no rija, pero no se halló una derogación. No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas sobre neumáticos de otras diez localidades (ver sf-m48 a sf-m57). ",
+   "fuente": "https://concejovgg.gob.ar/ord-no-2750-20-reglamentacion-neumaticos-fueras-de-uso/",
+   "lat": -33.0251,
+   "lng": -60.6337
+  },
+  {
+   "id": "sf-m65",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Wheelwright",
+   "norma": "Ordenanza 1.981/18 (9/8/2018), arts. 15 y 16",
+   "titulo": "Aranceles por permisos de aplicación de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autorizar y fiscalizar una aplicación dentro de las áreas restringidas tiene un monto fijo hasta cinco hectáreas, de $500 en 2018, y un litro de gasoil más por cada hectárea adicional. También se arancela la inscripción anual de los aplicadores y de los productores con máquina propia.",
+   "nota": "Leída en el Boletín Oficial. La ordenanza remite los importes a la tributaria comunal, que no se encontró: falta el valor actual y confirmar si sigue vigente.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2018-10-16avisospriv.html",
+   "lat": -33.7923,
+   "lng": -61.2107
+  },
+  {
+   "id": "sf-m66",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Avellaneda",
+   "norma": "Ordenanza 2.211 (26/12/2025, Tributaria 2026), art. 47",
+   "titulo": "Adicional para generadores de grandes cantidades de residuos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los contribuyentes que generan más de un metro cúbico de residuos por semana pagan un adicional del 100 % de la Tasa General de Inmuebles.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Es un escalón único: superado el metro cúbico, el adicional no crece con la cantidad de residuos. Estaba igual en la tributaria de 2025 (Ordenanza 2.173, art. 24), que dejaba el modo de control en manos del Ejecutivo.",
+   "fuente": "https://datos.avellaneda.gob.ar/dataset/tributaria-2026",
+   "lat": -29.1175,
+   "lng": -59.6585
+  },
+  {
+   "id": "sf-m67",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Jerónimo Sud",
+   "norma": "Ordenanza 1.068 (15/12/2025, impositiva 2026), art. 16",
+   "titulo": "Eco Tasa para la recolección y disposición de residuos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adicional mensual de la Tasa General de Inmuebles Urbanos y Suburbanos, de hasta 3 unidades fiscales, destinado a la recolección y la disposición final de los residuos domiciliarios.",
+   "nota": "Leída en extractos en el Boletín Oficial. Pese al nombre, es un cargo que no varía con la cantidad de residuos ni premia la separación. No se encontró el valor de la unidad fiscal ni el importe que se cobra dentro del tope. Ya existía en la impositiva de 2019.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-12-22avisospriv.html",
+   "lat": -32.8794,
+   "lng": -61.0277
+  },
+  {
+   "id": "sf-m68",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bustinza",
+   "norma": "Ordenanza Tributaria 610/19 (24/5/2019), art. 9, y Ordenanza 529/17",
+   "titulo": "Tasa de Disposición Final de Residuos",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Monto fijo, de $85 en 2019, destinado a pagar la disposición final de los residuos.",
+   "nota": "Leída en el Boletín Oficial. Es la última tributaria hallada de la comuna: el importe está desactualizado y no se comprobó si la tasa sigue. El artículo no aclara con qué frecuencia se paga. No se leyó la Ordenanza 529/17.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/09-09-2019avisospriv.html",
+   "lat": -32.7382,
+   "lng": -61.2908
+  },
+  {
+   "id": "sf-m69",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bustinza",
+   "norma": "Ordenanza Tributaria 610/19 (24/5/2019), art. 75, y Ordenanza 285/10",
+   "titulo": "Aranceles por aplicación de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "En 2019, autorizar y controlar una aplicación costaba $300 si era terrestre y $450 si era aérea, y registrar un equipo aplicador, $200.",
+   "nota": "Leída en el Boletín Oficial. Es la última tributaria hallada de la comuna: los importes están desactualizados y no se comprobó si siguen. No se leyó la Ordenanza 285/10.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/09-09-2019avisospriv.html",
+   "lat": -32.7382,
+   "lng": -61.2908
+  },
+  {
+   "id": "sf-m70",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Álvarez",
+   "norma": "Ordenanza de 2024 sobre neumáticos fuera de uso (sin número identificado)",
+   "titulo": "Tasa sobre neumáticos fuera de uso",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Alcanza a los fabricantes e importadores de neumáticos, con un mínimo de 5.500 unidades por año. Cada unidad equivale a un litro de nafta súper en Buenos Aires. Por lo que describe la prensa, sigue el mismo modelo que la de Ramona (sf-m60).",
+   "nota": "No se leyó la ordenanza: el dato sale de una nota crítica de ON24 (24/11/2024). No se encontró un fallo sobre esta ordenanza, pero la Justicia provincial declaró ilegítimas tasas sobre neumáticos de otras diez localidades (ver sf-m48 a sf-m57). No se comprobó si se cobra.",
+   "fuente": "https://www.on24.com.ar/politica-secciones/santa-fe-la-comuna-de-alvarez-dispuso-la-creacion-de-una-insolita-tasa-de-neumaticos/",
+   "lat": -33.1281,
+   "lng": -60.8062
   },
   {
    "id": "buen-04",
