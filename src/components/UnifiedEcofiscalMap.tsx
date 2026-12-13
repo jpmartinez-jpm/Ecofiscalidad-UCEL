@@ -1143,7 +1143,7 @@ export const UnifiedEcofiscalMap: React.FC<UnifiedEcofiscalMapProps> = ({
               <div className="text-center">
                 <div className="text-2xl font-black text-verde-ucel">{provincialNorms.filter(esOficial).length}</div>
                 <div className="text-[11px] text-slate-400 inline-flex items-center gap-1">
-                  <CheckCircle className="w-3 h-3" /> Con texto oficial
+                  <CheckCircle className="w-3 h-3" /> Con fuente oficial
                 </div>
               </div>
             </div>

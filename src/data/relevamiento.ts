@@ -147,6 +147,7 @@ export const STATS = {
   jurisdicciones: new Set(INSTRUMENTOS.filter((x) => x.jurisdiccion !== 'Nación').map((x) => x.jurisdiccion)).size,
   municipios: MUNICIPIOS.length,
   fuenteOficial: INSTRUMENTOS.filter(esOficial).length,
+  textoLeido: INSTRUMENTOS.filter((x) => x.verificacion === 'texto oficial leído').length,
   aVerificar: INSTRUMENTOS.filter((x) => x.estado === 'a verificar').length,
   porTipo: contarPor(INSTRUMENTOS, (x) => x.tipo),
   porEstado: contarPor(INSTRUMENTOS, (x) => x.estado),
