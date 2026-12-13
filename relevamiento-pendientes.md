@@ -194,15 +194,16 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre cuarenta y siete. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre cincuenta y uno. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
 Gobernador Gálvez (sf-m25 a sf-m38), después Juan B. Molina y Reconquista, y en la
 tercera tanda otras catorce (sf-m45 a sf-m58). La cuarta sumó Ramona, María Teresa,
 Bustinza y Álvarez (sf-m59 a sf-m70); la quinta, Ceres, Monte Vera, Llambi
-Campbell, Helvecia, Arroyo Leyes y Arroyo Seco (sf-m71 a sf-m78), y la sexta,
-Firmat, San Jorge, Villa Constitución y Gálvez (sf-m79 a sf-m90).
+Campbell, Helvecia, Arroyo Leyes y Arroyo Seco (sf-m71 a sf-m78); la sexta,
+Firmat, San Jorge, Villa Constitución y Gálvez (sf-m79 a sf-m90), y la séptima,
+Tostado, Laguna Paiva, Villa Ocampo y Recreo (sf-m91 a sf-m102).
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -357,11 +358,43 @@ Revisadas en la sexta tanda y descartadas:
 Sin respuesta del sitio: Granadero Baigorria, Carcarañá, Cañada de Gómez, Vera,
 Frontera y Fray Luis Beltrán.
 
+Séptima tanda (sf-m91 a sf-m102: Tostado, Laguna Paiva, Villa Ocampo y Recreo). Falta:
+
+- **Tostado (sf-m91 a sf-m93)**: reglamentación y cobro de la tasa de neumáticos, si
+  hay fallos sobre ella, y ejecución de los aportes provinciales. El índice
+  (`tostado.gob.ar/ordenanzas`) tiene unas 780 ordenanzas sin título: se leyeron unas
+  90, casi todas de 2026. Hay índices con tema para 2021 a 2024
+  (`/ordenanzas-2021/`, `/ordenanzas-2022/`, `/ordenanzas-ano-2023/`,
+  `/ordenanzas-ano-2024/`). Sin revisar: casi todo 2025 y lo anterior a 2021.
+- **Laguna Paiva (sf-m94 a sf-m96)**: Ordenanza 2.299, ejecución del presupuesto y
+  estado de la planta de reciclado. La carpeta municipal sólo publica normas desde
+  fines de 2025.
+- **Villa Ocampo (sf-m97 a sf-m100)**: texto de la Ordenanza 1.280/14, que creó la
+  ecotasa, y reglamentación de los cestos.
+- **Recreo (sf-m101 y sf-m102)**: reformas de la tributaria 2.169/2015. El digesto
+  tiene buscador (`concejorecreo.gob.ar`), que no reconoce bien las tildes.
+
+Revisadas en la séptima tanda y descartadas:
+
+- **San Javier**: 11/2026 (arbolado) y 13/2020 (fitosanitarios), sin instrumento
+  fiscal. No se encontró la tributaria 41/2018.
+- **Villa Ocampo, 1.814/26** (aceites usados): los operadores pagan «las tasas que
+  correspondan», sin fijar ninguna.
+- **Tostado, 3.237/2024** (arbolado): sólo multas. **3.524/2026** (Centro de
+  Innovación Climática) y **3.279/2024** (comodato a un reciclador): sin importes.
+- **Recreo**: 2.704/2026 (microbasurales), 2.075/2013 (reserva natural) y 2.465/2021
+  (estación solar), sin instrumento. La 2.607/2024 crea un fondo para acceder al
+  agua, financiado con la tarifa: se lo dejó afuera por ser de servicio público.
+- **Por palabras clave**: General Lagos (2/2026), Sa Pereira (146/25) y Tartagal
+  (460/2026, que remite los fitosanitarios a la 241/2011, no encontrada).
+- **Totoras**: la página municipal describe un canje de reciclables por plantines,
+  sin norma identificada.
+
 Método de la quinta tanda, el que más rindió: recorrer el índice de ordenanzas del
 sitio de cada municipio o del concejo. El de Arroyo Seco tiene un digesto con
 buscador (`arroyoseco.gov.ar/digesto`). Sin índice legible en forma automática,
-para revisar a mano: Hughes, Tostado, Pavón Arriba, Cayastá, Villa Eloísa, San
-Jerónimo Norte, Funes, Recreo, Laguna Paiva, Villa Ocampo, María Susana, Desvío
+para revisar a mano: Hughes, Pavón Arriba, Cayastá, Villa Eloísa, San
+Jerónimo Norte, Funes, Bigand, María Susana, Desvío
 Arijón y Las Rosas. No usar la
 página de ordenanzas de Coronel Arnold: está tomada por contenido basura.
 
