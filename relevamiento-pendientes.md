@@ -194,11 +194,12 @@ Sigue abierto:
 
 ### Municipios y comunas sin relevar
 
-Santa Fe tiene 365 municipios y comunas; el relevamiento cubre diecinueve. A
+Santa Fe tiene 365 municipios y comunas; el relevamiento cubre treinta y tres. A
 los nueve anteriores (Esperanza, Pérez, Rafaela, Rosario, San Lorenzo, Santa
 Fe, Santo Tomé, Sunchales y Venado Tuerto) se sumaron Avellaneda, Luis
 Palacios, Pilar, Ricardone, San Jerónimo Sud, San Justo, Timbúes y Villa
-Gobernador Gálvez (sf-m25 a sf-m38), y después Juan B. Molina y Reconquista.
+Gobernador Gálvez (sf-m25 a sf-m38), después Juan B. Molina y Reconquista, y en la
+tercera tanda otras catorce (sf-m45 a sf-m58).
 
 **Dónde buscar.** El Boletín Oficial provincial publica las ordenanzas
 tributarias de las comunas en la sección de avisos, sobre todo entre diciembre
@@ -254,7 +255,28 @@ Leídas en la segunda tanda y descartadas:
   fija), **2.737/2018** (energía solar: encarga proponer exenciones) y
   **3.057/2022** (plásticos: sólo multas, sin destino asignado).
 
-Buscados sin encontrar instrumentos: Arroyo Seco, Casilda, Firmat, Las Parejas,
+Tercera tanda (sf-m45 a sf-m58). Trece localidades dictaron casi la misma
+ordenanza sobre neumáticos fuera de uso (NFU), con una tasa a cargo de los
+fabricantes. La Justicia provincial la declaró ilegítima en diez (en Pueblo
+Andino, sólo la versión de 2021). Falta:
+
+- **Todas las de NFU**: leer completa al menos una sentencia de la Cámara en una
+  fuente oficial; hasta ahora se leyeron extractos en bases privadas.
+- **Casilda, Wheelwright, Acebal, Melincué, Empalme Villa Constitución y Chabás
+  (sf-m51 a sf-m56)**: leer las ordenanzas y ver si fueron derogadas.
+- **Máximo Paz, Franck y San Genaro (sf-m45 a sf-m47)**: averiguar si siguen
+  cobrando la tasa y si hay juicios.
+- **Pueblo Andino (sf-m57)**: leer la Ordenanza 3/2022 y ver si fue impugnada.
+- Es probable que haya más localidades con la misma ordenanza.
+
+Leídas en la tercera tanda y descartadas (tributarias sin instrumento
+ambiental, buscando por palabras clave): Elisa, Fortín Olmos, Los Laureles y Sa
+Pereira. En Cañada de Gómez, la Ordenanza 9.286/2018 de fitosanitarios
+no fija tasas ni fondos en lo leído. De La Gallareta (665/2025, Boletín del
+16/7/2026), La Pelada (Boletín del 26/3/2026), San Cristóbal y Villa Saralegui
+el Boletín no se abrió en texto: quedan sin leer.
+
+Buscados sin encontrar instrumentos: Arroyo Seco, Firmat, Las Parejas,
 Puerto General San Martín, Roldán, Rufino y San Jorge. Fue una búsqueda web: no
 prueba que no existan. Sin buscar a fondo: Cañada de Gómez y Granadero
 Baigorria.
