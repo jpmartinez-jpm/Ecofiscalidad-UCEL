@@ -984,13 +984,14 @@
    "id": "sanj-02",
    "jurisdiccion": "San Juan",
    "nivel": "provincial",
-   "norma": "Ley 1878-A (2018)",
+   "norma": "Ley 1878-A (2018); Decreto 0008/2020",
    "titulo": "Adhesión a generación distribuida (Ley 27.424)",
-   "tipo": "beneficio",
-   "estado": "a verificar",
-   "descripcion": "Adhiere al régimen nacional de generación distribuida y encomienda al Ministerio de Hacienda aplicar incentivos impositivos, fiscales y de financiamiento para equipos de generación eléctrica renovable.",
-   "nota": "Adhesión de diciembre de 2018, incluida en el listado oficial de la Secretaría de Energía (https://argentina.gob.ar/sites/default/files/20190617_seminario_gd_publicado.pdf). En 2020 la prensa informaba que los incentivos provinciales no estaban reglamentados; el EPRE reglamentó luego los aspectos técnicos. No se confirmaron beneficios fiscales provinciales operativos. Otra norma posible: OTBN Ley 8.174 (2010), actualizada por Ley 1439-L (2016); su contenido financiero no se verificó.",
-   "fuente": "https://www.diariodecuyo.com.ar/noticias/ortiz-andino-la-ley-para-vender-electricidad-estara-a-corto-plazo-254581.html"
+   "tipo": "marco",
+   "estado": "sin reglamentar",
+   "descripcion": "Adhiere a la Ley nacional 27.424 de generación distribuida y declara de interés la generación renovable para autoconsumo (arts. 1 y 2). No otorga beneficios fiscales: su art. 4 manda al Ministerio de Infraestructura, junto con Hacienda, «definir» un programa de incentivos impositivos, fiscales y de apalancamiento, y el art. 5 un programa de generación distribuida en edificios públicos. El Decreto 0008/2020 reglamentó sólo el art. 3 y dejó el art. 4 expresamente «sin reglamentar».",
+   "nota": "Ley leída en el Boletín Oficial de San Juan del 28/12/2018 (págs. 192.380-192.381): sancionada el 13/11/2018, promulgada el 21/12/2018. Decreto 0008/2020 (30/09/2020) leído en el sitio del EPRE: arts. 1, 2 y 4 «sin reglamentar». La parte operativa es técnica: Resolución 706-MOSP-2020 (procedimientos), Resolución 220/2025 del MIAyE y Resoluciones EPRE 53/2022 y 651/2023. Corrige la ficha anterior, que decía que la ley encomendaba «aplicar» incentivos: sólo manda definirlos, y no se halló el programa. Se cambió el tipo de «beneficio» a «marco». Fuente anterior: Diario de Cuyo.",
+   "fuente": "https://contenido.sanjuan.gob.ar/media/k2/attachments/(12)__(DICIEMBRE_28-12-18_(P._56_Internet.pdf",
+   "verificacion": "texto oficial leído"
   },
   {
    "id": "sanl-01",

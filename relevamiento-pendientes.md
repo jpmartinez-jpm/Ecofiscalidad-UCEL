@@ -243,6 +243,35 @@ fichas:
 Conviene no leer la tabla como un ranking de ambición ecofiscal: puede
 reflejar sólo cuánto se buscó en cada provincia.
 
+### San Juan (en curso)
+
+Fuentes oficiales disponibles: el Digesto (`digestosanjuan.gob.ar`) responde
+503 en todos los intentos. El Boletín Oficial sí funciona y su archivo arranca
+en noviembre de 2018. La Legislatura publica textos consolidados en
+`minio.legsanjuan.gob.ar/normasconsolidaciones/`.
+
+- ~~**sanj-02, Ley 1878-A.**~~ Leída en el BO del 28/12/2018, junto con el
+  Decreto 0008/2020. Corregida: la ley **no otorga incentivos**, sólo manda
+  definir un programa (art. 4), y el decreto dejó ese artículo «sin
+  reglamentar». El régimen que funciona es el técnico (Res. 706-MOSP-2020 y
+  normas del EPRE). Tipo pasado de «beneficio» a «marco».
+
+Siguen abiertas:
+
+- **sanj-01, Ley 1705-A** (BO 22/01/2018). Es anterior al archivo del BO.
+  Falta probar el texto consolidado de la Legislatura.
+- **Candidatas a ficha nueva, sin leer todavía:**
+  - Ley 1094-L, de bosques nativos: Fondo Provincial y compensaciones a los
+    titulares, arts. 16 y 27 a 29.
+  - Ley 513-L, General del Ambiente: Fondo Provincial del Ambiente, arts. 18
+    y 19.
+  - Ley Impositiva 2026 (2803-I): aranceles por vertido de residuos (art. 30)
+    y arancel reducido para quien llega en movilidad eléctrica o bicicleta
+    (art. 31).
+  - Ley 1443-A, de adhesión a las leyes 26.190 y 27.191.
+  - Programa de bombeo solar fotovoltaico: certificados de crédito fiscal.
+    Falta confirmar que se sancionó y con qué número.
+
 ---
 
 ## Fuentes caídas
