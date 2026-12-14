@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 548,
+  "total": 551,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -373,7 +373,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -29.1175,
    "lng": -59.6585,
-   "instrumentos": 2
+   "instrumentos": 3
   },
   {
    "municipio": "Bouquet",
@@ -635,6 +635,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Pujato Norte",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.5065,
+   "lng": -60.9321,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Rafaela",
    "jurisdiccion": "Santa Fe",
    "lat": -31.2526,
@@ -682,6 +689,13 @@
    "lat": -32.9468,
    "lng": -60.6393,
    "instrumentos": 8
+  },
+  {
+   "municipio": "Rufino",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.2619,
+   "lng": -62.7111,
+   "instrumentos": 1
   },
   {
    "municipio": "Salto Grande",
@@ -4718,6 +4732,54 @@
    "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/serodino-ordenanza-fitosanitarios-27-2015.pdf",
    "lat": -32.604,
    "lng": -60.947
+  },
+  {
+   "id": "sf-m142",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Pujato Norte",
+   "norma": "Ordenanza Tributaria 463/2025 (año 2026), tasa de actuaciones administrativas, y Ordenanza 328/2021, art. 8",
+   "titulo": "Costo del control de fitosanitarios, a cargo del productor",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autorizar una receta para aplicar fitosanitarios con veedor cuesta el 100% de los honorarios del ingeniero agrónomo que controla, al último valor del agro. Incluye el traslado y el control en el lote.",
+   "nota": "En 2021 ese costo se compartía entre el productor y la comuna. La tributaria no dice cuántos agros son; el Colegio de Ingenieros Agrónomos de la segunda circunscripción fija 60 por veeduría, $138.000 a valores de octubre de 2026, pero la comuna está fuera de su zona y no se comprobó qué tarifa usa.",
+   "fuente": "https://comunapujatonorte.com.ar/imagenes/ordenanzas/65.pdf",
+   "lat": -31.5065,
+   "lng": -60.9321
+  },
+  {
+   "id": "sf-m143",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Avellaneda",
+   "norma": "Ordenanza 2.211 (26/12/2025, Tributaria 2026), art. 147, inc. e",
+   "titulo": "Cargo por extraer un árbol sano a pedido del vecino",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Pedir que se saque un árbol sano cuesta 1.000 unidades tributarias: $122.990 con la unidad a $122,99 desde el 1/1/2026.",
+   "nota": "El importe en pesos es un cálculo propio; el Ejecutivo puede actualizar la unidad cada tres meses. La tributaria no menciona reposición del árbol ni asigna lo recaudado a un fin ambiental. El mismo artículo cobra por retirar ramas y tierra por encima de 3 metros cúbicos (200 unidades) y escombros (150 a 447).",
+   "fuente": "https://avellaneda.gob.ar/docs/ordenanzas/tributaria-2026_compressed.pdf",
+   "lat": -29.1175,
+   "lng": -59.6585
+  },
+  {
+   "id": "sf-m144",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rufino",
+   "norma": "Ordenanza 3.236/2020, Presupuesto 2020",
+   "titulo": "Aporte al consorcio regional de residuos y tasa ecológica sin recaudación",
+   "tipo": "presupuestario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El presupuesto 2020 destinó $12.500.000 al consorcio regional de gestión de residuos (GIRSU) y previó cobrar $3.000.000 como compensación GIRSU. La tasa ecológica figura como renglón, pero con recaudación prevista de $0.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Es el único presupuesto hallado: no se comprobó si el aporte sigue ni cuánto se ejecutó. El arbolado de la vía pública tenía $350.000. No se encontró la norma de la tasa ecológica ni qué es la compensación GIRSU.",
+   "fuente": "https://back-ruf-sfe-hcd.paisdigital.modernizacion.gob.ar/web/uploads/digesto/dig_75c91d378c4cb7168370228c32bff236.pdf",
+   "lat": -34.2619,
+   "lng": -62.7111
   },
   {
    "id": "buen-04",
