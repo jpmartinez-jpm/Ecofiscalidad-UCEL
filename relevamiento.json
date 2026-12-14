@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 509,
+  "total": 513,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -411,6 +411,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "El Trébol",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.201,
+   "lng": -61.702,
+   "instrumentos": 2
+  },
+  {
    "municipio": "Empalme Villa Constitución",
    "jurisdiccion": "Santa Fe",
    "lat": -33.2612,
@@ -584,6 +591,13 @@
    "lat": -32.3717,
    "lng": -61.3599,
    "instrumentos": 1
+  },
+  {
+   "municipio": "San Guillermo",
+   "jurisdiccion": "Santa Fe",
+   "lat": -30.36,
+   "lng": -61.917,
+   "instrumentos": 2
   },
   {
    "municipio": "San Jerónimo Sud",
@@ -3905,6 +3919,70 @@
    "fuente": "https://www.concejorecreo.gob.ar/archivos/ORDENANZAS-1833-85.pdf",
    "lat": -31.4908,
    "lng": -60.733
+  },
+  {
+   "id": "sf-m103",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "El Trébol",
+   "norma": "Ordenanza 1.129 (27/9/2016), arts. 25 y 26",
+   "titulo": "Tasa ecológica para la gestión de residuos",
+   "tipo": "tributario",
+   "estado": "sin reglamentar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La ordenanza de residuos manda elaborar una matriz de costos para fijar una «tasa ecológica» en las ordenanzas tributarias. Su fin es pagar la gestión y el control de los residuos.",
+   "nota": "La Tributaria 1.177, en el texto ordenado que el municipio publica como vigente en 2026, no contiene ninguna tasa con ese nombre ni otra equivalente. No se encontró la matriz de costos.",
+   "fuente": "https://eltrebol.gov.ar/ordenanzas/?ordenanza=ordenanza-1129",
+   "lat": -32.201,
+   "lng": -61.702
+  },
+  {
+   "id": "sf-m104",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "El Trébol",
+   "norma": "Ordenanza 1.177 (Tributaria, texto ordenado), art. 106, incs. m y n, incorporados por la Ordenanza 1.256 (19/12/2019)",
+   "titulo": "Cargos por recolectar y depositar escombros",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien genera escombros y tierra paga hasta 22 litros de gasoil por el bolsón y su retiro. Por depositarlos en el predio municipal de residuos paga hasta 10 litros por metro cúbico.",
+   "nota": "Son topes: el municipio puede cobrar menos. Como el depósito se paga por volumen, el cargo crece con lo que se genera, pero la norma lo presenta como recupero de un servicio y no le da un destino ambiental. Excluye maderas, hierros, caños y vidrios.",
+   "fuente": "https://eltrebol.gov.ar/ordenanzas/?ordenanza=ordenanza-1177-2",
+   "lat": -32.201,
+   "lng": -61.702
+  },
+  {
+   "id": "sf-m105",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Guillermo",
+   "norma": "Ordenanza 380/2022 (20/10/2022), promulgada por Decreto 133/2022",
+   "titulo": "Ingresos por reciclables afectados a la planta de residuos",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Lo que el municipio cobra por vender materiales reciclables debe usarse en mejorar la planta de tratamiento: infraestructura, maquinaria y herramientas, según un plan de actuación. Antes iba a gastos corrientes, como sueldos e indumentaria.",
+   "nota": "Según la ordenanza, esas ventas dejaron $1.303.414 en 2021 y $652.900 entre enero y febrero de 2022. No se encontró el plan de actuación ni se comprobó si se cumple la afectación. La Ordenanza 650/2026, que unificó las normas de residuos, no la incluye entre las que deroga.",
+   "fuente": "https://back-gui-sfe-hcd.paisdigital.modernizacion.gob.ar/web/uploads/digesto/dig_c20ea892c036a0d041220a52f37e848a.pdf",
+   "lat": -30.36,
+   "lng": -61.917
+  },
+  {
+   "id": "sf-m106",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Guillermo",
+   "norma": "Ordenanza 554/2025 (10/4/2025), art. 7, promulgada por Decreto 54/2025",
+   "titulo": "Venta de reciclables escolares para proyectos ambientales de cada escuela",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El dinero de vender los reciclables que se juntan en las escuelas vuelve a cada una para proyectos de mejora ambiental, como composteras. El municipio debe depositarlo dentro de los 30 días hábiles de cobrarlo, y la escuela, rendir el gasto.",
+   "nota": "Es parte del programa «Separando Juntos», de separación de residuos en escuelas públicas y privadas. No se encontraron depósitos ni rendiciones. La Ordenanza 650/2026 no la incluye entre las que deroga.",
+   "fuente": "https://drive.google.com/file/d/1LbHVyGFbaNKf79HQjCmnqiM7gQnLhqia/view",
+   "lat": -30.36,
+   "lng": -61.917
   },
   {
    "id": "buen-04",
