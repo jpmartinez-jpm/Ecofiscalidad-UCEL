@@ -390,6 +390,19 @@ Revisadas en la séptima tanda y descartadas:
 - **Totoras**: la página municipal describe un canje de reciclables por plantines,
   sin norma identificada.
 
+Octava tanda (en pausa desde el 13/12/2026, sin fichas cargadas). Índices
+localizados y todavía sin leer:
+
+- **El Trébol**: `eltrebol.gov.ar/ordenanzas/?cat=34` (residuos: 1.129, 1.389, 1.039)
+  y `?cat=10` (tributaria 1.177 y sus reformas; la última vista es la 1.603).
+- **San Guillermo**: Ordenanza 650-2026, programa de gestión integral de residuos
+  (`sanguillermo.gob.ar/ordenanzas/`).
+- **Villa Trinidad**: Tributaria 2026, Ordenanza 476-2025
+  (`villatrinidad.gob.ar/imagenes/ordenanzas/214.pdf`).
+- **Con índice en línea**: Pueblo Esther (`digestoonline.com.ar/consulta/puebloesther`),
+  Suardi (`concejosuardi.com.ar/Legislaciones`), Armstrong
+  (`concejoarmstrong.gob.ar/actividad-legislativa/ordenanzas`), Grutly y Salto Grande.
+
 Método de la quinta tanda, el que más rindió: recorrer el índice de ordenanzas del
 sitio de cada municipio o del concejo. El de Arroyo Seco tiene un digesto con
 buscador (`arroyoseco.gov.ar/digesto`). Sin índice legible en forma automática,
