@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 615,
+  "total": 635,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -397,6 +397,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Arteaga",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.0927,
+   "lng": -61.792,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Avellaneda",
    "jurisdiccion": "Santa Fe",
    "lat": -29.1175,
@@ -404,11 +411,18 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Bella Italia",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.2832,
+   "lng": -61.4093,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Bigand",
    "jurisdiccion": "Santa Fe",
    "lat": -33.37404,
    "lng": -61.18475,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Bouquet",
@@ -439,6 +453,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Candioti",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.4014,
+   "lng": -60.749,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Carmen del Sauce",
    "jurisdiccion": "Santa Fe",
    "lat": -33.236,
@@ -457,7 +478,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.0447,
    "lng": -61.1642,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Ceres",
@@ -471,6 +492,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.2458,
    "lng": -61.3589,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Chañar Ladeado",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.3262,
+   "lng": -62.0352,
    "instrumentos": 1
   },
   {
@@ -509,6 +537,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Elortondo",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.702,
+   "lng": -61.6151,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Empalme Villa Constitución",
    "jurisdiccion": "Santa Fe",
    "lat": -33.2612,
@@ -534,7 +569,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.4581,
    "lng": -61.4862,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Franck",
@@ -590,6 +625,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.8012,
    "lng": -61.3361,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Humberto Primo",
+   "jurisdiccion": "Santa Fe",
+   "lat": -30.8683,
+   "lng": -61.3479,
    "instrumentos": 1
   },
   {
@@ -698,6 +740,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Pavón",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.2429,
+   "lng": -60.4071,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Pavón Arriba",
    "jurisdiccion": "Santa Fe",
    "lat": -33.312,
@@ -744,7 +793,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.2526,
    "lng": -61.4867,
-   "instrumentos": 6
+   "instrumentos": 9
   },
   {
    "municipio": "Ramona",
@@ -758,7 +807,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -29.1445,
    "lng": -59.6435,
-   "instrumentos": 2
+   "instrumentos": 3
   },
   {
    "municipio": "Recreo",
@@ -780,6 +829,13 @@
    "lat": -32.8985,
    "lng": -60.9068,
    "instrumentos": 3
+  },
+  {
+   "municipio": "Romang",
+   "jurisdiccion": "Santa Fe",
+   "lat": -29.4996,
+   "lng": -59.7477,
+   "instrumentos": 1
   },
   {
    "municipio": "Rosario",
@@ -863,7 +919,14 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.6333,
    "lng": -60.7,
-   "instrumentos": 6
+   "instrumentos": 7
+  },
+  {
+   "municipio": "Santa Isabel",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.8877,
+   "lng": -61.6959,
+   "instrumentos": 1
   },
   {
    "municipio": "Santa Teresa",
@@ -905,7 +968,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -30.9439,
    "lng": -61.5616,
-   "instrumentos": 5
+   "instrumentos": 6
   },
   {
    "municipio": "Theobald",
@@ -947,7 +1010,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.7457,
    "lng": -61.9688,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Villa Amelia",
@@ -968,7 +1031,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.2273,
    "lng": -60.3297,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Villa Eloísa",
@@ -2644,7 +2707,7 @@
    "estado": "vigente",
    "verificacion": "texto oficial leído",
    "descripcion": "Los propietarios rurales de una cuenca pagan un tributo por hectárea que financia canales, desagües y su mantenimiento. Lo aprueba la asamblea de cada comité, con dos o más categorías según el beneficio, o un monto igual para todos. Los pueblos pagan como contribuyente único. Los gastos administrativos no pueden superar el 20 % de los recursos.",
-   "nota": "El valor cambia en cada comité. El de Castellanos Sur informa en su sitio cuatro cuotas al año, cada una de 1 litro de gasoil por hectárea. Su finalidad es hídrica: financia el manejo de excedentes, no grava un daño ambiental. Se leyó la transcripción de Ecofield, no el texto oficial.",
+   "nota": "El valor cambia en cada comité. El de Castellanos Sur informa en su sitio cuatro cuotas al año, cada una de 1 litro de gasoil por hectárea. El de San Eugenio e Irigoyen también fija cuatro cuotas en gasoil, pero los campos de 5 a 20 hectáreas pagan una sola. Su finalidad es hídrica: financia el manejo de excedentes, no grava un daño ambiental. Se leyó la transcripción de Ecofield, no el texto oficial.",
    "fuente": "https://www.ecofield.net/Legales/SantaFe/ley9830_SFE.htm"
   },
   {
@@ -4844,14 +4907,14 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Coronel Domínguez",
-   "norma": "Ordenanza 14/2011 (28/12/2011), art. 12",
+   "norma": "Ordenanza 14/2011 (28/12/2011), art. 12, y Ordenanza 24/2024 (Tributaria 2025)",
    "titulo": "Canon por aplicar fitosanitarios, destinado a su control",
    "tipo": "tributario",
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
-   "descripcion": "Al presentar la receta, el productor pagaba $300. Lo recaudado se destina a pagar al profesional que controla la aplicación.",
-   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Es un importe de 2011, ajustable según las actualizaciones del Colegio de Ingenieros Agrónomos. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
-   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/coronel-dominguez-ordenanza-fitosanitarios-14-2011.pdf",
+   "descripcion": "Al presentar la receta, el productor paga un sellado de 2 módulos fiscales, equivalentes a 60 litros de gasoil. En 2011 pagaba $300, que se destinaban al profesional que controla la aplicación.",
+   "nota": "El valor surge de la Tributaria 2025. La ordenanza de 2011 se leyó en la copia del Colegio de Ingenieros Agrónomos. Después la comuna dictó otra de fitosanitarios (11/2020), que no se leyó: no se comprobó si conserva ese destino ni el valor para 2026.",
+   "fuente": "https://coroneldominguez.gob.ar/imagenes/ordenanzas/95.pdf",
    "lat": -33.184,
    "lng": -60.722
   },
@@ -5702,6 +5765,326 @@
    "fuente": "https://eltrebol.gov.ar/ordenanzas/?ordenanza=ordenanza-1216",
    "lat": -32.201,
    "lng": -61.702
+  },
+  {
+   "id": "sf-m192",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bella Italia",
+   "norma": "Obra comunal informada el 25/6/2026 (sin norma identificada)",
+   "titulo": "Paneles solares para la planta de agua y los edificios comunales",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "La comuna instaló paneles solares en su salón de usos múltiples, con una inversión cercana a 40.000 dólares. La energía va a la red y se descuenta de lo que consumen la planta de ósmosis, el bombeo cloacal y los edificios comunales.",
+   "nota": "Es una noticia oficial: no se encontró la norma ni la contratación. La comuna también informa que compra unos 100 árboles por año.",
+   "fuente": "https://bellaitalia.gob.ar/contenido/2845/bella-italia-apuesta-a-la-energia-solar-con-una-inversion-de-casi-40-mil-dolares",
+   "lat": -31.2832,
+   "lng": -61.4093
+  },
+  {
+   "id": "sf-m193",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Humberto Primo",
+   "norma": "Licitación Pública 6/2026 (Ordenanza 2871/2026)",
+   "titulo": "Sistema solar para las dependencias comunales",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna llamó a licitación para comprar e instalar 75 paneles solares conectados a la red, con un inversor de 40 kW. El presupuesto oficial es de $67 millones. La energía se descuenta de varios suministros de la comuna.",
+   "nota": "Se leyó el aviso del Boletín Oficial, no la ordenanza. La prensa agrega que es parte del programa provincial Prosumidores 4.0 y que la comuna espera ahorrar entre el 80 % y el 85 % del costo de la energía. No se encontró el monto adjudicado.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-06-23licitaciones.html",
+   "lat": -30.8683,
+   "lng": -61.3479
+  },
+  {
+   "id": "sf-m194",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Chañar Ladeado",
+   "norma": "Licitación Pública 8/2026 (apertura: 8/9/2026)",
+   "titulo": "Parque solar para la planta de agua potable",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna contrata un parque solar de 125 kWp, conectado a la red, para alimentar la planta de ósmosis inversa que da agua potable al pueblo.",
+   "nota": "Se leyó el aviso del Boletín Oficial, que no informa el presupuesto. Según El Litoral, el contrato se firmó con IFES S.R.L. por $158.740.915, se paga con fondos propios y la obra lleva 90 días. No se comprobó si empezó.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-08-05licitaciones.html",
+   "lat": -33.3262,
+   "lng": -62.0352
+  },
+  {
+   "id": "sf-m195",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Reconquista",
+   "norma": "Licitaciones Públicas 19/2024 (Decreto 421/2024) y 13/2026 (Decreto 236/2026)",
+   "titulo": "«Comunidad solar» en el parque industrial",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio instala paneles solares en el Nuevo Parque Industrial. Primero licitó un equipo con un presupuesto de $137.669.221. En 2026 licitó sumar 100 kWp a un campo solar de 33 kWp, con un presupuesto de $137.555.000.",
+   "nota": "Se leyeron los avisos del Boletín Oficial. Antes hubo otros dos llamados, en 2023. No se encontraron los montos adjudicados, el origen de los fondos ni quién aprovecha la energía.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-08-28licitaciones.html",
+   "lat": -29.1445,
+   "lng": -59.6435
+  },
+  {
+   "id": "sf-m196",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bigand",
+   "norma": "Licitación Pública 3/2026 (apertura: 30/10/2026)",
+   "titulo": "Paneles solares para la escuela técnica",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio llamó a licitación para instalar un sistema solar de 15,9 kWp, conectado a la red, en la Escuela Técnica 327. El presupuesto oficial es de $30 millones.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado. Es distinto del concurso para la sede municipal (sf-m148).",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-10-14licitaciones.html",
+   "lat": -33.37404,
+   "lng": -61.18475
+  },
+  {
+   "id": "sf-m197",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Santa Isabel",
+   "norma": "Ordenanza 18/2022 (12/5/2022)",
+   "titulo": "Un árbol por cada nacimiento",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El programa «Un nacimiento – Un árbol» dispone que la comuna entregue un árbol por cada bebé que nace, para plantarlo en la casa o en un espacio público.",
+   "nota": "La ordenanza no fija una partida. No se encontró cuántos árboles se entregaron ni si el programa sigue.",
+   "fuente": "https://drive.google.com/file/d/1fvtixJj014rm_rVqvvaopHrWYr4kba91/view",
+   "lat": -33.8877,
+   "lng": -61.6959
+  },
+  {
+   "id": "sf-m198",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Candioti",
+   "norma": "Ordenanza Tributaria de 2020, art. 78, citada en la Ordenanza 33/2020 (3/9/2020)",
+   "titulo": "Tasa Ecológica para residuos y políticas ambientales",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Se cobra un monto fijo con cada cuota de la tasa comunal. Lo recaudado se destina a la disposición final de los residuos y a políticas ambientales. La venta de los reciclables queda para el grupo cooperativo que los clasifica.",
+   "nota": "Se leyó la ordenanza de residuos, que describe la tasa, pero no la tributaria que la creó. No se encontró el importe. La comuna aprobó otra tributaria para 2022 (76/2021), que no está publicada: no se comprobó si la tasa sigue.",
+   "fuente": "https://comunadecandioti.gob.ar/ordenanza-download.php?content_file_id=11&file_name=33/2020.pdf",
+   "lat": -31.4014,
+   "lng": -60.749
+  },
+  {
+   "id": "sf-m199",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Constitución",
+   "norma": "Licitación Pública 8/2025, segundo llamado (apertura: 19/8/2025)",
+   "titulo": "Preparación de una cava para relleno sanitario",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio llamó a licitación para acondicionar una cava y usarla como relleno sanitario. El presupuesto oficial es de $212.682.704 e incluye mano de obra, equipos y maquinaria.",
+   "nota": "Se leyeron los avisos del Boletín Oficial. El primer llamado fue en julio de 2025. No se encontró si el segundo se adjudicó ni si la obra se hizo.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-08-07licitaciones.html",
+   "lat": -33.2273,
+   "lng": -60.3297
+  },
+  {
+   "id": "sf-m200",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Venado Tuerto",
+   "norma": "Licitaciones Públicas 1, 2 y 3 de 2025 del Consorcio Regional GIRSU Microrregión 5J",
+   "titulo": "Relleno sanitario regional: nueva celda y maquinaria",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El consorcio de residuos con sede en la ciudad licitó una segunda celda de relleno sanitario, con un presupuesto de $380 millones, y la compra de una pala cargadora y una excavadora. Lo integran ocho localidades y busca cerrar el basural a cielo abierto.",
+   "nota": "Se leyeron los avisos del Boletín Oficial. La prensa informó después que la primera etapa se terminó, con más de $500 millones invertidos y aporte provincial. No se encontró cuánto puso cada localidad.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-03-07licitaciones.html",
+   "lat": -33.7457,
+   "lng": -61.9688
+  },
+  {
+   "id": "sf-m201",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Firmat",
+   "norma": "Licitaciones Públicas 1 y 2 de 2026 del Consorcio de residuos Microrregión 5A",
+   "titulo": "Equipos para el complejo ambiental regional y el cierre de basurales",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El consorcio regional licitó una retroexcavadora por $175.695.000 para disponer residuos y cerrar basurales a cielo abierto. También licitó un sistema de bateas para camión por $233.824.275.",
+   "nota": "Son presupuestos oficiales, leídos en el Boletín Oficial. La apertura estaba prevista en Firmat el 3/3/2026 y por eso se ubica ahí. No se encontraron los montos adjudicados ni el aporte de cada localidad.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-02-05licitaciones.html",
+   "lat": -33.4581,
+   "lng": -61.4862
+  },
+  {
+   "id": "sf-m202",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rafaela",
+   "norma": "Licitación pública, Decreto 964/2026 (apertura: 20/8/2026)",
+   "titulo": "Topadora para el relleno sanitario",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio llamó a licitación para comprar una topadora nueva destinada al relleno sanitario, con un presupuesto oficial de $406.916.250.",
+   "nota": "Se leyó el aviso del Boletín Oficial. En junio de 2026 hubo un llamado anterior por $383.857.662. No se encontró si la compra se adjudicó.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-08-10licitaciones.html",
+   "lat": -31.2526,
+   "lng": -61.4867
+  },
+  {
+   "id": "sf-m203",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rafaela",
+   "norma": "Licitación pública, Decreto 57.438 (apertura: 18/6/2025)",
+   "titulo": "Tratamiento de residuos electrónicos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio contrata el retiro, el transporte, el tratamiento y la disposición final de los aparatos eléctricos y electrónicos juntados en el Complejo Ambiental. El presupuesto oficial es de $51.190.260.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado ni cuántas toneladas abarca.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-05-23licitaciones.html",
+   "lat": -31.2526,
+   "lng": -61.4867
+  },
+  {
+   "id": "sf-m204",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rafaela",
+   "norma": "Licitaciones públicas, Decretos 55.931, 114/2026 y 768/2026",
+   "titulo": "Lotes en concesión para empresas de reciclado",
+   "tipo": "mercado",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio da en concesión lotes del Parque Tecnológico de Reciclado a empresas que tratan residuos. En 2026 licitó uno para aceite vegetal usado y otro para preparar mercadería decomisada antes de su disposición final.",
+   "nota": "Se leyeron los avisos del Boletín Oficial, no los pliegos. Los avisos fijan presupuestos de $71.210.619 y $113.936.990, pero no explican si es el canon que paga la empresa. No se encontró quién ganó.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-06-09licitaciones.html",
+   "lat": -31.2526,
+   "lng": -61.4867
+  },
+  {
+   "id": "sf-m205",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Santa Fe",
+   "norma": "Licitaciones Públicas 5/2025 (Resolución 31/25) y 53/2025 (Resolución 344/25)",
+   "titulo": "Alquiler de módulos para los puntos de reciclado",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio alquila los contenedores donde los vecinos dejan materiales reciclables. En 2025 licitó contenedores para los Eco Puntos por seis meses ($31.145.400) y 12 módulos para puntos verdes ($33.976.800).",
+   "nota": "Son presupuestos oficiales, leídos en el Boletín Oficial. No se encontraron los montos adjudicados.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-10-24licitaciones.html",
+   "lat": -31.6333,
+   "lng": -60.7
+  },
+  {
+   "id": "sf-m206",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arteaga",
+   "norma": "Licitación 1/2025 (apertura: 14/3/2025)",
+   "titulo": "Prensa para la planta de reciclado",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna llamó a licitación para comprar una prensa que arma fardos con los materiales de la planta de reciclado.",
+   "nota": "El aviso del Boletín Oficial no informa el presupuesto. No se encontró el resultado.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-02-21licitaciones.html",
+   "lat": -33.0927,
+   "lng": -61.792
+  },
+  {
+   "id": "sf-m207",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sunchales",
+   "norma": "Licitación Pública 1/2025 del Consorcio GIRSU del Área Metropolitana de Sunchales",
+   "titulo": "Obras de acceso y desagüe para el complejo ambiental",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El consorcio regional de residuos licitó los caminos de acceso, las alcantarillas y un reservorio para el agua de lluvia de su futuro Complejo Ambiental, en un terreno de 26 hectáreas al norte de la ciudad. El presupuesto oficial es de $270 millones.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado ni el aporte de cada localidad.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-08-12licitaciones.html",
+   "lat": -30.9439,
+   "lng": -61.5616
+  },
+  {
+   "id": "sf-m208",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Elortondo",
+   "norma": "Licitaciones Públicas 14/2024 y 1/2025 (apertura: 3/2/2025)",
+   "titulo": "Compra de un campo para tratar residuos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna llamó a licitación para comprar un campo, a no más de 20 kilómetros del pueblo, donde disponer los residuos o instalar una planta de tratamiento.",
+   "nota": "Los avisos del Boletín Oficial no informan el presupuesto. El primer llamado fue en diciembre de 2024. No se encontró si se compró.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-01-22licitaciones.html",
+   "lat": -33.702,
+   "lng": -61.6151
+  },
+  {
+   "id": "sf-m209",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Casilda",
+   "norma": "Licitación Pública 39/2022 (Decreto 150/2022)",
+   "titulo": "Ampliación de la planta que clasifica reciclables",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio llamó a licitación para ampliar la planta donde se separan los residuos reciclables, con un presupuesto oficial de $4.500.000 de 2022.",
+   "nota": "Se leyeron los avisos del Boletín Oficial. Un llamado anterior (31/2022) tenía el mismo presupuesto. No se encontró si la obra se hizo.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2022/2022-12-02licitaciones.html",
+   "lat": -33.0447,
+   "lng": -61.1642
+  },
+  {
+   "id": "sf-m210",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Pavón",
+   "norma": "Licitación Pública 8/2022 (apertura: 15/9/2022)",
+   "titulo": "Enfardadora para residuos reciclables",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna llamó a licitación para comprar una máquina que enfarda los residuos reciclables, con un presupuesto oficial de $1.763.512 de 2022.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró si se compró.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2022/2022-09-14licitaciones.html",
+   "lat": -33.2429,
+   "lng": -60.4071
+  },
+  {
+   "id": "sf-m211",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Romang",
+   "norma": "Licitaciones Públicas Nacionales 4/2017 y 3/2019",
+   "titulo": "Planta de residuos y calefones solares",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La localidad licitó en 2017 una planta para clasificar y enfardar residuos, con un presupuesto de $3.600.000. En 2019 licitó 16 calefones solares por $672.000.",
+   "nota": "Se leyeron los avisos del Boletín Oficial, con importes de cada año. No se encontró si se compraron, dónde se instalaron los calefones ni si la planta funciona.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/02-05-2019licitaciones.html",
+   "lat": -29.4996,
+   "lng": -59.7477
   },
   {
    "id": "buen-04",

@@ -329,7 +329,7 @@ Arroyo Leyes, Arroyo Seco y una ficha nueva de Máximo Paz). Falta:
   leer la Ordenanza 1.109/2022 y la Resolución 50/2022, sobre neumáticos.
 - **Arroyo Seco (sf-m77 y sf-m78)**: recaudación del fondo y reglamentación del
   registro de actividades extractivas.
-- **Suardi**: leer las Ordenanzas 344/2026 y 354/2026 (convenio de residuos).
+- ~~**Suardi**: Ordenanzas 344/2026 y 354/2026.~~ Leídas en la novena tanda: sin aportes.
 - **El Trébol**: la Ordenanza 1.129/2016, art. 25, anuncia una «tasa ecológica» que
   fijaría la tributaria; no se encontró.
 - **Calefones solares**: el Decreto provincial 1.098/2020 preveía que cada municipio
@@ -410,8 +410,7 @@ Revisadas en la séptima tanda y descartadas:
 - **Totoras**: la página municipal describe un canje de reciclables por plantines,
   sin norma identificada.
 
-Octava tanda (sf-m103 a sf-m191 y sf-36 a sf-40, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-8`). Además se actualizaron fichas anteriores de Santa
+Octava tanda (sf-m103 a sf-m191 y sf-36 a sf-40, diciembre de 2026, PR #11). Además se actualizaron fichas anteriores de Santa
 Fe, Rosario, Rafaela y Esperanza. Lo que no se comprobó está en la nota de cada ficha.
 
 Fuentes nuevas que rindieron:
@@ -504,6 +503,48 @@ hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/20
 Buscado sin encontrar instrumentos: Puerto General San Martín (61/86 y 9/96, sólo
 registro y multas). Fue una búsqueda web: no prueba que no existan. Sin buscar a
 fondo: Granadero Baigorria, salvo la 5.984/24 (sf-m190).
+
+Novena tanda (sf-m192 a sf-m211, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-9`). Además se actualizaron sf-m138 y sf-40. Lo que no se
+comprobó está en la nota de cada ficha; casi siempre falta el monto adjudicado.
+
+**Fuente nueva que rindió**: el buscador avanzado del Boletín Oficial
+(`santafe.gob.ar/boletinoficial/avanzada.php`), sección Licitaciones. Las frases con
+tilde no dan resultados: buscar sin tilde. Muestra sólo los primeros 15 resultados y no
+llega a las ediciones que salieron únicamente en PDF (muchas de avisos, entre ellas todas
+las posteriores a julio de 2026).
+
+Pistas abiertas:
+
+- **Humberto Primo**: hay 681 ordenanzas en un panel de gestión de la comuna, no en una
+  página de consulta, y por eso no se abrieron. Por el título interesan 920/2011 (aporte
+  para recuperar residuos), 2027/2017 (estación solar) y 2086/2018 (bolsas). Pedirlas.
+- **Candioti (sf-m198)**: pedir la tributaria vigente y el valor de la Tasa Ecológica.
+- **Coronel Domínguez (sf-m138)**: Ordenanza 11/2020 de fitosanitarios y tributaria 2026.
+- **Armstrong**: la tributaria se descarga sólo desde el navegador.
+- **Arequito**: 2.073/2018 (bolsas) y 2.123/2020 (fideicomiso para luces LED).
+- **Rafaela**: reforma de la 5.331/21 de fitosanitarios, aprobada en diciembre de 2026, y
+  Tributaria 2027. Ver si cambian sf-m24.
+- **Las Toscas**: proyecto de Código Tributario 2027.
+- **San Guillermo**: presupuesto 2026 (613/2026).
+- **Alumbrado LED**: hay compras grandes en Rafaela, Villa Gobernador Gálvez, Funes, Santo
+  Tomé y Casilda. Los avisos no alegan un fin ambiental y no se ficharon.
+
+Leídas y descartadas:
+
+- **San Guillermo**: 650/2026 (sólo multas) y 618/2026 (entrega de un compactador usado).
+  El parque solar Coral es una inversión privada.
+- **Suardi**: 217 y 222 de 2022, 278 y 289 de 2024, 338, 344, 345 y 354 de 2026.
+- **Arequito**: 2.291/2026 y 2.119/2020. El canje de residuos por compost es de 2020 y no
+  se encontró la norma.
+- **Coronel Domínguez**: 21/2022, sólo multas. **Chapuy**: tributaria 2025.
+- **Otras**: Videla (1053/2026), Villa Trinidad (476/2025), San Javier (27/2026 y
+  23/2025), Santa Isabel (30/2022), Las Toscas (26/2026), Puerto Gaboto («Un egresado = un
+  árbol», adhesión a una ley provincial), Emilia (1033 y 1035 de 2022) y Piamonte (taller
+  de compostaje).
+- **Santa Fe, 13.133/2026**: ya estaba fichada (sf-m11).
+- **Sin ordenanzas a la vista en su sitio**: San Gregorio, Providencia, Villa Minetti,
+  María Susana, Villa Mugueta, Desvío Arijón, Maciel, Arteaga, Grutly y Cayastá.
 
 ### Programas municipales sin norma identificada
 
