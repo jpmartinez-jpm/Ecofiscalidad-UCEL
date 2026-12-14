@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 564,
+  "total": 574,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -600,6 +600,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Las Parejas",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.6829,
+   "lng": -61.5224,
+   "instrumentos": 3
+  },
+  {
    "municipio": "Lazzarino",
    "jurisdiccion": "Santa Fe",
    "lat": -34.16546,
@@ -716,7 +723,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -29.1445,
    "lng": -59.6435,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Recreo",
@@ -780,6 +787,13 @@
    "lat": -30.36,
    "lng": -61.917,
    "instrumentos": 2
+  },
+  {
+   "municipio": "San Jerónimo Norte",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.5527,
+   "lng": -61.0779,
+   "instrumentos": 1
   },
   {
    "municipio": "San Jerónimo Sud",
@@ -898,7 +912,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.7457,
    "lng": -61.9688,
-   "instrumentos": 2
+   "instrumentos": 3
   },
   {
    "municipio": "Villa Amelia",
@@ -2545,6 +2559,58 @@
    "descripcion": "La ley de Basura Cero autoriza a la autoridad ambiental a cobrar tasas a quienes fabrican o distribuyen productos que terminan en el sistema público de residuos. Deben guardar relación con su capacidad económica y con el costo de tratar esos residuos. Lo recaudado sostiene el programa y los sistemas públicos. También permite dar créditos o subsidios a quienes reduzcan envases y descartables.",
    "nota": "Es una facultad, no una obligación. No se encontró ninguna norma que haya creado la tasa ni las líneas de crédito. Tampoco se comprobó si la ley fue reglamentada.",
    "fuente": "https://www.santafe.gov.ar/normativa/getFile.php?id=227799&item=109524&cod=d1046f4c21655709db600830c2de8528"
+  },
+  {
+   "id": "sf-37",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Ley 14.477 (sancionada 13/8/2026, promulgada por Decreto 1671/2026), arts. 5 y 14",
+   "titulo": "Fondo de Emergencia Hídrica",
+   "tipo": "fondo",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cuenta especial para atender la emergencia hídrica declarada hasta el 30/4/2027, prorrogable por seis meses. Se integra con partidas del presupuesto, aportes del Tesoro Nacional y otros recursos. La ley permite dar subsidios y aportes no reintegrables a municipios, comunas y comités de cuenca para obras, máquinas y equipos.",
+   "nota": "La ley no fija un monto. Los $10.000 millones que repite la prensa son un anuncio del gobernador del 14/7/2026; no se encontró la norma que asigna el dinero ni su reparto. Se incluye como instrumento de adaptación climática.",
+   "fuente": "https://www.santafe.gov.ar/normativa/getFile.php?id=1705285&item=358595&cod=a0aba798a37fc9ca01edccf577cb3772"
+  },
+  {
+   "id": "sf-38",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Ley 14.477 (2026), art. 13",
+   "titulo": "Crédito fiscal del Inmobiliario Rural por tierras expropiadas para obras hídricas",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cuando la Provincia expropia tierras para obras de la emergencia hídrica, el valor puede compensarse con un crédito fiscal para pagar vencimientos futuros del Impuesto Inmobiliario Rural del mismo predio.",
+   "nota": "Es una forma de pago de la expropiación, no una rebaja general del impuesto. No se encontró información sobre casos en que se haya usado.",
+   "fuente": "https://www.santafe.gov.ar/normativa/getFile.php?id=1705285&item=358595&cod=a0aba798a37fc9ca01edccf577cb3772"
+  },
+  {
+   "id": "sf-39",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Ley 13.740 (30/11/2017, BO 16/2/2018), Ley de Aguas, arts. 74 a 78 y 142",
+   "titulo": "Canon por uso del agua pública, con rebaja por uso eficiente",
+   "tipo": "tributario",
+   "estado": "sin reglamentar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien tiene una concesión o un permiso de agua debe pagar un canon según la magnitud y el tipo de uso. Puede rebajarse si el usuario reutiliza, recicla o usa el agua con más eficiencia. No lo pagan ciertos usos productivos en departamentos con más del 20 % de necesidades básicas insatisfechas. El canon y las multas están entre los recursos de la autoridad del agua, para los que se autoriza una cuenta especial.",
+   "nota": "Los criterios para calcular el canon los debe fijar el Poder Ejecutivo. No se encontró la norma que los fije ni valores vigentes; la ficha oficial de la ley sólo enlaza un decreto reglamentario sobre servidumbres de acueducto (350/2023). Se leyó la transcripción de Ecofield, no el PDF oficial.",
+   "fuente": "https://www.ecofield.net/Legales/SantaFe/ley13740_SFE.htm"
+  },
+  {
+   "id": "sf-40",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Ley 9.830 (29/11/1985, BO 10/1/1986), arts. 7 y 19 a 25; Decreto 4960/86",
+   "titulo": "Tributo por hectárea de los comités de cuenca",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los propietarios rurales de una cuenca pagan un tributo por hectárea que financia canales, desagües y su mantenimiento. Lo aprueba la asamblea de cada comité, con dos o más categorías según el beneficio, o un monto igual para todos. Los pueblos pagan como contribuyente único. Los gastos administrativos no pueden superar el 20 % de los recursos.",
+   "nota": "El valor cambia en cada comité. El de Castellanos Sur informa en su sitio cuatro cuotas al año, cada una de 1 litro de gasoil por hectárea. Su finalidad es hídrica: financia el manejo de excedentes, no grava un daño ambiental. Se leyó la transcripción de Ecofield, no el texto oficial.",
+   "fuente": "https://www.ecofield.net/Legales/SantaFe/ley9830_SFE.htm"
   },
   {
    "id": "sf-m01",
@@ -5041,6 +5107,102 @@
    "fuente": "https://www.devenado.ar/info/contenidos/noticia291513_1.pdf",
    "lat": -34.2619,
    "lng": -62.7111
+  },
+  {
+   "id": "sf-m157",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Las Parejas",
+   "norma": "Ordenanza 1.633 (23/7/2020), arts. 4, 5 y 16 a 18",
+   "titulo": "Tasa por gestión diferencial de residuos de grandes generadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los grandes generadores pagan 175 UT por mes por cada contenedor, o 210 UT si el municipio les presta el recipiente. El valor se calculó según el costo de transportar, tratar y disponer una tonelada. Los residuos industriales similares a los domiciliarios pagan 45 UT por tonelada. Los volquetes que sólo llevan reciclables no pagan ese costo.",
+   "nota": "No se vio la ordenanza tributaria de 2026 para confirmar que las cantidades sigan iguales. En enero de 2026 la prensa local informó una UT general de $190 y otra de $123 a $126 para tasas; no se comprobó cuál corresponde aquí. Con $190, 175 UT serían $33.250 y 45 UT, $8.550 (cálculo propio).",
+   "fuente": "https://concejolasparejas.com/resources/ordenanzas/1737376233.pdf",
+   "lat": -32.6829,
+   "lng": -61.5224
+  },
+  {
+   "id": "sf-m158",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Las Parejas",
+   "norma": "Ordenanza 1.743 (16/9/2022), arts. 14 y 15 y Anexo II",
+   "titulo": "Cobro por el control de aplicaciones de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El productor paga por el control municipal de las aplicaciones según las hectáreas de la receta. Hasta 10 hectáreas son 125 UT. Por encima de esa superficie hay un básico de 18,75 UT más un valor por hectárea que sube de 0,13 a 0,75 UT según la escala. Lo recaudado se destina a fiscalización y control.",
+   "nota": "El cuadro del anexo es ambiguo: su última columna suma el básico y el valor de una sola hectárea. No se comprobó el cobro en 2026. En enero de 2026 la prensa local informó una UT general de $190 y otra de $123 a $126 para tasas; no se comprobó cuál corresponde aquí.",
+   "fuente": "https://concejolasparejas.com/resources/ordenanzas/1666614813.pdf",
+   "lat": -32.6829,
+   "lng": -61.5224
+  },
+  {
+   "id": "sf-m159",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Las Parejas",
+   "norma": "Ordenanza 1.483 (30/12/2016), art. 11",
+   "titulo": "Multas por bolsas plásticas destinadas al programa de reemplazo",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las multas por entregar bolsas plásticas no permitidas van de 1.000 a 2.000 UT. Lo recaudado se asigna a una partida para financiar las políticas del propio programa de reemplazo de bolsas.",
+   "nota": "Es una partida con destino fijo, no un fondo con ese nombre. No se encontró información sobre multas cobradas ni sobre su aplicación actual.",
+   "fuente": "https://concejolasparejas.com/resources/ordenanzas/1535115398.pdf",
+   "lat": -32.6829,
+   "lng": -61.5224
+  },
+  {
+   "id": "sf-m160",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Venado Tuerto",
+   "norma": "Ordenanza de emergencia hídrica aprobada el 25/11/2026 (número no encontrado)",
+   "titulo": "Fondo municipal para la emergencia hídrica",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "El Concejo creó un fondo de $488 millones para obras puntuales, traslado de familias, alimentos, colchones e insumos ante inundaciones. La misma ordenanza adhiere a la Ley provincial 14.477.",
+   "nota": "Datos de la prensa local; no se encontró el texto ni la promulgación. El presidente del Concejo aclaró que por el momento no hay dinero asignado.",
+   "fuente": "https://radiojota.com.ar/declaran-la-emergencia-hidrica-y-el-municipio-dispondra-de-un-fondo-de-488-millones-de-pesos-para-contingencias/",
+   "lat": -33.7457,
+   "lng": -61.9688
+  },
+  {
+   "id": "sf-m161",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Jerónimo Norte",
+   "norma": "Ordenanza 190 (26/3/2026), Presupuesto 2026",
+   "titulo": "Partidas para poda, vivero y arbolado, e ingresos por materiales recuperados",
+   "tipo": "presupuestario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El presupuesto 2026 prevé $72.346.365 para poda y desmonte, $3.847.665 para el vivero municipal y $2.783.538 para arbolado público. Suman $78.977.568, cerca del 1,1 % del total de $6.988.294.371 (cálculo propio). También estima ingresos de $18.361.247 por vender materiales recuperados.",
+   "nota": "Son importes previstos, no ejecutados. La partida mayor es de poda y desmonte, que puede incluir tareas sin fin ambiental. No se contaron las obras de cloacas ni de desagües ($65.300.000).",
+   "fuente": "https://sanjeronimonorte.dyndns.org/ordenanzas/131149047040.html",
+   "lat": -31.5527,
+   "lng": -61.0779
+  },
+  {
+   "id": "sf-m162",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Reconquista",
+   "norma": "Ordenanza aprobada el 24/8/2026 (número no encontrado)",
+   "titulo": "Mitad del Fondo de Obras Menores 2026 para desagües y saneamiento",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "El Concejo destinó la mitad del Fondo de Obras Menores (FOCOM) 2026 a un programa extraordinario de saneamiento y adecuación de desagües, para reducir el riesgo de inundaciones por El Niño. Antes ese dinero era para un salón de usos múltiples en el puerto.",
+   "nota": "Datos de la prensa local: no se encontró el texto, el monto ni la promulgación. Se incluye como gasto de adaptación climática.",
+   "fuente": "https://radioamanecer.com.ar/el-concejo-municipal-aprobo-destinar-el-50-del-focom-2026-a-obras-de-saneamiento-ante-el-nino/",
+   "lat": -29.1445,
+   "lng": -59.6435
   },
   {
    "id": "buen-04",
