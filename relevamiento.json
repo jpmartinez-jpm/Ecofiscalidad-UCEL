@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 517,
+  "total": 521,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -453,6 +453,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Fray Luis Beltrán",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.791,
+   "lng": -60.728,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Gálvez",
    "jurisdiccion": "Santa Fe",
    "lat": -32.0303,
@@ -577,6 +584,13 @@
    "lat": -32.7706,
    "lng": -60.7841,
    "instrumentos": 2
+  },
+  {
+   "municipio": "Roldán",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.8985,
+   "lng": -60.9068,
+   "instrumentos": 3
   },
   {
    "municipio": "Rosario",
@@ -4054,6 +4068,70 @@
    "fuente": "https://digesto.cdg.gob.ar/concejo/ordenanza/0200.09.16",
    "lat": -32.8164,
    "lng": -61.3949
+  },
+  {
+   "id": "sf-m111",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Fray Luis Beltrán",
+   "norma": "Ordenanza Tributaria 31/2022 (1/11/2022), art. 68, inc. a",
+   "titulo": "Permiso para retirar árboles de la vía pública",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide permiso para retirar un árbol de la vía pública paga $3.000 por ejemplar.",
+   "nota": "Es el importe de 2022. No se encontró una tributaria posterior, así que no se sabe cuánto se cobra hoy. El texto no lo presenta como una compensación ambiental.",
+   "fuente": "https://frayluisbeltran.gov.ar/docs/ORD-031-2022.pdf",
+   "lat": -32.791,
+   "lng": -60.728
+  },
+  {
+   "id": "sf-m112",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Roldán",
+   "norma": "Ordenanza 367/03 (21/5/2003)",
+   "titulo": "Multas por dañar árboles, destinadas al arbolado",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Podar o sacar árboles públicos sin permiso se multa con 20 a 200 litros de nafta súper, o más si la tasación del ejemplar supera ese tope. Lo cobrado debe usarse para mantener, reponer y plantar árboles.",
+   "nota": "La norma fija el destino del dinero, pero no crea una cuenta separada. No se comprobó si se aplica ni si el Código de Faltas la reemplazó en algún punto.",
+   "fuente": "https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-367-03.pdf",
+   "lat": -32.8985,
+   "lng": -60.9068
+  },
+  {
+   "id": "sf-m113",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Roldán",
+   "norma": "Ordenanza 1.051/19 (3/12/2019), art. 1 (art. 46, inc. e, de la Ordenanza 1.029/19)",
+   "titulo": "Alícuota reducida para producir biocombustibles",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las empresas dedicadas sólo a producir biocombustibles o combustibles alternativos pagaban el Derecho de Registro e Inspección al 5 por mil, sin importar cuánto facturaran. La alícuota general era del 6,5 por mil, y del 7,5 para las empresas grandes.",
+   "nota": "La Tributaria 1.101/21 (https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-TRIBUTARIA-A%C2%A5O-2021-No-1101-21.pdf) volvió a escribir el artículo 46 sin este inciso y derogó lo que se le opusiera, salvo las disposiciones especiales. Por eso es probable que el beneficio haya terminado en 2021, pero no se encontró una norma que lo diga.",
+   "fuente": "https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-1051-19.pdf",
+   "lat": -32.8985,
+   "lng": -60.9068
+  },
+  {
+   "id": "sf-m114",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Roldán",
+   "norma": "Ordenanza 264/98 (30/4/1998), arts. 5 y 6",
+   "titulo": "Tasa de mantenimiento, forestación y parquización",
+   "tipo": "tributario",
+   "estado": "derogado",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Sumaba $1 a la tasa de servicios para plantar árboles y mantener parques y espacios verdes.",
+   "nota": "La derogó la Ordenanza 295/01, del 10/1/2001, art. 3 (https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-295-01.pdf). El Concejo sostuvo que contradecía la ordenanza tributaria y que la tasa municipal había subido demasiado.",
+   "fuente": "https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-264-98.pdf",
+   "lat": -32.8985,
+   "lng": -60.9068
   },
   {
    "id": "buen-04",
