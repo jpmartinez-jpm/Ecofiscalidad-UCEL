@@ -436,11 +436,12 @@ Pistas abiertas:
 - **Correa (sf-m183)**: texto de la Ordenanza 2.537/2018 y tributaria 2026 (3.741).
 - **Cañada de Gómez**: 9.704, 5.335, 11.057 y 9.233. **Roldán**: 378/03, 441/05, 459/06,
   471/06 y 490/06; 738/12 y 1.227/23 no abren.
-- **El Trébol**: 1.117. **Suardi**: 217/2022, 289/2024, 302/2024, 316/2025 y 345/2026
-  (el sitio del concejo no abrió). **Villa Cañás**: 1.342/24, 1.272/21 y 1.021/15.
+- **Suardi**: 217/2022, 289/2024, 302/2024, 316/2025 y 345/2026
+  (el sitio del concejo no abrió). **Villa Cañás**: 1.021/15.
 - **Vera**: un proyecto de octubre de 2025 haría pagar el valor de reposición de los
   árboles extraídos. Falta saber si se aprobó. Rige la 1.765/14.
 - **Funes**: proyecto de tasas para 2027, visto en la prensa.
+- **Vicente López (buen-m26)**: confirmar si sigue el canje de puntos por reciclables.
 - **Esperanza**: 3.752 (aparatos eléctricos) y 4.146. **Arrufó**: tributaria 918/2025.
 - **Hughes**: régimen 709/2025, visto sólo en Instagram.
 - **Armstrong**: fondo de obras
@@ -457,7 +458,9 @@ Leídas al cierre de la octava tanda y descartadas:
 - **Roldán**: 539/08 y 863/15 eximen de tasas a una granja que recibe escuelas; el fin
   es educativo y turístico. 1.023/19 cobra el corte de malezas en baldíos. 1.202/23
   manda la chatarra de autos compactados a los centros de salud.
-- **Villa Cañás, 1.384/26** (control de plagas): sólo registro y sanciones.
+- **Villa Cañás**: 1.384/26 (control de plagas, sólo registro y sanciones), 1.272/21
+  (convenio por colillas, sin importes) y 1.342/24 (no es ambiental).
+- **El Trébol, 1.117**: ratifica un consorcio de residuos, sin aportes fijados.
 - **Rosario**: 9.482/2015, 10.677/2024, 10.526/2023 y 10.527/2023, sin instrumento
   fiscal propio. La 10.526 sólo promete «promover» incentivos.
 - **San Lorenzo**: 4.094/2022 (alquiler por ocupar la costa, sin destino ambiental),
