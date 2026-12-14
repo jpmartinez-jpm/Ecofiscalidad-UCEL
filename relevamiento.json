@@ -2,8 +2,8 @@
  "meta": {
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
-  "actualizado": "2026-12-13",
-  "total": 528,
+  "actualizado": "2026-12-14",
+  "total": 548,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -345,7 +345,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.2418,
    "lng": -60.8365,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Álvarez",
@@ -376,6 +376,13 @@
    "instrumentos": 2
   },
   {
+   "municipio": "Bouquet",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.424,
+   "lng": -61.89,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Bustinza",
    "jurisdiccion": "Santa Fe",
    "lat": -32.7382,
@@ -388,6 +395,20 @@
    "lat": -32.8164,
    "lng": -61.3949,
    "instrumentos": 4
+  },
+  {
+   "municipio": "Cañada Rica",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.516,
+   "lng": -60.61,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Carmen del Sauce",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.236,
+   "lng": -60.812,
+   "instrumentos": 1
   },
   {
    "municipio": "Casilda",
@@ -418,6 +439,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Coronel Domínguez",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.184,
+   "lng": -60.722,
+   "instrumentos": 1
+  },
+  {
    "municipio": "El Trébol",
    "jurisdiccion": "Santa Fe",
    "lat": -32.201,
@@ -436,6 +464,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.4488,
    "lng": -60.9317,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Fighiera",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.194,
+   "lng": -60.469,
    "instrumentos": 1
   },
   {
@@ -460,11 +495,25 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Fuentes",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.172,
+   "lng": -61.074,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Gálvez",
    "jurisdiccion": "Santa Fe",
    "lat": -32.0303,
    "lng": -61.2243,
    "instrumentos": 3
+  },
+  {
+   "municipio": "Gödeken",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.4,
+   "lng": -61.844,
+   "instrumentos": 1
   },
   {
    "municipio": "Helvecia",
@@ -474,10 +523,24 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Ibarlucea",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.852,
+   "lng": -60.785,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Juan B. Molina",
    "jurisdiccion": "Santa Fe",
    "lat": -33.4938,
    "lng": -60.5108,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "La Vanguardia",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.358,
+   "lng": -60.657,
    "instrumentos": 1
   },
   {
@@ -492,6 +555,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.1842,
    "lng": -60.7477,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Los Quirquinchos",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.375,
+   "lng": -61.71,
    "instrumentos": 1
   },
   {
@@ -530,10 +600,24 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Pavón Arriba",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.312,
+   "lng": -60.824,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Pérez",
    "jurisdiccion": "Santa Fe",
    "lat": -32.9983,
    "lng": -60.7676,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Peyrano",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.538,
+   "lng": -60.8,
    "instrumentos": 1
   },
   {
@@ -600,6 +684,13 @@
    "instrumentos": 8
   },
   {
+   "municipio": "Salto Grande",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.666,
+   "lng": -61.088,
+   "instrumentos": 1
+  },
+  {
    "municipio": "San Carlos Sud",
    "jurisdiccion": "Santa Fe",
    "lat": -31.7608,
@@ -656,6 +747,13 @@
    "instrumentos": 5
   },
   {
+   "municipio": "Santa Teresa",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.437,
+   "lng": -60.79,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Santo Tomé",
    "jurisdiccion": "Santa Fe",
    "lat": -31.6627,
@@ -667,6 +765,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.766,
    "lng": -60.8306,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Serodino",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.604,
+   "lng": -60.947,
    "instrumentos": 1
   },
   {
@@ -682,6 +787,13 @@
    "lat": -30.9439,
    "lng": -61.5616,
    "instrumentos": 5
+  },
+  {
+   "municipio": "Theobald",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.311,
+   "lng": -60.312,
+   "instrumentos": 1
   },
   {
    "municipio": "Timbúes",
@@ -705,10 +817,24 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Uranga",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.266,
+   "lng": -60.705,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Venado Tuerto",
    "jurisdiccion": "Santa Fe",
    "lat": -33.7457,
    "lng": -61.9688,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Villa Amelia",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.176,
+   "lng": -60.664,
    "instrumentos": 1
   },
   {
@@ -724,6 +850,13 @@
    "lat": -33.2273,
    "lng": -60.3297,
    "instrumentos": 3
+  },
+  {
+   "municipio": "Villa Eloísa",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.964,
+   "lng": -61.551,
+   "instrumentos": 1
   },
   {
    "municipio": "Villa Gobernador Gálvez",
@@ -3423,14 +3556,14 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Bustinza",
-   "norma": "Ordenanza Tributaria 610/19 (24/5/2019), art. 75, y Ordenanza 285/10",
+   "norma": "Ordenanza 636/20 (17/3/2020), art. 12, y Ordenanza Tributaria 610/19, art. 75",
    "titulo": "Aranceles por aplicación de fitosanitarios",
    "tipo": "tributario",
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
-   "descripcion": "En 2019, autorizar y controlar una aplicación costaba $300 si era terrestre y $450 si era aérea, y registrar un equipo aplicador, $200.",
-   "nota": "Leída en el Boletín Oficial. Es la última tributaria hallada de la comuna: los importes están desactualizados y no se comprobó si siguen. No se leyó la Ordenanza 285/10.",
-   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/09-09-2019avisospriv.html",
+   "descripcion": "Supervisar una aplicación cuesta 30 agros por hora, unos $69.000 a valores de octubre de 2026, más medio litro de nafta por kilómetro recorrido.",
+   "nota": "El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La ordenanza de 2020 reemplazó a la 285/10. Antes, la tributaria 2019 cobraba $300 por autorizar una aplicación terrestre, $450 por una aérea y $200 por registrar un equipo (https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/09-09-2019avisospriv.html). No se comprobó si estos valores siguen en uso.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/bustinza-ordenanza-fitosanitarios-636-2020.pdf",
    "lat": -32.7382,
    "lng": -61.2908
   },
@@ -3540,8 +3673,8 @@
    "tipo": "tributario",
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
-   "descripcion": "Cada aplicación paga 40 agros si el lote tiene menos de 30 hectáreas y 60 agros si es más grande. El agro es una unidad cuyo valor fija el Colegio de Ingenieros Agrónomos.",
-   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. El art. 9 exime del arancel a la aplicación aérea, que está prohibida en los primeros 1.500 metros desde el límite agronómico. No se encontró el valor del agro. La tributaria 2026 (1.244/2026) no menciona este arancel y no se comprobó si se cobra.",
+   "descripcion": "Cada aplicación paga 40 agros si el lote tiene menos de 30 hectáreas y 60 agros si es más grande: unos $92.000 y $138.000 a valores de octubre de 2026.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Los importes en pesos son un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). El art. 9 exime del arancel a la aplicación aérea, que está prohibida en los primeros 1.500 metros desde el límite agronómico. La tributaria 2026 (1.244/2026) no menciona este arancel y no se comprobó si se cobra.",
    "fuente": "https://www.maximopaz.gob.ar/uploads/ordenanzas/2020-992%20Nueva%20FITOSANITARIOS%202020.pdf",
    "lat": -33.4832,
    "lng": -60.9561
@@ -4244,8 +4377,8 @@
    "tipo": "tributario",
    "estado": "vigente",
    "verificacion": "texto oficial leído",
-   "descripcion": "Controlar una aplicación y aprobar la receta cuesta 30 agros, una unidad cuyo valor fija el Colegio de Ingenieros Agrónomos. Matricular la máquina aplicadora cuesta $34.000 si es para uso propio y $41.000 si trabaja para terceros.",
-   "nota": "No se comprobó el valor del agro. La ordenanza no asigna lo recaudado a un fin ambiental.",
+   "descripcion": "Controlar una aplicación y aprobar la receta cuesta 30 agros, unos $69.000 a valores de octubre de 2026. Matricular la máquina aplicadora cuesta $34.000 si es para uso propio y $41.000 si trabaja para terceros.",
+   "nota": "El importe de los 30 agros en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La ordenanza no asigna lo recaudado a un fin ambiental.",
    "fuente": "https://www.mtotoras.gob.ar/ordenanzas/tributaria2026.pdf",
    "lat": -32.5847,
    "lng": -61.1685
@@ -4265,6 +4398,326 @@
    "fuente": "https://huelladelsur.ar/2026/10/16/masabia-alimentos-agroecologicos-de-una-comuna-santafesina-con-reconocimiento-internacional/",
    "lat": -33.0208,
    "lng": -60.8797
+  },
+  {
+   "id": "sf-m122",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Theobald",
+   "norma": "Ordenanza 73/2019 (1/7/2019), art. 8",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, los primeros 1.000 metros desde el límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/theobald-ordenanza-fitosanitarios-73-2019.pdf",
+   "lat": -33.311,
+   "lng": -60.312
+  },
+  {
+   "id": "sf-m123",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Santa Teresa",
+   "norma": "Ordenanza 1.245/20 (23/7/2020), art. 8",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, los primeros 1.000 metros desde el límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/santa-teresa-ordenanza-fitosanitarios-1245-2020.pdf",
+   "lat": -33.437,
+   "lng": -60.79
+  },
+  {
+   "id": "sf-m124",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "La Vanguardia",
+   "norma": "Ordenanza 404/2018, art. 8",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, los primeros 1.000 metros desde el límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La copia no trae la fecha completa. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/la-vanguardia-ordenanza-fitosanitarios-404-2018.pdf",
+   "lat": -33.358,
+   "lng": -60.657
+  },
+  {
+   "id": "sf-m125",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Pavón Arriba",
+   "norma": "Ordenanza 513/2018 (13/12/2018), art. 7",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, que llega hasta los 500 metros del límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/pavon-arriba-ordenanza-fitosanitarios-513-2018.pdf",
+   "lat": -33.312,
+   "lng": -60.824
+  },
+  {
+   "id": "sf-m126",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Peyrano",
+   "norma": "Ordenanza 1.059/2017 (4/9/2017), art. 8",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, que llega hasta los 1.000 metros del límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La Ordenanza 1.148/2020 cambió las distancias y mantuvo el arancel. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/peyrano-ordenanza-fitosanitarios-1059-2017.pdf",
+   "lat": -33.538,
+   "lng": -60.8
+  },
+  {
+   "id": "sf-m127",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cañada Rica",
+   "norma": "Ordenanza 6/18 (1/6/2018), art. 8",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada pulverización dentro de la zona restringida, los primeros 1.000 metros desde el límite agronómico, paga 40 agros: unos $92.000 a valores de octubre de 2026. La comuna emite el recibo y un técnico suyo controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/canada-rica-ordenanza-fitosanitarios-006-2018.pdf",
+   "lat": -33.516,
+   "lng": -60.61
+  },
+  {
+   "id": "sf-m128",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Fighiera",
+   "norma": "Ordenanza 14/14 (29/5/2014), arts. 8 y 12",
+   "titulo": "Canon por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien aplica a menos de 500 metros de la zona urbana, escuelas o centros de salud paga 10 agros si el lote tiene hasta 10 hectáreas y 15 si es más grande: unos $23.000 y $34.500 a valores de octubre de 2026. La comuna paga al ingeniero que controla: 1,5 agros por hectárea, con un mínimo de 30.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Los importes en pesos son un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). Como la comuna paga más de lo que cobra, el control queda en parte a su cargo. La Ordenanza 34/18 cambió las distancias. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/fighiera-ordenanza-fitosanitarios-14-2014.pdf",
+   "lat": -33.194,
+   "lng": -60.469
+  },
+  {
+   "id": "sf-m129",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Ibarlucea",
+   "norma": "Ordenanza 661/12 (28/8/2012), art. 7",
+   "titulo": "Tasa especial de control por aplicar fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La autorización excepcional para aplicar entre los 100 y los 500 metros de la zona urbana pagaba $200 hasta 25 hectáreas, $400 hasta 50 y $600 por encima.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Son importes de 2012. El permiso era por un año y se prorrogó varias veces; la última prórroga hallada, la Ordenanza 1.015/2020, es por dos años o hasta que cambien las normas provinciales o nacionales. No se comprobó el valor actual.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/ibarlucea-ordenanza-fitosanitarios-661-2012.pdf",
+   "lat": -32.852,
+   "lng": -60.785
+  },
+  {
+   "id": "sf-m130",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Amelia",
+   "norma": "Ordenanza 13/2020 (19/5/2020), art. 11",
+   "titulo": "Arancel por aplicar fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autorizar la receta y controlar la aplicación costaba $2.300, a pagar antes de aplicar.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Es un importe fijo de 2020, sin mecanismo de actualización. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/villa-amelia-ordenanza-fitosanitarios-13-2020.pdf",
+   "lat": -33.176,
+   "lng": -60.664
+  },
+  {
+   "id": "sf-m131",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bouquet",
+   "norma": "Ordenanza 1.599/2020 (10/2/2020), arts. 18 y 19",
+   "titulo": "Derecho de inspección por aplicar fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Al presentar la receta, el productor paga $75 por hectárea controlada. La comuna paga aparte al veedor, por hora de trabajo, con la tarifa del Colegio de Ingenieros Agrónomos.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Es un importe de 2020. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/bouquet-ordenanza-fitosanitarios-1599-2020.pdf",
+   "lat": -32.424,
+   "lng": -61.89
+  },
+  {
+   "id": "sf-m132",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Uranga",
+   "norma": "Ordenanza 1/2017 (19/1/2017), art. 8",
+   "titulo": "Costo del control de fitosanitarios repartido entre comuna y productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los honorarios del ingeniero que controla cada aplicación se pagan por mitades: 50% la comuna y 50% el productor, al presentar la receta.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. La ordenanza no fija el importe. Desde 2021 el Colegio de Ingenieros Agrónomos fija 60 agros por veeduría, $138.000 a valores de octubre de 2026 (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/); no se comprobó si la comuna usa esa tarifa ni si el reparto sigue vigente.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/uranga-ordenanza-fitosanitarios-01-2017.pdf",
+   "lat": -33.266,
+   "lng": -60.705
+  },
+  {
+   "id": "sf-m133",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Salto Grande",
+   "norma": "Ordenanza 26/2020 (17/1/2020), art. 16",
+   "titulo": "Costo del control de fitosanitarios repartido entre comuna y productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Por cada aplicación controlada, la comuna paga al verificador un monto fijo de 111 unidades fiscales y el productor, 6,35 unidades fiscales por hectárea.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. No se encontró el valor de la unidad fiscal. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/salto-grande-ordenanza-fitosanitarios-26-2020.pdf",
+   "lat": -32.666,
+   "lng": -61.088
+  },
+  {
+   "id": "sf-m134",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Los Quirquinchos",
+   "norma": "Ordenanza 82/2014 (31/10/2014), art. 7",
+   "titulo": "Honorarios de control de fitosanitarios, a cargo del productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide autorización para aplicar en los terrenos linderos al límite agronómico paga los honorarios del ingeniero que la controla. Se abonan en la comuna, junto con la solicitud, según la tarifa del Colegio de Ingenieros Agrónomos.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Desde 2021 esa tarifa es de 60 agros por veeduría, $138.000 a valores de octubre de 2026 (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La ordenanza es anterior a ese valor, y no se comprobó si hoy se aplica el valor nuevo. La Ordenanza 66/2015 prohibió luego aplicar en los primeros 100 metros.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/los-quirquinchos-ordenanza-fitosanitarios-82-2014.pdf",
+   "lat": -33.375,
+   "lng": -61.71
+  },
+  {
+   "id": "sf-m135",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Acebal",
+   "norma": "Ordenanza 358/18 (22/2/2018), art. 10",
+   "titulo": "Honorarios de control de fitosanitarios, a cargo del productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide autorización para aplicar cerca del pueblo paga los honorarios del ingeniero que la controla. Se abonan en la comuna, junto con la receta, según la tarifa del Colegio de Ingenieros Agrónomos.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Desde 2021 esa tarifa es de 60 agros por veeduría, $138.000 a valores de octubre de 2026 (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La ordenanza remite a una resolución anterior (la 8), y no se comprobó si hoy se aplica el valor nuevo. ",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/acebal-ordenanza-fitosanitarios-358-2018.pdf",
+   "lat": -33.2418,
+   "lng": -60.8365
+  },
+  {
+   "id": "sf-m136",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Carmen del Sauce",
+   "norma": "Ordenanza 273/20 (30/12/2020), art. 10",
+   "titulo": "Honorarios de control de fitosanitarios, a cargo del productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide autorización para aplicar cerca del pueblo paga los honorarios del ingeniero que la controla. Se abonan en la comuna, junto con la receta, según la tarifa del Colegio de Ingenieros Agrónomos.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Desde 2021 esa tarifa es de 60 agros por veeduría, $138.000 a valores de octubre de 2026 (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La ordenanza remite a una resolución anterior (la 8), y no se comprobó si hoy se aplica el valor nuevo. ",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/carmen-del-sauce-ordenanza-fitosanitarios-273-2020.pdf",
+   "lat": -33.236,
+   "lng": -60.812
+  },
+  {
+   "id": "sf-m137",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Eloísa",
+   "norma": "Resolución 26/2018 (26/11/2018), art. 3",
+   "titulo": "Honorarios de control de fitosanitarios, a cargo del productor",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Aplicar a menos de 500 metros de la planta urbana obliga a pagar al veedor designado por la comuna 3,5 agros por hectárea: unos $8.050 a valores de octubre de 2026.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. El importe en pesos es un cálculo propio. El agro vale $2.300 desde el 1/10/2026, según el Colegio de Ingenieros Agrónomos (https://www.ciasfe2.org.ar/regentes-y-asesores/aranceles-vigentes/). La comuna fija el monto, pero el texto no dice si se paga en la comuna o directamente al veedor. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/villa-eloisa-ordenanza-fitosanitarios-26-2018.pdf",
+   "lat": -32.964,
+   "lng": -61.551
+  },
+  {
+   "id": "sf-m138",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Coronel Domínguez",
+   "norma": "Ordenanza 14/2011 (28/12/2011), art. 12",
+   "titulo": "Canon por aplicar fitosanitarios, destinado a su control",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Al presentar la receta, el productor pagaba $300. Lo recaudado se destina a pagar al profesional que controla la aplicación.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Es un importe de 2011, ajustable según las actualizaciones del Colegio de Ingenieros Agrónomos. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/coronel-dominguez-ordenanza-fitosanitarios-14-2011.pdf",
+   "lat": -33.184,
+   "lng": -60.722
+  },
+  {
+   "id": "sf-m139",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Gödeken",
+   "norma": "Ordenanza 14/2012 (12/3/2012), art. 10",
+   "titulo": "Aranceles por matricular equipos y habilitar locales de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Matricular un equipo aplicador cuesta 40 litros de gasoil y renovar la matrícula cada año, 10. Habilitar un local de venta cuesta 15 litros y renovarlo, 10.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/godeken-ordenanza-fitosanitarios-14-2012.pdf",
+   "lat": -33.4,
+   "lng": -61.844
+  },
+  {
+   "id": "sf-m140",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Fuentes",
+   "norma": "Ordenanza 813/13, art. 14",
+   "titulo": "Aranceles por matricular equipos y habilitar locales de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Inscribir un equipo terrestre de aplicación o habilitar un local cuesta el equivalente a 25 litros de gasoil.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. La copia está incompleta y no trae la fecha. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/fuentes-ordenanza-fitosanitarios-813-2013.pdf",
+   "lat": -33.172,
+   "lng": -61.074
+  },
+  {
+   "id": "sf-m141",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Serodino",
+   "norma": "Ordenanza 27/2015 (28/12/2015), art. 12",
+   "titulo": "Aranceles por matricular equipos y habilitar locales de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Matricular un equipo aplicador costaba $500 y habilitar un local de depósito, $300.",
+   "nota": "Leída en la copia que publica el Colegio de Ingenieros Agrónomos. Son importes de 2015. No se comprobó si la comuna lo sigue cobrando ni si la ordenanza tuvo cambios posteriores.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/serodino-ordenanza-fitosanitarios-27-2015.pdf",
+   "lat": -32.604,
+   "lng": -60.947
   },
   {
    "id": "buen-04",
