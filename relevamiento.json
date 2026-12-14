@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 553,
+  "total": 564,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -341,6 +341,13 @@
    "instrumentos": 4
   },
   {
+   "municipio": "Aarón Castellanos",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.33279,
+   "lng": -62.37408,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Acebal",
    "jurisdiccion": "Santa Fe",
    "lat": -33.2418,
@@ -383,6 +390,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Bigand",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.37404,
+   "lng": -61.18475,
+   "instrumentos": 3
+  },
+  {
    "municipio": "Bouquet",
    "jurisdiccion": "Santa Fe",
    "lat": -32.424,
@@ -418,6 +432,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Carreras",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.59614,
+   "lng": -61.31095,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Casilda",
    "jurisdiccion": "Santa Fe",
    "lat": -33.0447,
@@ -450,6 +471,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.184,
    "lng": -60.722,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Diego de Alvear",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.37265,
+   "lng": -62.12822,
    "instrumentos": 1
   },
   {
@@ -530,6 +558,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Hughes",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.8012,
+   "lng": -61.3361,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Ibarlucea",
    "jurisdiccion": "Santa Fe",
    "lat": -32.852,
@@ -551,11 +586,25 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Labordeboy",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.71765,
+   "lng": -61.31408,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Laguna Paiva",
    "jurisdiccion": "Santa Fe",
    "lat": -31.3039,
    "lng": -60.6589,
    "instrumentos": 3
+  },
+  {
+   "municipio": "Lazzarino",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.16546,
+   "lng": -62.42812,
+   "instrumentos": 1
   },
   {
    "municipio": "Llambi Campbell",
@@ -702,7 +751,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -34.2619,
    "lng": -62.7111,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Salto Grande",
@@ -849,7 +898,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.7457,
    "lng": -61.9688,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Villa Amelia",
@@ -4816,6 +4865,182 @@
    "fuente": "https://comunadearrufo.gob.ar/imagenes/ordenanzas/271.pdf",
    "lat": -30.2324,
    "lng": -61.728
+  },
+  {
+   "id": "sf-m146",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bigand",
+   "norma": "Ordenanza Tributaria 44/2025 (29/12/2025), art. 9",
+   "titulo": "Cargo anual por espacios verdes y arbolado público",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Cada contribuyente de la zona urbana paga en 2026 un valor único de $56.500 al año para mantener los espacios verdes y el arbolado público. Se cobra con la Tasa General de Inmuebles y es igual en todas las categorías urbanas.",
+   "nota": "La ordenanza no crea un fondo separado para ese dinero. La recolección de residuos se cobra aparte ($137.000 por vivienda) y no se fichó por ser un servicio ordinario.",
+   "fuente": "https://f6610bca-750a-4614-9b59-5d035279fd80.usrfiles.com/ugd/f6610b_8111fdd585504ea98586c3b347c62c5a.pdf",
+   "lat": -33.37404,
+   "lng": -61.18475
+  },
+  {
+   "id": "sf-m147",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bigand",
+   "norma": "Ordenanza 45/2025 (29/12/2025), Presupuesto 2026",
+   "titulo": "Partidas para arbolado y protección del ambiente",
+   "tipo": "presupuestario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El presupuesto 2026 prevé $24.359.388 para arbolado en la vía pública y $3.281.427 para gastos de protección del medio ambiente. Juntas suman $27.640.815, cerca del 0,5 % de los $5.200.545.900 del total (cálculo propio).",
+   "nota": "Son importes previstos: no se vio cuánto se ejecutó. En mayo de 2026 la Ordenanza 10/2026 aprobó sumarse al Consorcio Regional GIRSU Intercuencas, sin fijar un aporte.",
+   "fuente": "https://f6610bca-750a-4614-9b59-5d035279fd80.usrfiles.com/ugd/f6610b_026b4161979a409d9eb575603c61fc1e.pdf",
+   "lat": -33.37404,
+   "lng": -61.18475
+  },
+  {
+   "id": "sf-m148",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Bigand",
+   "norma": "Concurso de Precios 01/2026 (apertura: 28/9/2026)",
+   "titulo": "Paneles solares para el edificio municipal",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio llamó a concurso para comprar e instalar un sistema solar de 5 kWp como mínimo, conectado a la red, en su sede administrativa. Espera generar unos 8.000 kWh por año, cerca del 30 % de lo que consume el edificio.",
+   "nota": "El pliego no informa el presupuesto. No se encontró el resultado del concurso ni el monto adjudicado.",
+   "fuente": "https://f6610bca-750a-4614-9b59-5d035279fd80.usrfiles.com/ugd/f6610b_95c8b727f2dd48ddb74ae0d21f8e5c2d.pdf",
+   "lat": -33.37404,
+   "lng": -61.18475
+  },
+  {
+   "id": "sf-m149",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Carreras",
+   "norma": "Ordenanza 04/20 (3/2/2020), art. 6",
+   "titulo": "Pago por cada aplicación de fitosanitarios cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pulveriza en la zona restringida paga a la comuna el equivalente a 21 litros de nafta súper por cada aplicación. Debe mostrar el recibo al inspector comunal antes de empezar. La zona va de los 50 a los 850 metros del límite agronómico (cálculo propio).",
+   "nota": "El precio de la nafta se toma del Automóvil Club Argentino. No se encontró una norma posterior que cambie el importe, pero falta confirmarlo con la comuna.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291528_1.pdf",
+   "lat": -33.59614,
+   "lng": -61.31095
+  },
+  {
+   "id": "sf-m150",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Labordeboy",
+   "norma": "Ordenanza 25/2011 (30/9/2011), art. 5",
+   "titulo": "Matrícula anual de equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los equipos terrestres y aéreos que aplican fitosanitarios, propios o de terceros, debían pagar $150 por año en concepto de matrícula.",
+   "nota": "Importe de 2011. Es un texto antiguo: falta comprobar si sigue vigente y cuánto se cobra hoy.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291519_1.pdf",
+   "lat": -33.71765,
+   "lng": -61.31408
+  },
+  {
+   "id": "sf-m151",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Diego de Alvear",
+   "norma": "Ordenanza 05/2010 (15/4/2010), art. 12",
+   "titulo": "Matrícula de equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las empresas que aplican fitosanitarios en el distrito debían pagar $120 de matrícula por cada equipo.",
+   "nota": "Importe de 2010. Es un texto antiguo: falta comprobar si sigue vigente y cuánto se cobra hoy.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291524_1.pdf",
+   "lat": -34.37265,
+   "lng": -62.12822
+  },
+  {
+   "id": "sf-m152",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Aarón Castellanos",
+   "norma": "Ordenanza 05/2010 (15/1/2010), art. 12",
+   "titulo": "Matrícula de equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las empresas que aplican fitosanitarios en el distrito debían pagar $120 de matrícula por cada equipo.",
+   "nota": "Importe de 2010. Es un texto antiguo: falta comprobar si sigue vigente y cuánto se cobra hoy.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291532_1.pdf",
+   "lat": -34.33279,
+   "lng": -62.37408
+  },
+  {
+   "id": "sf-m153",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Lazzarino",
+   "norma": "Ordenanza 226/2011 (21/2/2011), art. 12",
+   "titulo": "Matrícula de equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las empresas que aplican fitosanitarios en el distrito debían pagar $80 de matrícula por cada equipo.",
+   "nota": "Importe de 2011. Es un texto antiguo: falta comprobar si sigue vigente y cuánto se cobra hoy.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291518_1.pdf",
+   "lat": -34.16546,
+   "lng": -62.42812
+  },
+  {
+   "id": "sf-m154",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Hughes",
+   "norma": "Ordenanza 049/97 (17/12/1997), art. 6",
+   "titulo": "Aranceles por equipos y locales de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Fijó un pago anual de $20 por equipo terrestre, $30 por equipo aéreo y $30 por habilitar un local de venta o depósito.",
+   "nota": "Importes de 1997. Es un texto antiguo: falta comprobar si sigue vigente y cuánto se cobra hoy.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291521_1.pdf",
+   "lat": -33.8012,
+   "lng": -61.3361
+  },
+  {
+   "id": "sf-m155",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Venado Tuerto",
+   "norma": "Ordenanza 4.047/11 (9/11/2011), arts. 16, 23 y 24",
+   "titulo": "Aranceles y multas de fitosanitarios para el control rural",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Creó la partida «Percibido Control Fitosanitario», que reúne los aranceles de los registros y las multas por infracciones. Matricular un equipo no puede costar menos del 60 % de la suma que fija el art. 10 del Decreto provincial 552/97 para la categoría C.",
+   "nota": "También creó una partida de gasto para el Departamento de Asuntos Rurales, pero el texto no dice que lo recaudado se destine sólo a esa oficina. Las partidas son del presupuesto 2012: no se comprobó si continúan.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291505_1.pdf",
+   "lat": -33.7457,
+   "lng": -61.9688
+  },
+  {
+   "id": "sf-m156",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rufino",
+   "norma": "Decreto 177/2010 (18/10/2010), art. 12",
+   "titulo": "Arancel por matricular equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Matricular un equipo de aplicación de fitosanitarios cuesta lo mismo que la suma fijada en el art. 10 del Decreto provincial 552/97 para los contribuyentes de categoría A.",
+   "nota": "El decreto reglamenta la Ordenanza 2.507/2006. No se encontró el importe actual ni se comprobó si se cobra.",
+   "fuente": "https://www.devenado.ar/info/contenidos/noticia291513_1.pdf",
+   "lat": -34.2619,
+   "lng": -62.7111
   },
   {
    "id": "buen-04",
