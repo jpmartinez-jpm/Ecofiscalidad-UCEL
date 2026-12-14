@@ -159,12 +159,31 @@ Siguen abiertas:
   Falta saber cuánto se presupuestó y ejecutó.
 - **sf-m04**, el canje de reciclables: no se localizó ordenanza. Puede
   apoyarse en la de Basura Cero.
-- **El articulado de todas ellas.** Las normas de Rosario están publicadas
-  como imagen escaneada: lo verificado es el registro oficial —número, año,
-  asunto, fechas, estado y relaciones—, no el texto de los artículos. Para
-  sf-m03 (los escaneos ya se pueden leer con OCR local: falta descargar el
-  PDF) queda confirmar que los arts. 29 y 30 son los de compras públicas, y
-  para sf-17 el artículo del Código Tributario que fija la tasa.
+- ~~**El articulado de todas ellas.**~~ Leído en la octava tanda. Firecrawl
+  reconoce el texto de los PDF escaneados (`verArchivo?tipo=pdf&id=N`), que antes
+  no se podían leer. Se confirmaron los arts. 29 a 31 de Basura Cero (sf-m03) y
+  los de la tasa de antenas (sf-17).
+
+Fuentes: el Digesto Ambiental del Concejo (`concejorosario.gov.ar/digesto-ambiental/`)
+y los textos actualizados de la Ordenanza General Impositiva (4.064/1986) y del
+Código Tributario (9.476/1978), en `rosario.gob.ar/mr/normativa`. Falta:
+
+- **sf-m171 a sf-m182**: saber si se cobran la tasa de neumáticos y la de la
+  impositiva por residuos, y cuánto recaudan; si algún parque agrario obtuvo la
+  exención; si se cargó saldo a quienes compostan.
+- **sf-m176**: comprobar si la Ordenanza 10.139/2020 mantuvo la exención a quintas.
+- **sf-m182**: leer el Decreto 1.316/2013.
+- **Paquete tributario 2027**, aprobado el 10/12/2026: ver si cambia las tasas de
+  residuos y de antenas. Hay un proyecto, sin sanción conocida, para descontar
+  hasta el 40 % de la TGI (Instagram).
+- **Reforma de Basura Cero** (expediente 258.672-I-2021): sin sanción conocida.
+
+Leídas y descartadas, sin instrumento fiscal: 7.721/2004, 7.842/2005, 7.871/2005,
+8.178/2007, 8.208/2007, 8.537/2010, 8.689/2010, 9.424/2015, 10.069/2020 (sólo evalúa
+prioridad en compras), 10.112/2020, 10.490/2022, 10.526/2023 (promete incentivos sin
+definirlos), 10.527/2023, 10.564/2023, 10.677/2024, 10.799/2025 y 10.851/2025. Del
+digesto quedan sin leer 8.871/2011, 8.943/2012, 9.293/2014, 9.482/2015, 9.735/2017,
+10.082/2020 y 10.141/2020.
 
 ### Rafaela
 
@@ -355,8 +374,9 @@ Revisadas en la sexta tanda y descartadas:
 - **Gálvez**: la 4.931/2025 amplía el vivero con una permuta de terrenos, sin
   instrumento fiscal.
 
-Sin respuesta del sitio: Granadero Baigorria, Carcarañá, Cañada de Gómez, Vera,
-Frontera y Fray Luis Beltrán.
+Sin respuesta del sitio en su momento: Frontera sigue sin abrir (tiene la
+Ordenanza 409/2009 en `frontera.gob.ar/imagenes/ordenanzas/29.pdf`). Cañada de Gómez,
+Fray Luis Beltrán, Granadero Baigorria, Carcarañá y Vera se vieron en la octava tanda.
 
 Séptima tanda (sf-m91 a sf-m102: Tostado, Laguna Paiva, Villa Ocampo y Recreo). Falta:
 
@@ -390,25 +410,61 @@ Revisadas en la séptima tanda y descartadas:
 - **Totoras**: la página municipal describe un canje de reciclables por plantines,
   sin norma identificada.
 
-Octava tanda (en pausa desde el 13/12/2026, sin fichas cargadas). Índices
-localizados y todavía sin leer:
+Octava tanda (sf-m103 a sf-m183 y sf-36 a sf-40, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-8`). Además se actualizaron fichas anteriores de Santa
+Fe, Rosario, Rafaela y Esperanza. Lo que no se comprobó está en la nota de cada ficha.
 
-- **El Trébol**: `eltrebol.gov.ar/ordenanzas/?cat=34` (residuos: 1.129, 1.389, 1.039)
-  y `?cat=10` (tributaria 1.177 y sus reformas; la última vista es la 1.603).
-- **San Guillermo**: Ordenanza 650-2026, programa de gestión integral de residuos
-  (`sanguillermo.gob.ar/ordenanzas/`).
-- **Villa Trinidad**: Tributaria 2026, Ordenanza 476-2025
-  (`villatrinidad.gob.ar/imagenes/ordenanzas/214.pdf`).
-- **Con índice en línea**: Pueblo Esther (`digestoonline.com.ar/consulta/puebloesther`),
-  Suardi (`concejosuardi.com.ar/Legislaciones`), Armstrong
-  (`concejoarmstrong.gob.ar/actividad-legislativa/ordenanzas`), Grutly y Salto Grande.
+Fuentes nuevas que rindieron:
+
+- **Fitosanitarios**: ordenanzas reunidas por el Colegio de Ingenieros Agrónomos
+  (`ciasfe2.org.ar`) y por `devenado.ar`. Ésta se terminó de revisar.
+- **San Jerónimo Norte**: 962 ordenanzas en
+  `sanjeronimonorte.dyndns.org/ordenanzas/Ordenanza.html`.
+- **Esperanza**: `hcmesperanza.gob.ar/sancion-ordenanza/`.
+- **Rosario**: ver su apartado.
+- **Bigand** y otras comunas publican un boletín propio con los textos completos.
+- **PDF escaneados**: Firecrawl les reconoce el texto. Permite volver sobre fichas
+  que quedaron sin leer, también fuera de la provincia: Río Tercero (cord-m08),
+  Ushuaia (tier-m01 y tier-m03) y El Chaltén (sacr-m01 a sacr-m04).
+
+Pistas abiertas:
+
+- **Correa (sf-m183)**: texto de la Ordenanza 2.537/2018 y tributaria 2026 (3.741).
+- **Cañada de Gómez**: 9.704, 5.335, 11.057 y 9.233. **Roldán**: 378/03, 441/05, 459/06,
+  471/06, 490/06, 539/08, 863/15, 1.023/19 y 1.202/23; 738/12 y 1.227/23 no abren.
+- **El Trébol**: 1.039, 1.117, 1.177 y 1.216. **Suardi**: 217/2022, 289/2024, 302/2024,
+  316/2025 y 345/2026. **Villa Cañás**: 1.384/26, 1.342/24, 1.272/21 y 1.021/15.
+- **Esperanza**: 3.752 (aparatos eléctricos) y 4.146. **Arrufó**: tributaria 918/2025.
+- **Hughes**: régimen 709/2025, visto sólo en Instagram. **San Lorenzo**: 4.094/2022.
+- **Santo Tomé**: emergencia hídrica por El Niño. **Armstrong**: fondo de obras
+  menores 2026. **San José del Rincón**: cobro por retirar ramas, sin norma.
+- **Comités de cuenca**: Castellanos Sur cobra cuatro cuotas anuales de 1 litro de
+  gasoil por hectárea; Pantanoso y Saladillo Amargo votaba subir la tasa 60 % el
+  9/10/2026. Falta la norma de cada tasa y el resultado.
+- **Consorcios de residuos**: estatutos del Departamento Belgrano (Las Parejas
+  1.481/2016 y 1.504/2017), Microrregión 5D (Villa Cañás 962/14, 1.150/17 y 1.209/19)
+  e Intercuencas (Bigand 10/2026), sin aportes fijados.
+
+Para decidir con un criterio común:
+
+- **Tarifas de agua por bloques crecientes** (San Carlos Centro 1.063/26, San Jerónimo
+  Norte 186/2025): castigan el consumo alto, pero son precio de un servicio.
+- **Contribución por mejoras hídricas** de la Ley 13.740 (arts. 161 a 168, hasta el
+  40 % del costo): sin ficha.
+- **Créditos provinciales por inundaciones** ($17.960 millones, 2026): es ayuda
+  productiva; se los dejó afuera.
+- **Antenas (sf-17)**: su carácter ambiental sigue siendo discutible.
+
+Revisadas sin instrumento fiscal propio: San Carlos Centro, Pueblo Esther, Villa
+Trinidad, Capitán Bermúdez, Romang, Las Toscas, Calchaquí, Cayastá y Florencia (de
+las cuatro últimas no se encontró normativa en línea). Unas sesenta ordenanzas de
+fitosanitarios se descartaron porque sólo regulan y multan.
 
 Método de la quinta tanda, el que más rindió: recorrer el índice de ordenanzas del
 sitio de cada municipio o del concejo. El de Arroyo Seco tiene un digesto con
 buscador (`arroyoseco.gov.ar/digesto`). Sin índice legible en forma automática,
-para revisar a mano: Hughes, Pavón Arriba, Cayastá, Villa Eloísa, San
-Jerónimo Norte, Funes, Bigand, María Susana, Desvío
-Arijón y Las Rosas. No usar la
+para revisar a mano: Hughes, Cayastá, Villa Eloísa, Funes, María Susana y Desvío
+Arijón. No usar la
 página de ordenanzas de Coronel Arnold: está tomada por contenido basura.
 
 Método de la cuarta tanda: buscar en la web limitando el dominio a
@@ -420,10 +476,9 @@ Revisadas por palabras clave y descartadas: las tributarias de Humberto Primo,
 Villa Saralegui (35/2025), Margarita y Jacinto L. Arauz. Se miraron además, sin
 hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/2026.
 
-Buscados sin encontrar instrumentos: Las Parejas,
-Puerto General San Martín y Rufino. Fue una búsqueda web: no
-prueba que no existan. Sin buscar a fondo: Cañada de Gómez y Granadero
-Baigorria.
+Buscado sin encontrar instrumentos: Puerto General San Martín (61/86 y 9/96, sólo
+registro y multas). Fue una búsqueda web: no prueba que no existan. Sin buscar a
+fondo: Granadero Baigorria (mirar la 5.984/24, arts. 70 a 72).
 
 ### Programas municipales sin norma identificada
 
@@ -438,8 +493,8 @@ que falta puede ser la norma misma.
 
 ### Otros de Santa Fe
 
-- **sf-35**: transferencias a consorcios regionales de residuos (GIRSU), sin
-  norma general identificada.
+- ~~**sf-35**: transferencias a consorcios de residuos, sin norma general.~~ Es la
+  Ley 13.055, arts. 15 a 18. Falta saber cuánto se pagó de lo anunciado.
 - **sf-m19, sf-m20, sf-m22, sf-m23**: programas municipales sin ordenanza ni
   norma identificada. Puede que no la tengan, y entonces corresponde decirlo
   en la ficha en vez de dejarla «a verificar».
