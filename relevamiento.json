@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 521,
+  "total": 524,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -703,6 +703,13 @@
    "lat": -33.7457,
    "lng": -61.9688,
    "instrumentos": 1
+  },
+  {
+   "municipio": "Villa Cañás",
+   "jurisdiccion": "Santa Fe",
+   "lat": -34.0057,
+   "lng": -61.6083,
+   "instrumentos": 3
   },
   {
    "municipio": "Villa Constitución",
@@ -4132,6 +4139,54 @@
    "fuente": "https://www.roldan.gov.ar/wp/wp-content/uploads/2025/09/Ordenanza-264-98.pdf",
    "lat": -32.8985,
    "lng": -60.9068
+  },
+  {
+   "id": "sf-m115",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Cañás",
+   "norma": "Ordenanza 1.373/26 (13/5/2026), art. 9",
+   "titulo": "Entrega de cinco árboles por cada uno extraído",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide sacar un árbol público por un motivo particular, como una entrada de autos o una reforma, debe entregar cinco ejemplares al municipio. Sin eso no hay autorización. No se aplica si el árbol está enfermo o es un riesgo.",
+   "nota": "Es una compensación en especie, no un pago en dinero. Las sanciones funcionan igual: de 3 a 100 árboles según el daño, destinados al plan municipal de arbolado. Aparte, si la extracción la hace el municipio, la Tributaria 1.379/26, art. 46, cobra 1.295 unidades por ejemplar: $155.400 con la unidad a $120 de julio de 2026 (cálculo propio).",
+   "fuente": "https://xn--concejomunicipalvillacaas-voc.gob.ar/ordenanza/702",
+   "lat": -34.0057,
+   "lng": -61.6083
+  },
+  {
+   "id": "sf-m116",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Cañás",
+   "norma": "Ordenanza 1.258/21 (9/6/2021), art. 5",
+   "titulo": "Venta de reciclables para mejorar plazas",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio vende el material que los vecinos dejan en los puntos verdes y debe usar ese dinero en juegos y obras para plazas y espacios públicos.",
+   "nota": "La norma fija el destino, pero no crea una cuenta separada. No se encontraron datos de ventas ni de lo recaudado.",
+   "fuente": "https://xn--concejomunicipalvillacaas-voc.gob.ar/ordenanza/586",
+   "lat": -34.0057,
+   "lng": -61.6083
+  },
+  {
+   "id": "sf-m117",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Cañás",
+   "norma": "Ordenanza 1.138/17 (24/5/2017), arts. 11 y 12",
+   "titulo": "Multas por bolsas plásticas, destinadas al ambiente",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los comercios que siguen entregando bolsas de un solo uso pagan una multa del 35%, el 60% o el 100% de su Derecho de Registro e Inspección, según la reincidencia. Lo recaudado va a una partida propia del presupuesto para campañas, bolsas reutilizables y otras acciones ambientales.",
+   "nota": "La primera falta se sanciona sólo con apercibimiento, y desde la cuarta reincidencia puede clausurarse el local. No se comprobó si la partida existe en los presupuestos ni si se cobraron multas.",
+   "fuente": "https://xn--concejomunicipalvillacaas-voc.gob.ar/ordenanza/369",
+   "lat": -34.0057,
+   "lng": -61.6083
   },
   {
    "id": "buen-04",
