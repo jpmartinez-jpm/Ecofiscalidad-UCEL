@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 513,
+  "total": 517,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -381,6 +381,13 @@
    "lat": -32.7382,
    "lng": -61.2908,
    "instrumentos": 2
+  },
+  {
+   "municipio": "Cañada de Gómez",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.8164,
+   "lng": -61.3949,
+   "instrumentos": 4
   },
   {
    "municipio": "Casilda",
@@ -3983,6 +3990,70 @@
    "fuente": "https://drive.google.com/file/d/1LbHVyGFbaNKf79HQjCmnqiM7gQnLhqia/view",
    "lat": -30.36,
    "lng": -61.917
+  },
+  {
+   "id": "sf-m107",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cañada de Gómez",
+   "norma": "Ordenanza Tarifaria 8.580 (17/12/2015), arts. 105 a 108",
+   "titulo": "Tasa por gestión diferencial de residuos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Los comercios de alimentos, los kioscos, los locales gastronómicos y los geriátricos pagan por mes según la superficie del local: 0,35 módulos hasta 45 m², 0,7 hasta 85 m² y 1 módulo si la superan. El módulo es lo que le cuesta al municipio transportar, tratar y disponer una tonelada de basura.",
+   "nota": "El cargo depende de los metros del local y no de los residuos que genera, así que por sí solo no premia reducirlos. El digesto municipal la mantiene en su texto consolidado, y la Tarifaria seguía reformándose en 2025. No se encontró el valor del módulo, que fija el Ejecutivo.",
+   "fuente": "https://digesto.cdg.gob.ar/concejo/ordenanza/0204.20.12.18",
+   "lat": -32.8164,
+   "lng": -61.3949
+  },
+  {
+   "id": "sf-m108",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cañada de Gómez",
+   "norma": "Ordenanza 8.580, art. 107 bis (incorporado por la Ordenanza 8.603, 4/2/2016), y Ordenanza 8.931 (18/5/2017), art. 9",
+   "titulo": "Deducción de la tasa de residuos para comercios que separan",
+   "tipo": "beneficio",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien debe la tasa por gestión diferencial de residuos paga sólo lo que supere su Derecho de Registro e Inspección. Desde 2017, el comercio, la empresa o la institución que no separa los residuos orgánicos de los secos pierde esa deducción.",
+   "nota": "La deducción nació en 2016 sin condición ambiental; la separación se exigió un año después. Quien no separa también se expone a multas de 30 a 500 UF y a clausura. La Ordenanza 8.931 exime además de la tasa a instituciones educativas y deportivas sin fines de lucro, pero el texto consolidado de la Tarifaria no muestra ese artículo. No se comprobó cómo se aplica.",
+   "fuente": "https://digesto.cdg.gob.ar/concejo/ordenanza/0228.37",
+   "lat": -32.8164,
+   "lng": -61.3949
+  },
+  {
+   "id": "sf-m109",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cañada de Gómez",
+   "norma": "Ordenanza Tarifaria 8.580 (17/12/2015), arts. 109 a 111",
+   "titulo": "Tasa por vuelco y disposición de volquetes",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las empresas de volquetes que descargan en los predios municipales pagan por mes un módulo cada 10 volquetes. El módulo es lo que le cuesta al municipio el vuelco, el tratamiento y la disposición de una tonelada de residuos.",
+   "nota": "El cargo crece con la cantidad de volquetes, pero no distingue el tipo de residuo ni su peso. No se encontró el valor del módulo, que fija el Ejecutivo.",
+   "fuente": "https://digesto.cdg.gob.ar/concejo/ordenanza/0204.20.12.18",
+   "lat": -32.8164,
+   "lng": -61.3949
+  },
+  {
+   "id": "sf-m110",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cañada de Gómez",
+   "norma": "Ordenanza 3.564 (24/4/1997), arts. 20, 23, 25 y 30",
+   "titulo": "Fondo de Arbolado Público y pago del valor del árbol extraído",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Todo lo que se cobra en multas por dañar el arbolado va a un fondo para reparar los daños y sumar árboles. Además, si una obra obliga a sacar un árbol, el propietario paga la extracción y el valor económico del ejemplar; en las extracciones autorizadas, el frentista debe plantar otro.",
+   "nota": "La ordenanza manda al fondo sólo las multas; no dice adónde va el pago por el valor del árbol. El digesto muestra reformas incorporadas hasta la Ordenanza 9.685, pero no se encontraron movimientos del fondo ni comprobación de que funcione.",
+   "fuente": "https://digesto.cdg.gob.ar/concejo/ordenanza/0200.09.16",
+   "lat": -32.8164,
+   "lng": -61.3949
   },
   {
    "id": "buen-04",
