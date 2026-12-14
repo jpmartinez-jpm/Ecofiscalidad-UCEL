@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-13",
-  "total": 524,
+  "total": 528,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -698,6 +698,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "Totoras",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.5847,
+   "lng": -61.1685,
+   "instrumentos": 3
+  },
+  {
    "municipio": "Venado Tuerto",
    "jurisdiccion": "Santa Fe",
    "lat": -33.7457,
@@ -738,6 +745,13 @@
    "lat": -33.7923,
    "lng": -61.2107,
    "instrumentos": 2
+  },
+  {
+   "municipio": "Zavalla",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.0208,
+   "lng": -60.8797,
+   "instrumentos": 1
   },
   {
    "municipio": "Santiago del Estero",
@@ -4187,6 +4201,70 @@
    "fuente": "https://xn--concejomunicipalvillacaas-voc.gob.ar/ordenanza/369",
    "lat": -34.0057,
    "lng": -61.6083
+  },
+  {
+   "id": "sf-m118",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Totoras",
+   "norma": "Ordenanza 1.695, Tributaria 2026, arts. 6 y 66",
+   "titulo": "Tasa por recepción de residuos en el predio municipal",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien lleva al predio municipal residuos que el camión domiciliario no retira, como escombros o grandes volúmenes, paga $7.000 por metro cúbico, con permiso previo. No pagan los residuos domiciliarios llevados directamente a la planta de clasificación y recuperación.",
+   "nota": "Eran $3.700 en 2024 y $5.500 en 2025. Aparte, el alquiler de un volquete municipal cuesta $15.300 por cinco días. La ordenanza no asigna lo recaudado a un fin ambiental, y no se encontraron datos de recaudación.",
+   "fuente": "https://www.mtotoras.gob.ar/ordenanzas/tributaria2026.pdf",
+   "lat": -32.5847,
+   "lng": -61.1685
+  },
+  {
+   "id": "sf-m119",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Totoras",
+   "norma": "Ordenanza 1.695, Tributaria 2026, art. 35",
+   "titulo": "Derecho por retirar o podar árboles de la vía pública",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Pedir que se retire un árbol de la vereda cuesta $109.200 por ejemplar, y la poda de raíces o de copa, $70.000. Es gratis si hay peligro de caída o daño a la infraestructura.",
+   "nota": "Si hay que reparar la vereda se suman $50.000 por metro cuadrado. El retiro por obras nuevas o reformas tiene un inciso propio, pero el texto publicado no trae el importe. En 2025 el retiro costaba $84.000. La ordenanza no exige reponer el árbol.",
+   "fuente": "https://www.mtotoras.gob.ar/ordenanzas/tributaria2026.pdf",
+   "lat": -32.5847,
+   "lng": -61.1685
+  },
+  {
+   "id": "sf-m120",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Totoras",
+   "norma": "Ordenanza 1.695, Tributaria 2026, art. 27, incs. g y h",
+   "titulo": "Tasas por control de fitosanitarios y matrícula de equipos",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Controlar una aplicación y aprobar la receta cuesta 30 agros, una unidad cuyo valor fija el Colegio de Ingenieros Agrónomos. Matricular la máquina aplicadora cuesta $34.000 si es para uso propio y $41.000 si trabaja para terceros.",
+   "nota": "No se comprobó el valor del agro. La ordenanza no asigna lo recaudado a un fin ambiental.",
+   "fuente": "https://www.mtotoras.gob.ar/ordenanzas/tributaria2026.pdf",
+   "lat": -32.5847,
+   "lng": -61.1685
+  },
+  {
+   "id": "sf-m121",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Zavalla",
+   "norma": "Ordenanza comunal sin número identificado (2019 o 2021)",
+   "titulo": "Tasa ambiental para la transición agroecológica",
+   "tipo": "tributario",
+   "estado": "derogado",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Cada vivienda pagaba $600 por año y los productores, un canon según el daño ambiental de sus aplicaciones. El fondo subsidiaba alquileres, máquinas e insumos de quienes pasaban a producir sin agroquímicos. También financiaba la separación de residuos.",
+   "nota": "Dato de prensa: no se encontró la ordenanza. Una nota la fecha en septiembre de 2019 (https://bichosdecampo.com/en-zavalla-donde-funciona-la-facultad-de-agronomia-una-tasa-municipal-financia-la-transicion-de-productores-hacia-la-agroecologia/) y otra a mediados de 2021. En 2020 habría recaudado $2,4 millones y en 2021 alcanzaba a 13 productores. Según la nota enlazada, de octubre de 2026, la gestión comunal siguiente la derogó; no da la fecha ni la norma.",
+   "fuente": "https://huelladelsur.ar/2026/10/16/masabia-alimentos-agroecologicos-de-una-comuna-santafesina-con-reconocimiento-internacional/",
+   "lat": -33.0208,
+   "lng": -60.8797
   },
   {
    "id": "buen-04",
