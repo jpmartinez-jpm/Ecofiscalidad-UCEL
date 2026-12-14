@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 551,
+  "total": 553,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -367,6 +367,13 @@
    "lat": -33.1581,
    "lng": -60.5119,
    "instrumentos": 2
+  },
+  {
+   "municipio": "Arrufó",
+   "jurisdiccion": "Santa Fe",
+   "lat": -30.2324,
+   "lng": -61.728,
+   "instrumentos": 1
   },
   {
    "municipio": "Avellaneda",
@@ -2468,14 +2475,27 @@
    "id": "sf-35",
    "jurisdiccion": "Santa Fe",
    "nivel": "provincial",
-   "norma": "Aportes del Ministerio de Ambiente y Cambio Climático a consorcios GIRSU (sin norma general identificada)",
-   "titulo": "Transferencias provinciales de equipamiento a consorcios regionales de residuos (GIRSU)",
+   "norma": "Ley 13.055 (2009), arts. 15 a 18, y convenios del Ministerio de Ambiente y Cambio Climático con consorcios GIRSU",
+   "titulo": "Aportes provinciales a consorcios regionales de residuos (GIRSU)",
    "tipo": "gasto",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La ley de Basura Cero permite que municipios y comunas asociados presenten proyectos de residuos para que la Provincia los financie con fondos que no se devuelven. Los proyectos que ya existían, o que suman emprendimientos sociales, pueden recibir además hasta el 50% de sus costos operativos durante dos años. Entre los convenios anunciados están San Cristóbal Norte ($921,9 millones, 2026), Zona Sur ($712 millones, 2025), Firmat ($440 millones en equipos, 2026), San Justo ($400 millones, 2025), Villa Ocampo ($350 millones, 2025) y Sunchales ($298 millones, 2025).",
+   "nota": "De la ley se leyó el texto oficial; los montos salen de anuncios oficiales y de prensa, y no se comprobó cuánto se pagó. La Provincia informó en abril de 2026 más de $3.000 millones desde el inicio de la gestión, con más de $500 millones para Venado Tuerto (https://www.santafe.gov.ar/noticias/noticia/imprimir/285632/). Firmat: https://www.santafe.gob.ar/ms/ambiente/2026/09/04/el-gobierno-de-santa-fe-entrego-equipamiento-por-440-millones-para-fortalecer-la-gestion-de-residuos-en-el-sur-de-santa-fe/. Los convenios no citan la partida. No se halló que se hayan sancionado los proyectos para eximir de impuestos a los consorcios (media sanción de Diputados en junio de 2022 y proyecto del Senado de noviembre de 2024).",
+   "fuente": "https://www.santafe.gov.ar/normativa/getFile.php?id=227799&item=109524&cod=d1046f4c21655709db600830c2de8528"
+  },
+  {
+   "id": "sf-36",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Ley 13.055 (2009), art. 19",
+   "titulo": "Tasa posible a fabricantes y distribuidores de productos que terminan en residuos",
+   "tipo": "tributario",
    "estado": "a verificar",
-   "verificacion": "fuente oficial",
-   "descripcion": "La provincia canaliza a través de los consorcios regionales de gestión integral de residuos sólidos urbanos aportes en equipamiento para plantas de tratamiento y recolección. En septiembre de 2026 entregó al Consorcio GIRSU Microrregión 5A (Firmat, Villada, Cañada del Ucle, Gödeken, Berabevú, Chañar Ladeado y Cafferata) bateas, un sistema roll-off y una retroexcavadora por $440 millones de inversión provincial.",
-   "nota": "La nota no cita el programa ni la partida; no se pudo verificar si estos aportes se apoyan en la Ley 13.055 (Basura Cero), cuyo texto no pudo leerse, ni si existe un fondo o línea presupuestaria específica. Conviene pedir al Ministerio el listado de aportes a consorcios 2024-2026.",
-   "fuente": "https://www.santafe.gob.ar/ms/ambiente/2026/09/04/el-gobierno-de-santa-fe-entrego-equipamiento-por-440-millones-para-fortalecer-la-gestion-de-residuos-en-el-sur-de-santa-fe/"
+   "verificacion": "texto oficial leído",
+   "descripcion": "La ley de Basura Cero autoriza a la autoridad ambiental a cobrar tasas a quienes fabrican o distribuyen productos que terminan en el sistema público de residuos. Deben guardar relación con su capacidad económica y con el costo de tratar esos residuos. Lo recaudado sostiene el programa y los sistemas públicos. También permite dar créditos o subsidios a quienes reduzcan envases y descartables.",
+   "nota": "Es una facultad, no una obligación. No se encontró ninguna norma que haya creado la tasa ni las líneas de crédito. Tampoco se comprobó si la ley fue reglamentada.",
+   "fuente": "https://www.santafe.gov.ar/normativa/getFile.php?id=227799&item=109524&cod=d1046f4c21655709db600830c2de8528"
   },
   {
    "id": "sf-m01",
@@ -4402,13 +4422,13 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Zavalla",
-   "norma": "Ordenanza comunal sin número identificado (2019 o 2021)",
+   "norma": "Ordenanzas comunales 40/19, 41/19 y 42/19",
    "titulo": "Tasa ambiental para la transición agroecológica",
    "tipo": "tributario",
    "estado": "derogado",
    "verificacion": "fuente secundaria",
    "descripcion": "Cada vivienda pagaba $600 por año y los productores, un canon según el daño ambiental de sus aplicaciones. El fondo subsidiaba alquileres, máquinas e insumos de quienes pasaban a producir sin agroquímicos. También financiaba la separación de residuos.",
-   "nota": "Dato de prensa: no se encontró la ordenanza. Una nota la fecha en septiembre de 2019 (https://bichosdecampo.com/en-zavalla-donde-funciona-la-facultad-de-agronomia-una-tasa-municipal-financia-la-transicion-de-productores-hacia-la-agroecologia/) y otra a mediados de 2021. En 2020 habría recaudado $2,4 millones y en 2021 alcanzaba a 13 productores. Según la nota enlazada, de octubre de 2026, la gestión comunal siguiente la derogó; no da la fecha ni la norma.",
+   "nota": "No se leyeron las ordenanzas: los números salen de un libro de la red RENAMA (https://agenciatierraviva.com.ar/wp-content/uploads/2026/09/RENAMA-Libro-Agroecologia-en-Municipios.pdf), que les atribuye la tasa ambiental y el cinturón agroecológico. El resto son datos de prensa (https://bichosdecampo.com/en-zavalla-donde-funciona-la-facultad-de-agronomia-una-tasa-municipal-financia-la-transicion-de-productores-hacia-la-agroecologia/). En 2020 habría recaudado $2,4 millones y en 2021 alcanzaba a 13 productores. Según la nota enlazada, de octubre de 2026, la gestión comunal siguiente la derogó; no da la fecha ni la norma.",
    "fuente": "https://huelladelsur.ar/2026/10/16/masabia-alimentos-agroecologicos-de-una-comuna-santafesina-con-reconocimiento-internacional/",
    "lat": -33.0208,
    "lng": -60.8797
@@ -4780,6 +4800,22 @@
    "fuente": "https://back-ruf-sfe-hcd.paisdigital.modernizacion.gob.ar/web/uploads/digesto/dig_75c91d378c4cb7168370228c32bff236.pdf",
    "lat": -34.2619,
    "lng": -62.7111
+  },
+  {
+   "id": "sf-m145",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arrufó",
+   "norma": "Ordenanza 944/2026 (27/4/2026)",
+   "titulo": "Galpón para la planta de separación y reciclado",
+   "tipo": "gasto",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autoriza a contratar en forma directa, por $26.800.000, un tinglado de 10 por 15 metros para la planta comunal de separación y reciclado.",
+   "nota": "Se paga con la partida «Otras Obras Públicas». No se comprobó si la obra se hizo. La comuna integra además el consorcio regional de residuos San Cristóbal Norte (Ordenanza 937/2026), que no fija aportes de cada localidad y al que la Provincia anunció $921,9 millones.",
+   "fuente": "https://comunadearrufo.gob.ar/imagenes/ordenanzas/271.pdf",
+   "lat": -30.2324,
+   "lng": -61.728
   },
   {
    "id": "buen-04",
