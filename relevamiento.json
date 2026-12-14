@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 614,
+  "total": 615,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -506,7 +506,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -32.201,
    "lng": -61.702,
-   "instrumentos": 2
+   "instrumentos": 3
   },
   {
    "municipio": "Empalme Villa Constitución",
@@ -5686,6 +5686,22 @@
    "fuente": "https://baigorria.gob.ar/wp-content/uploads/OGI-5984.24-Nueva-Ordenanza-General-Impositiva.pdf",
    "lat": -32.8618,
    "lng": -60.7063
+  },
+  {
+   "id": "sf-m191",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "El Trébol",
+   "norma": "Ordenanza 1.216 (27/12/2018), arts. 1, 2 y 4",
+   "titulo": "Alquiler con opción de compra de una máquina para compactar residuos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Autoriza al municipio a alquilar, con opción de compra, una máquina que compacta y embolsa los residuos urbanos. El alquiler era de $236.600 por mes, equivalente a 4.247 tasas mínimas mensuales de inmuebles urbanos. El gasto se imputa a la planta de tratamiento de residuos.",
+   "nota": "La ordenanza contrata en forma directa porque dice que hay un solo fabricante en el país. No se comprobó si se usó la opción de compra ni si la máquina sigue en servicio.",
+   "fuente": "https://eltrebol.gov.ar/ordenanzas/?ordenanza=ordenanza-1216",
+   "lat": -32.201,
+   "lng": -61.702
   },
   {
    "id": "buen-04",

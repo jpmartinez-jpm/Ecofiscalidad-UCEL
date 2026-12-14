@@ -410,7 +410,7 @@ Revisadas en la séptima tanda y descartadas:
 - **Totoras**: la página municipal describe un canje de reciclables por plantines,
   sin norma identificada.
 
-Octava tanda (sf-m103 a sf-m183 y sf-36 a sf-40, diciembre de 2026; en la rama
+Octava tanda (sf-m103 a sf-m191 y sf-36 a sf-40, diciembre de 2026; en la rama
 `relevamiento-santa-fe-tanda-8`). Además se actualizaron fichas anteriores de Santa
 Fe, Rosario, Rafaela y Esperanza. Lo que no se comprobó está en la nota de cada ficha.
 
@@ -424,19 +424,26 @@ Fuentes nuevas que rindieron:
 - **Rosario**: ver su apartado.
 - **Bigand** y otras comunas publican un boletín propio con los textos completos.
 - **PDF escaneados**: Firecrawl les reconoce el texto. Permite volver sobre fichas
-  que quedaron sin leer, también fuera de la provincia: Río Tercero (cord-m08),
-  Ushuaia (tier-m01 y tier-m03) y El Chaltén (sacr-m01 a sacr-m04).
+  que quedaron sin leer. Así se completaron El Chaltén, Ushuaia, Pinamar y Coronel
+  Suárez, fuera de la provincia.
+- **Sitios hechos con WordPress**: se recorren con su propio buscador de datos
+  (`/wp-json/wp/v2/posts?search=…` o `/wp-json/wp/v2/media?search=…`).
+- **San Lorenzo**: `sanlorenzo.gob.ar`. **Arroyo Seco, San Isidro y otras**: digestos
+  propios. **Rosario**: `concejorosario.gov.ar/digesto-ambiental/`, ya recorrido.
 
 Pistas abiertas:
 
 - **Correa (sf-m183)**: texto de la Ordenanza 2.537/2018 y tributaria 2026 (3.741).
 - **Cañada de Gómez**: 9.704, 5.335, 11.057 y 9.233. **Roldán**: 378/03, 441/05, 459/06,
-  471/06, 490/06, 539/08, 863/15, 1.023/19 y 1.202/23; 738/12 y 1.227/23 no abren.
-- **El Trébol**: 1.039, 1.117, 1.177 y 1.216. **Suardi**: 217/2022, 289/2024, 302/2024,
-  316/2025 y 345/2026. **Villa Cañás**: 1.384/26, 1.342/24, 1.272/21 y 1.021/15.
+  471/06 y 490/06; 738/12 y 1.227/23 no abren.
+- **El Trébol**: 1.117. **Suardi**: 217/2022, 289/2024, 302/2024, 316/2025 y 345/2026
+  (el sitio del concejo no abrió). **Villa Cañás**: 1.342/24, 1.272/21 y 1.021/15.
+- **Vera**: un proyecto de octubre de 2025 haría pagar el valor de reposición de los
+  árboles extraídos. Falta saber si se aprobó. Rige la 1.765/14.
+- **Funes**: proyecto de tasas para 2027, visto en la prensa.
 - **Esperanza**: 3.752 (aparatos eléctricos) y 4.146. **Arrufó**: tributaria 918/2025.
-- **Hughes**: régimen 709/2025, visto sólo en Instagram. **San Lorenzo**: 4.094/2022.
-- **Santo Tomé**: emergencia hídrica por El Niño. **Armstrong**: fondo de obras
+- **Hughes**: régimen 709/2025, visto sólo en Instagram.
+- **Armstrong**: fondo de obras
   menores 2026. **San José del Rincón**: cobro por retirar ramas, sin norma.
 - **Comités de cuenca**: Castellanos Sur cobra cuatro cuotas anuales de 1 litro de
   gasoil por hectárea; Pantanoso y Saladillo Amargo votaba subir la tasa 60 % el
@@ -444,6 +451,21 @@ Pistas abiertas:
 - **Consorcios de residuos**: estatutos del Departamento Belgrano (Las Parejas
   1.481/2016 y 1.504/2017), Microrregión 5D (Villa Cañás 962/14, 1.150/17 y 1.209/19)
   e Intercuencas (Bigand 10/2026), sin aportes fijados.
+
+Leídas al cierre de la octava tanda y descartadas:
+
+- **Roldán**: 539/08 y 863/15 eximen de tasas a una granja que recibe escuelas; el fin
+  es educativo y turístico. 1.023/19 cobra el corte de malezas en baldíos. 1.202/23
+  manda la chatarra de autos compactados a los centros de salud.
+- **Villa Cañás, 1.384/26** (control de plagas): sólo registro y sanciones.
+- **Rosario**: 9.482/2015, 10.677/2024, 10.526/2023 y 10.527/2023, sin instrumento
+  fiscal propio. La 10.526 sólo promete «promover» incentivos.
+- **San Lorenzo**: 4.094/2022 (alquiler por ocupar la costa, sin destino ambiental),
+  3.148/2012, 3.020/2011, 2.863 a 2.874 y el convenio 3.072.
+- **Santo Tomé**: tributaria 2.823/10 y la emergencia hídrica, que sólo adhiere a la
+  Ley 14.477 (sf-37 y sf-38).
+- **Pérez** 3.579/22; **Puerto General San Martín** 13/01 y 10/22; **Villa
+  Constitución** 5.291 (ya está en sf-m85).
 
 Para decidir con un criterio común:
 
@@ -453,7 +475,7 @@ Para decidir con un criterio común:
   40 % del costo): sin ficha.
 - **Créditos provinciales por inundaciones** ($17.960 millones, 2026): es ayuda
   productiva; se los dejó afuera.
-- **Antenas (sf-17)**: su carácter ambiental sigue siendo discutible.
+- **Antenas (sf-17, sacr-m03 y tier-m04)**: su carácter ambiental sigue siendo discutible.
 
 Revisadas sin instrumento fiscal propio: San Carlos Centro, Pueblo Esther, Villa
 Trinidad, Capitán Bermúdez, Romang, Las Toscas, Calchaquí, Cayastá y Florencia (de
@@ -478,7 +500,7 @@ hallazgos, unas cuarenta ediciones del Boletín entre el 18/12/2025 y el 19/3/20
 
 Buscado sin encontrar instrumentos: Puerto General San Martín (61/86 y 9/96, sólo
 registro y multas). Fue una búsqueda web: no prueba que no existan. Sin buscar a
-fondo: Granadero Baigorria (mirar la 5.984/24, arts. 70 a 72).
+fondo: Granadero Baigorria, salvo la 5.984/24 (sf-m190).
 
 ### Programas municipales sin norma identificada
 
