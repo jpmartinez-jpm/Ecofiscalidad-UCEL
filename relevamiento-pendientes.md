@@ -609,8 +609,7 @@ Chabás, San José de la Esquina, Sanford y Alcorta (sólo regulan y multan). Si
 línea: Capitán Bermúdez, Puerto General San Martín, Calchaquí, Cayastá, Frontera, Ataliva,
 Egusquiza, Arroyo Aguiar y la mayoría de las comunas chicas del norte.
 
-Duodécima tanda (sf-m232 a sf-m238, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-12`). Se revisaron unas 150 localidades más, casi todas comunas
+Duodécima tanda (sf-m232 a sf-m238, diciembre de 2026; fusionada por el PR #15). Se revisaron unas 150 localidades más, casi todas comunas
 chicas: la mayoría no publica normativa en línea, y el norte no dio ninguna ficha.
 
 **Fuente nueva para probar**: el registro provincial de convenios
@@ -637,6 +636,40 @@ Revisadas y descartadas: ordenanzas de fitosanitarios de Albarellos, Classon, Go
 Los Molinos, Pueblo Muñoz, Rueda, Tortugas, Villada y Murphy (sólo regulan y multan);
 tributarias de Amenábar (2018 y 2020), Tartagal (460/2026) y Santa Clara de Buena Vista
 (828/2016); ordenanzas de Colonia Aldao, Nuevo Torino y Vila publicadas en sus sitios.
+
+Decimotercera tanda (sf-42 y sf-m239 a sf-m244, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-13`). Se recorrió el registro provincial de convenios
+(`santafe.gob.ar/conv_int`) por el tema «Medio Ambiente»: 530 de los 565 convenios. Ninguno
+estaba citado en la base. Los PDF son escaneos; se leyeron con reconocimiento de texto.
+
+Cómo usar el registro: el buscador no responde a consultas directas por POST; hay que elegir
+el tema en el formulario y pasar las páginas desde un navegador. Cada convenio tiene una página
+`item.php?id=…&cod=…` y un PDF `getFile.php?…`, que sí se pueden pedir sin navegador.
+
+Lo cargado: el programa de árboles (sf-42, 277 convenios), las Unidades Locales de Producción
+Más Limpia de Villa Ocampo, el consorcio de Firmat y Chañar Ladeado, y Tostado (sf-m239 a
+sf-m241), la planta de bidones de agroquímicos de Margarita (sf-m242), las pilas de Chañar
+Ladeado (sf-m243) y los equipos de compostaje y reciclado de Luis Palacios (sf-m244). La ficha
+de Progreso (sf-m238) pasó a citar el convenio 8262.
+
+Pistas abiertas:
+
+- **Temas sin recorrer**: Forestación (321 convenios), Energías Renovables (68), Residuos
+  (22), Bosques (6) y Eficiencia Energética (7). El recorrido automático no tomó sus filas;
+  repetirlo tema por tema. Los 35 convenios de Medio Ambiente que faltaron también.
+- **Producción Más Limpia**: convenio 8263 (Villa Ocampo, $750.000, 2018), 8338 (curso en
+  Chañar Ladeado, $500.000) y 8940 (consorcio Los Quebrachales, desempeño ambiental de
+  empresas, 2018). Ver si las unidades siguen funcionando.
+- **Aportes de residuos a municipios** (2015-2021) no cargados uno por uno porque los cubre
+  sf-35 o son equipamiento común: San Justo (relleno, $4,6 millones), Reconquista (centro
+  ambiental, $2,5 millones), Casilda (consorcio Intercuencas, $14,1 millones), Gálvez,
+  Villa Ocampo (celda sanitaria, $2 millones), San Javier, San José del Rincón, Bouquet y
+  otros. Conviene sumarlos a la nota de sf-35.
+- **Aportes «para gastos varios»** (Coronda, Rufino, Romang): no dicen destino; descartados
+  salvo que el PDF diga otra cosa.
+
+Ya estaban en la base: el programa ERA y las instalaciones solares en clubes (sf-30), y las
+hojas de ruta con consorcios de 2024-2025 (sf-35).
 
 ### Programas municipales sin norma identificada
 

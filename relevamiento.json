@@ -2,8 +2,8 @@
  "meta": {
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
-  "actualizado": "2026-12-14",
-  "total": 663,
+  "actualizado": "2026-12-15",
+  "total": 670,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -527,7 +527,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.3262,
    "lng": -62.0352,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Colonia Bossi",
@@ -611,7 +611,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.4581,
    "lng": -61.4862,
-   "instrumentos": 4
+   "instrumentos": 5
   },
   {
    "municipio": "Franck",
@@ -765,7 +765,14 @@
    "jurisdiccion": "Santa Fe",
    "lat": -32.7823,
    "lng": -60.9046,
-   "instrumentos": 2
+   "instrumentos": 3
+  },
+  {
+   "municipio": "Margarita",
+   "jurisdiccion": "Santa Fe",
+   "lat": -29.7499,
+   "lng": -60.1475,
+   "instrumentos": 1
   },
   {
    "municipio": "María Teresa",
@@ -1087,7 +1094,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -29.232,
    "lng": -61.769,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Totoras",
@@ -1150,7 +1157,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -28.4875,
    "lng": -59.3551,
-   "instrumentos": 5
+   "instrumentos": 6
   },
   {
    "municipio": "Villa Trinidad",
@@ -2827,6 +2834,19 @@
    "descripcion": "La Empresa Provincial de la Energía organizó la compra conjunta de 60.000 luces LED para municipios y comunas, con una inversión anunciada de más de $600 millones. Las localidades la devuelven con sus fondos de alumbrado (Ley 7.797) y con el ahorro de energía.",
    "nota": "Datos de noticias oficiales de 2019 y de El Litoral; no se leyó la resolución. El gobierno informó 247 localidades con convenio firmado y estimó un ahorro de 12.000 MWh por año. La compra dependía de una autorización nacional y no se comprobó si se concretó.",
    "fuente": "https://www.santafe.gob.ar/noticias/noticia/264911/"
+  },
+  {
+   "id": "sf-42",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Convenios del Ministerio de Medio Ambiente con municipios y comunas (2017-2019), aprobados por Decreto 4832/16 y otros",
+   "titulo": "Aportes a municipios y comunas para comprar árboles",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Entre enero de 2017 y mayo de 2019 la Provincia firmó 277 convenios con unas 250 localidades para darles dinero no reintegrable con el que comprar árboles y «mejorar la masa forestal». El aporte típico fue de $40.000 (174 convenios); otros fueron de $50.000 o $60.000. La localidad debía rendir cuentas al Tribunal de Cuentas y el Ministerio controlaba la compra.",
+   "nota": "Se leyó el convenio 7571 con Tostado ($40.000, enero de 2017); los demás se contaron por las descripciones del registro provincial de convenios, y 56 no indican monto. No se comprobó cuánto se pagó en total ni cuántos árboles se plantaron. No se cargan fichas por localidad para no repetir 277 veces el mismo programa.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1315369&item=171127&cod=ad3c015be1417b2b4d14630e3c611875"
   },
   {
    "id": "sf-m01",
@@ -6625,16 +6645,112 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Progreso",
-   "norma": "Aporte del Ministerio de Medio Ambiente (febrero de 2018)",
+   "norma": "Convenio 8262 (16/2/2018) con el Ministerio de Medio Ambiente, aprobado por Decreto 4403/17",
    "titulo": "Vivero comunal de árboles nativos",
    "tipo": "gasto",
    "estado": "a verificar",
-   "verificacion": "fuente oficial",
+   "verificacion": "texto oficial leído",
    "descripcion": "La Provincia dio a la comuna $180.000 no reintegrables para crear un vivero de árboles nativos del espinal, destinados a cortinas forestales alrededor del pueblo y a forestar calles y caminos rurales.",
-   "nota": "Dato de una noticia oficial; no se encontró la resolución ni una ordenanza comunal. No se comprobó si el vivero funciona.",
-   "fuente": "https://www.santafe.gob.ar/noticias/noticia/260642/",
+   "nota": "El proyecto ganó un curso provincial de auxiliares en gestión ambiental. Una noticia oficial (https://www.santafe.gob.ar/noticias/noticia/260642/) agrega que los árboles eran del espinal, para cortinas forestales y calles rurales. No se comprobó si el vivero funciona.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1314605&item=170607&cod=4d2dc97050802e0ca064e239204665b3",
    "lat": -31.145,
    "lng": -60.99
+  },
+  {
+   "id": "sf-m239",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Ocampo",
+   "norma": "Convenio 7537 (29/12/2016) con el Ministerio de Medio Ambiente",
+   "titulo": "Unidad Local de Producción Más Limpia con fondo para empresas",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio al municipio $3.407.500 no reintegrables para crear una Unidad Local de Producción Más Limpia. Al menos $2.600.000 debían financiar los proyectos ambientales de las empresas del programa que aprobara la Provincia, a través de un fondo fiduciario. El resto pagaba consultorías, capacitación y el funcionamiento de la unidad.",
+   "nota": "En febrero de 2018 otro convenio (8263) sumó $750.000 para operar la unidad; ese no se leyó. No se comprobó si el fondo sigue funcionando ni cuántas empresas recibieron dinero.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1315334&item=171079&cod=45cc4ef72849eb99e6669814abfca672",
+   "lat": -28.4875,
+   "lng": -59.3551
+  },
+  {
+   "id": "sf-m240",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Firmat",
+   "norma": "Convenios 7543 (29/12/2016) y 9048 (19/12/2018) con el Consorcio de residuos Microrregión 5A",
+   "titulo": "Fondo para que las empresas de la región produzcan más limpio",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio al consorcio de Firmat y Chañar Ladeado $3.084.038 no reintegrables para una Unidad Local de Producción Más Limpia: al menos $2.400.000 para financiar proyectos ambientales de empresas, a través de un fondo fiduciario. En 2018 sumó $1.400.000 más: $400.000 para un fondo rotativo de préstamos a empresas y $900.000 para las medidas que los diagnósticos recomendaron a las lácteas de la región.",
+   "nota": "Se ubica en Firmat, sede del consorcio. No se comprobó si el fondo sigue funcionando ni cuánto se prestó. El convenio de 2018 está en https://www.santafe.gob.ar/conv_int/getFile.php?id=1348669&item=190130&cod=e86e93040eb88f6b2b8c1e8f261a8081",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1315340&item=171089&cod=b48347b5439f69beae0f79c5229109c2",
+   "lat": -33.4581,
+   "lng": -61.4862
+  },
+  {
+   "id": "sf-m241",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Tostado",
+   "norma": "Convenio 8337 (11/4/2018) con el Ministerio de Medio Ambiente",
+   "titulo": "Unidad Local de Producción Más Limpia del departamento 9 de Julio",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio al municipio $2.306.000 no reintegrables para crear y hacer funcionar durante doce meses una Unidad Local de Producción Más Limpia para el departamento. La Provincia capacitaba al personal y auditaba la unidad.",
+   "nota": "A diferencia de Villa Ocampo y Firmat, este convenio no prevé un fondo para financiar empresas. No se comprobó si la unidad sigue funcionando.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1315587&item=171210&cod=243efdc4b0a1b63c1f3308b981200ce5",
+   "lat": -29.232,
+   "lng": -61.769
+  },
+  {
+   "id": "sf-m242",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Margarita",
+   "norma": "Convenio con el Ministerio de Medio Ambiente aprobado por Decreto 2931/18 (diciembre de 2018)",
+   "titulo": "Planta para tratar bidones de agroquímicos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio a la comuna $500.000 no reintegrables para terminar una planta de tratamiento de bidones vacíos de agroquímicos en el predio de la cooperativa agrícola local. Un inspector provincial debía constatar la obra.",
+   "nota": "La comuna integra el consorcio de residuos Los Quebrachales. El convenio no tiene número en la copia publicada; en el registro es el 8939. No se comprobó si la planta funciona.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1346620&item=188980&cod=19be6c9002037d27dcb0b6c16aed0f59",
+   "lat": -29.7499,
+   "lng": -60.1475
+  },
+  {
+   "id": "sf-m243",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Chañar Ladeado",
+   "norma": "Convenio 8265 (febrero de 2018) con el Ministerio de Medio Ambiente",
+   "titulo": "Proyecto para juntar pilas usadas",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio a la comuna $100.000 no reintegrables para el proyecto «Creando Pilas de Conciencia», ganador de un curso provincial de auxiliares en gestión ambiental, dentro de la gestión de residuos de la localidad.",
+   "nota": "El convenio no detalla en qué se gasta el dinero. No se comprobó qué se hizo con las pilas.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1314611&item=170615&cod=62834fe289389da6502e685c55a8ca76",
+   "lat": -33.3262,
+   "lng": -62.0352
+  },
+  {
+   "id": "sf-m244",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Luis Palacios",
+   "norma": "Convenio 10.890 (2021) con el Ministerio de Ambiente y Cambio Climático, en el marco de la Ley 13.055",
+   "titulo": "Composteras, prensa para reciclables y chipeadora",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia dio a la comuna $1.085.000 no reintegrables, en una cuota, para comprar composteras, una prensa enfardadora vertical, una chipeadora y dos motosierras, con la ley provincial de Basura Cero como marco.",
+   "nota": "No se comprobó si se compraron los equipos.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1484406&item=271188&cod=ac3c2c5be2705649a70c160f13974a12",
+   "lat": -32.7823,
+   "lng": -60.9046
   },
   {
    "id": "buen-04",
