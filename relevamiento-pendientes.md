@@ -577,8 +577,8 @@ Revisadas y descartadas: Armstrong (738 ordenanzas, por palabras clave), San Cri
 licitaciones de Humboldt y Alvear, y las ordenanzas de antenas de Cayastacito, Colonia San
 José, Barrancas y El Rabón.
 
-Undécima tanda (sf-m222 a sf-m231, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-11`). Se recorrieron los sitios municipales de unas setenta
+Undécima tanda (sf-m222 a sf-m231, diciembre de 2026;
+fusionada por el PR #14). Se recorrieron los sitios municipales de unas setenta
 localidades sin ficha; el Boletín Oficial ya no da hallazgos nuevos.
 
 Pistas abiertas:
@@ -608,6 +608,35 @@ Arequito 2.073/2018 (bolsas, sólo multas) y las ordenanzas de fitosanitarios de
 Chabás, San José de la Esquina, Sanford y Alcorta (sólo regulan y multan). Sin normativa en
 línea: Capitán Bermúdez, Puerto General San Martín, Calchaquí, Cayastá, Frontera, Ataliva,
 Egusquiza, Arroyo Aguiar y la mayoría de las comunas chicas del norte.
+
+Duodécima tanda (sf-m232 a sf-m238, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-12`). Se revisaron unas 150 localidades más, casi todas comunas
+chicas: la mayoría no publica normativa en línea, y el norte no dio ninguna ficha.
+
+**Fuente nueva para probar**: el registro provincial de convenios
+(`santafe.gob.ar/conv_int`) tiene convenios del Ministerio de Ambiente con comunas y
+consorcios, a veces con aportes no reintegrables (por ejemplo, Bouquet, 2021, $118.530).
+Conviene recorrerlo por nombre de comuna o de consorcio.
+
+Pistas abiertas:
+
+- **Montes de Oca**: confirmar si la ordenanza de fitosanitarios es la 1.772/20 o la
+  1.773/20; leer la 1.885/24 y la tributaria 2026.
+- **Cafferata**: detalle de partidas del presupuesto 2026 (744/2025), escaneado.
+- **Chovet**: Ordenanza 7/2024 de separación de residuos, citada en redes.
+- **Villa Mugueta**: hay un proyecto de ordenanza de fitosanitarios de 2021 con aranceles, sin
+  número ni fecha; ver si se sancionó.
+- **Tartagal**: Ordenanza 241/2011 de fitosanitarios, a la que remite la tributaria 460/2026.
+- **Lehmann**: tributaria 1.371/2023 (prorrogada por la 1.446/2024); el sitio bloquea las
+  consultas automáticas.
+- **Consorcios**: el de San Jerónimo (convenio marco 16028 de 2024, sin montos), el de Las
+  Colonias (2025) y los de las microrregiones 1A y 1E (aportes provinciales de $350 y $35
+  millones en 2025, ya mencionados en sf-35).
+
+Revisadas y descartadas: ordenanzas de fitosanitarios de Albarellos, Classon, Godoy, Juncal,
+Los Molinos, Pueblo Muñoz, Rueda, Tortugas, Villada y Murphy (sólo regulan y multan);
+tributarias de Amenábar (2018 y 2020), Tartagal (460/2026) y Santa Clara de Buena Vista
+(828/2016); ordenanzas de Colonia Aldao, Nuevo Torino y Vila publicadas en sus sitios.
 
 ### Programas municipales sin norma identificada
 

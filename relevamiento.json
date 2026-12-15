@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 656,
+  "total": 663,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -453,6 +453,13 @@
    "instrumentos": 2
   },
   {
+   "municipio": "Cafferata",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.48,
+   "lng": -62.0872,
+   "instrumentos": 2
+  },
+  {
    "municipio": "Cañada de Gómez",
    "jurisdiccion": "Santa Fe",
    "lat": -32.8164,
@@ -535,6 +542,13 @@
    "lat": -31.9745,
    "lng": -60.9161,
    "instrumentos": 2
+  },
+  {
+   "municipio": "Coronel Arnold",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.0973,
+   "lng": -60.9719,
+   "instrumentos": 1
   },
   {
    "municipio": "Coronel Domínguez",
@@ -782,6 +796,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Montes de Oca",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.6304,
+   "lng": -61.7899,
+   "instrumentos": 3
+  },
+  {
    "municipio": "Pavón",
    "jurisdiccion": "Santa Fe",
    "lat": -33.2429,
@@ -814,6 +835,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.4404,
    "lng": -61.2596,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Progreso",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.145,
+   "lng": -60.99,
    "instrumentos": 1
   },
   {
@@ -6495,6 +6523,118 @@
    "fuente": "https://www.villatrinidad.gob.ar/imagenes/ordenanzas/44.pdf",
    "lat": -30.2258,
    "lng": -61.9264
+  },
+  {
+   "id": "sf-m232",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Montes de Oca",
+   "norma": "Ordenanza Tributaria 1.899/25 (2025), art. 106",
+   "titulo": "Derecho de inspección de las fumigaciones",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Al presentar la receta para aplicar fitosanitarios a menos de 500 metros del pueblo, el productor paga un derecho de inspección igual a 30 unidades «valor AGRO» del Colegio de Ingenieros Agrónomos (una hora de trabajo profesional), cualquiera sea la superficie. Con eso se pagan los honorarios del veedor comunal.",
+   "nota": "Hasta 2024 el derecho era de $75 por hectárea controlada (Ordenanza 1.773/20, art. 19). La tributaria cita la ordenanza de fitosanitarios como 1.772/20; el texto publicado dice 1.773/20. No se encontró la tributaria 2026.",
+   "fuente": "https://comunamontesdeoca.com.ar/wp-content/uploads/2025/02/Ordenanza-Tributaria-Montes-de-Oca-Ano-2025.pdf",
+   "lat": -32.6304,
+   "lng": -61.7899
+  },
+  {
+   "id": "sf-m233",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Montes de Oca",
+   "norma": "Ordenanza 1.773/20 (7/2/2020), art. 30",
+   "titulo": "Destino ambiental de lo cobrado por fumigaciones",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Lo que se recauda por derechos de inspección de las aplicaciones de fitosanitarios y por multas va, en este orden, al control comunal, a campañas de educación y concientización y a tareas de limpieza ambiental. Las multas graves van de 7.000 a 15.000 litros de nafta.",
+   "nota": "No es una cuenta separada: la norma sólo fija prioridades de uso. No se comprobó cuánto se recauda ni en qué se gasta.",
+   "fuente": "https://comunamontesdeoca.com.ar/wp-content/uploads/2022/09/ORDENANZA-No-1773-20-FUMIGACION-2.pdf",
+   "lat": -32.6304,
+   "lng": -61.7899
+  },
+  {
+   "id": "sf-m234",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Montes de Oca",
+   "norma": "Ordenanza Tributaria 1.899/25 (2025), art. 107",
+   "titulo": "Cobro por sacar árboles de la vereda",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Sacar un árbol de la vía pública está prohibido, salvo pagando por cada uno: $50.000 si daña o pone en peligro una propiedad y $80.000 si es por una obra nueva o una reforma. Es gratis si el árbol puede caerse.",
+   "nota": "En 2024 los importes eran $30.000 y $50.000 (Ordenanza 1.869/24). No se encontró la tributaria 2026.",
+   "fuente": "https://comunamontesdeoca.com.ar/wp-content/uploads/2025/02/Ordenanza-Tributaria-Montes-de-Oca-Ano-2025.pdf",
+   "lat": -32.6304,
+   "lng": -61.7899
+  },
+  {
+   "id": "sf-m235",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cafferata",
+   "norma": "Ordenanza Tarifaria 743/2025 (18/12/2025), arts. 46 q) y 60",
+   "titulo": "Cobros por extraer árboles y por recibir residuos de otras localidades",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Sacar un árbol de la vía pública cuesta el equivalente a 9 litros de gasoil. Las empresas de fuera del distrito que piden que la comuna reciba sus residuos pagan $95.000 por mes, que la comuna puede cambiar según la cantidad y el tipo de residuo.",
+   "nota": "La extracción figura entre los servicios de maquinaria, sin fin ambiental declarado. No se comprobó cuántas empresas pagan el cargo de residuos.",
+   "fuente": "https://xarwdgvptlqnkjntoilr.supabase.co/storage/v1/object/public/documentos/ordenanzas/2025/2025743.pdf",
+   "lat": -33.48,
+   "lng": -62.0872
+  },
+  {
+   "id": "sf-m236",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Cafferata",
+   "norma": "Ordenanza 636/2023 (31/3/2023)",
+   "titulo": "Prensa para enfardar reciclables, con fondos ambientales provinciales",
+   "tipo": "gasto",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna compró por $1.989.000 una prensa para hacer fardos de cartón, papel, plásticos y telas, con un apoyo económico del Ministerio de Ambiente provincial.",
+   "nota": "La ordenanza no dice cuánto puso la Provincia. Al pie figura como «636/2022», por error. En 2022 la comuna había alquilado un predio con galpón para su plan de residuos por $40.000 por mes (Ordenanza 591/2022).",
+   "fuente": "https://xarwdgvptlqnkjntoilr.supabase.co/storage/v1/object/public/documentos/ordenanzas/2023/2023636.pdf",
+   "lat": -33.48,
+   "lng": -62.0872
+  },
+  {
+   "id": "sf-m237",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Coronel Arnold",
+   "norma": "Ordenanza 8/2012 (4/4/2012), art. 8",
+   "titulo": "Canon por controlar las fumigaciones cerca del pueblo",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Las aplicaciones de fitosanitarios entre 50 y 500 metros del pueblo las controla en el lugar un ingeniero agrónomo del registro comunal. Ese servicio tiene un canon que fija la comuna y se paga al pedir la autorización.",
+   "nota": "La ordenanza no fija el monto y no se encontró la norma que lo hace. Se leyó en la copia del Colegio de Ingenieros Agrónomos: la página de ordenanzas de la comuna no es utilizable.",
+   "fuente": "https://www.ciasfe2.org.ar/wp-content/uploads/coronel-arnold-ordenanza-fitosanitarios-08-2012.pdf",
+   "lat": -33.0973,
+   "lng": -60.9719
+  },
+  {
+   "id": "sf-m238",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Progreso",
+   "norma": "Aporte del Ministerio de Medio Ambiente (febrero de 2018)",
+   "titulo": "Vivero comunal de árboles nativos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "La Provincia dio a la comuna $180.000 no reintegrables para crear un vivero de árboles nativos del espinal, destinados a cortinas forestales alrededor del pueblo y a forestar calles y caminos rurales.",
+   "nota": "Dato de una noticia oficial; no se encontró la resolución ni una ordenanza comunal. No se comprobó si el vivero funciona.",
+   "fuente": "https://www.santafe.gob.ar/noticias/noticia/260642/",
+   "lat": -31.145,
+   "lng": -60.99
   },
   {
    "id": "buen-04",
