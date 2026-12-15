@@ -711,7 +711,7 @@ del Banco Municipal que no carga sin JavaScript (sf-m180).
 Siguen «a verificar» 109 fichas. Casi la mitad son aranceles de fitosanitarios de comunas que no
 publican su tributaria: sólo se pueden confirmar pidiéndola.
 
-Pistas, revisadas el mismo día (rama `verificacion-santa-fe-2`):
+Pistas, revisadas el mismo día (fusionadas por el PR #19):
 
 - ~~**Rosario, sf-m176**: leer la Ordenanza 10.139/2020.~~ Leída en el digesto municipal. Deroga
   la 9.144 y mantiene la exención de TGI a quintas y viveros (art. 10.3.3), ahora por disposición
