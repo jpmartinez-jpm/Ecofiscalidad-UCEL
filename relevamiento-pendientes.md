@@ -668,8 +668,7 @@ Pistas abiertas:
 Ya estaban en la base: el programa ERA y las instalaciones solares en clubes (sf-30), y las
 hojas de ruta con consorcios de 2024-2025 (sf-35).
 
-Decimocuarta tanda (sf-43 y sf-m245, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-14`). Se terminó de recorrer el registro de convenios por tema:
+Decimocuarta tanda (sf-43 y sf-m245, diciembre de 2026; fusionada por el PR #17). Se terminó de recorrer el registro de convenios por tema:
 Medio Ambiente (550 de 565), Forestación (320 de 321), Energías Renovables (65 de 68), Residuos
 (19 de 22), Eficiencia Energética (7) y Bosques (6). Lo que faltaba en cada tema son números
 repetidos. Rindió poco: casi todo eran convenios con universidades, organismos nacionales o
@@ -693,6 +692,33 @@ Pistas abiertas:
   una compensación por veda.
 - **Prosumidores con el CFI** (convenio 8300 de 2018): financiamiento de equipos; revisar si
   agrega algo a sf-31.
+
+### Verificación de las fichas «a verificar» (15/12/2026)
+
+Se revisaron las 147 fichas de Santa Fe en estado «a verificar» (rama `verificacion-santa-fe-1`).
+Cambiaron 37: la mayoría pasa a «vigente», y hay algunas en «parcialmente vigente», «derogado»
+(Roldán sf-m113 y Gálvez sf-m90, derogaciones tácitas), «cancelado» (Rafaela sf-m203) y
+«sin reglamentar» (sf-36). Cada cambio agrega a la nota una oración que empieza con
+«Verificación del 15/12/2026» y cita la fuente.
+
+Criterio: sólo se cambió el estado con fuente oficial y confianza alta o media. Una tributaria
+que rige «hasta que se dicte otra», sin una posterior publicada, se tomó como vigente. Quedaron
+«a verificar», con el dato nuevo en la nota, las propuestas de confianza baja (sf-m215, sf-m88,
+sf-m47, sf-m233, sf-13) y las que sólo tenían fuentes no oficiales: Ecofield (Timbúes sf-m28 a
+sf-m30, Funes sf-m225), Instagram (Humberto Primo sf-m193), FECOI (Rosario sf-m176) y la página
+del Banco Municipal que no carga sin JavaScript (sf-m180).
+
+Siguen «a verificar» 110 fichas. Casi la mitad son aranceles de fitosanitarios de comunas que no
+publican su tributaria: sólo se pueden confirmar pidiéndola.
+
+Pistas:
+
+- **Rosario, sf-m176**: la Ordenanza 9.144 fue reemplazada por la 10.139/2020; leer esa
+  ordenanza y corregir la norma de la ficha.
+- **Ramona**: la Tributaria 2026 (Ordenanza 1.001/25, art. 41) mantiene la «Eco Tasa» de $20
+  por kilo de residuo no clasificado (ya fichada como sf-m59). La misma tributaria ya no trae la tasa de neumáticos (sf-m60) ni la exención solar (sf-m61): revisar si
+  fueron derogadas.
+- **Timbúes y Funes**: buscar en fuentes oficiales las tributarias leídas en Ecofield.
 
 ### Programas municipales sin norma identificada
 
