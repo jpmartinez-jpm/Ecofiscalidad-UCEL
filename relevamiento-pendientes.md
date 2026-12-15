@@ -695,7 +695,7 @@ Pistas abiertas:
 
 ### Verificación de las fichas «a verificar» (15/12/2026)
 
-Se revisaron las 147 fichas de Santa Fe en estado «a verificar» (rama `verificacion-santa-fe-1`).
+Se revisaron las 147 fichas de Santa Fe en estado «a verificar» (fusionada por el PR #18).
 Cambiaron 37: la mayoría pasa a «vigente», y hay algunas en «parcialmente vigente», «derogado»
 (Roldán sf-m113 y Gálvez sf-m90, derogaciones tácitas), «cancelado» (Rafaela sf-m203) y
 «sin reglamentar» (sf-36). Cada cambio agrega a la nota una oración que empieza con
@@ -708,17 +708,23 @@ sf-m47, sf-m233, sf-13) y las que sólo tenían fuentes no oficiales: Ecofield (
 sf-m30, Funes sf-m225), Instagram (Humberto Primo sf-m193), FECOI (Rosario sf-m176) y la página
 del Banco Municipal que no carga sin JavaScript (sf-m180).
 
-Siguen «a verificar» 110 fichas. Casi la mitad son aranceles de fitosanitarios de comunas que no
+Siguen «a verificar» 109 fichas. Casi la mitad son aranceles de fitosanitarios de comunas que no
 publican su tributaria: sólo se pueden confirmar pidiéndola.
 
-Pistas:
+Pistas, revisadas el mismo día (rama `verificacion-santa-fe-2`):
 
-- **Rosario, sf-m176**: la Ordenanza 9.144 fue reemplazada por la 10.139/2020; leer esa
-  ordenanza y corregir la norma de la ficha.
-- **Ramona**: la Tributaria 2026 (Ordenanza 1.001/25, art. 41) mantiene la «Eco Tasa» de $20
-  por kilo de residuo no clasificado (ya fichada como sf-m59). La misma tributaria ya no trae la tasa de neumáticos (sf-m60) ni la exención solar (sf-m61): revisar si
-  fueron derogadas.
-- **Timbúes y Funes**: buscar en fuentes oficiales las tributarias leídas en Ecofield.
+- ~~**Rosario, sf-m176**: leer la Ordenanza 10.139/2020.~~ Leída en el digesto municipal. Deroga
+  la 9.144 y mantiene la exención de TGI a quintas y viveros (art. 10.3.3), ahora por disposición
+  del Ejecutivo. El recargo a baldíos del área de alimentos no reaparece. Pasa a «parcialmente
+  vigente», con la norma y la fuente corregidas.
+- **Ramona, sf-m60 y sf-m61**: la lista comunal de ordenanzas (870 a 1.005) no registra ninguna
+  que derogue la 970/24, y la Tributaria 2026 no trae ni la tasa de neumáticos ni la exención
+  solar. La 852/21 es anterior al primer número publicado. Siguen «a verificar»: falta saber si
+  la tasa se cobra y conseguir el texto de la 852/21, pidiéndolos a la Comuna.
+- **Timbúes, sf-m28 a sf-m30**: el sitio comunal sigue con error 503 y la Tributaria 2026 no
+  está en los avisos del Boletín Oficial entre el 15/12/2025 y el 27/2/2026. Siguen «a verificar».
+- **Funes, sf-m225**: el boletín oficial del sitio municipal devuelve la lista de ordenanzas
+  vacía. Sigue «a verificar».
 
 ### Programas municipales sin norma identificada
 
