@@ -545,8 +545,8 @@ Leídas y descartadas:
 - **Sin ordenanzas a la vista en su sitio**: San Gregorio, Providencia, Villa Minetti,
   María Susana, Villa Mugueta, Desvío Arijón, Maciel, Arteaga, Grutly y Cayastá.
 
-Décima tanda (sf-m212 a sf-m221 y sf-41, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-10`). Además se actualizaron sf-m24, sf-m144, sf-m200 y
+Décima tanda (sf-m212 a sf-m221 y sf-41, diciembre de 2026;
+fusionada por el PR #13). Además se actualizaron sf-m24, sf-m144, sf-m200 y
 sf-m207.
 
 **Boletín Oficial, dónde mirar**: los avisos de las comunas están en
@@ -576,6 +576,38 @@ Revisadas y descartadas: Armstrong (738 ordenanzas, por palabras clave), San Cri
 (tributaria 2021), Cañada de Gómez 9.286/2018 (fitosanitarios, sin cobro a la vista),
 licitaciones de Humboldt y Alvear, y las ordenanzas de antenas de Cayastacito, Colonia San
 José, Barrancas y El Rabón.
+
+Undécima tanda (sf-m222 a sf-m231, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-11`). Se recorrieron los sitios municipales de unas setenta
+localidades sin ficha; el Boletín Oficial ya no da hallazgos nuevos.
+
+Pistas abiertas:
+
+- **Hersilia**: ordenanzas 1.712/2011 (fitosanitarios) y 2.078/2017; pedir a la comuna si el
+  fondo agroecológico (sf-m222) funciona.
+- **Sastre y Ortiz**: Anexo II de la tributaria 2026 y Ordenanza 1.174/2019, para los montos
+  de fitosanitarios (sf-m229); modificatorias 1.458 y 1.474 de 2026.
+- **Funes**: la ordenanza que creó el cargo «Disposición Final» (sf-m225) y la 1.016/15; el
+  visor de ordenanzas del Concejo está en Dropbox.
+- **Vera**: ver si se aprobó la reforma de la Ordenanza 1.765/14 de arbolado, que cobraría el
+  valor de reposición de los árboles extraídos.
+- **Chabás**: ordenanzas 2023-2025 publicadas sólo por número; la comuna tiene un ecoparque.
+- **San Carlos Centro**: presupuesto 2026 y ordenanzas de aceites usados y de aparatos
+  electrónicos.
+- **Malabrigo**: el concurso del mejor jardín exime de la tasa de inmuebles a los ganadores
+  (Ordenanza 1.253/17); no se fichó por no tener fin ambiental declarado.
+- **Villa Guillermina**: posible convenio comunal dentro del proyecto forestal con pagos REDD+.
+- **San Javier**: Ordenanza 11/2026, adhesión a la Ley del Árbol.
+
+Revisadas y descartadas: Alejandra (las tributarias 2025 y 2026 publicadas son sólo la
+carátula), San Javier 13/2020 y 34/2014 (fitosanitarios, sólo multas), Margarita (tributaria
+1.039/2024), Fortín Olmos (tributaria 1.282/2024), Elisa (tributaria 2/2026), Villa Trinidad
+498/2026 (presupuesto sin partidas ambientales), General Lagos (índice completo; la tasa de
+19/2026 a camiones es vial), Pueblo Esther (digesto; 99/2021, 35/2024 y tributaria 50/2023),
+Arequito 2.073/2018 (bolsas, sólo multas) y las ordenanzas de fitosanitarios de Oliveros,
+Chabás, San José de la Esquina, Sanford y Alcorta (sólo regulan y multan). Sin normativa en
+línea: Capitán Bermúdez, Puerto General San Martín, Calchaquí, Cayastá, Frontera, Ataliva,
+Egusquiza, Arroyo Aguiar y la mayoría de las comunas chicas del norte.
 
 ### Programas municipales sin norma identificada
 

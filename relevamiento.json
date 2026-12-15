@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 646,
+  "total": 656,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -383,6 +383,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Arequito",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.1515,
+   "lng": -61.5076,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Arroyo Leyes",
    "jurisdiccion": "Santa Fe",
    "lat": -31.5604,
@@ -465,6 +472,13 @@
    "lat": -31.4014,
    "lng": -60.749,
    "instrumentos": 1
+  },
+  {
+   "municipio": "Carlos Pellegrini",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.0531,
+   "lng": -61.8161,
+   "instrumentos": 2
   },
   {
    "municipio": "Carmen del Sauce",
@@ -607,6 +621,13 @@
    "instrumentos": 2
   },
   {
+   "municipio": "Funes",
+   "jurisdiccion": "Santa Fe",
+   "lat": -32.9258,
+   "lng": -60.8262,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Gálvez",
    "jurisdiccion": "Santa Fe",
    "lat": -32.0303,
@@ -633,6 +654,13 @@
    "lat": -31.1024,
    "lng": -60.0889,
    "instrumentos": 1
+  },
+  {
+   "municipio": "Hersilia",
+   "jurisdiccion": "Santa Fe",
+   "lat": -29.9758,
+   "lng": -61.8291,
+   "instrumentos": 2
   },
   {
    "municipio": "Hughes",
@@ -880,6 +908,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "San Carlos Centro",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.7037,
+   "lng": -61.1372,
+   "instrumentos": 1
+  },
+  {
    "municipio": "San Carlos Sud",
    "jurisdiccion": "Santa Fe",
    "lat": -31.7608,
@@ -922,6 +957,13 @@
    "instrumentos": 3
   },
   {
+   "municipio": "San José del Rincón",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.6105,
+   "lng": -60.5162,
+   "instrumentos": 1
+  },
+  {
    "municipio": "San Justo",
    "jurisdiccion": "Santa Fe",
    "lat": -30.7892,
@@ -961,6 +1003,13 @@
    "jurisdiccion": "Santa Fe",
    "lat": -31.6627,
    "lng": -60.7653,
+   "instrumentos": 1
+  },
+  {
+   "municipio": "Sastre y Ortiz",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.7713,
+   "lng": -61.8336,
    "instrumentos": 1
   },
   {
@@ -1074,6 +1123,13 @@
    "lat": -28.4875,
    "lng": -59.3551,
    "instrumentos": 5
+  },
+  {
+   "municipio": "Villa Trinidad",
+   "jurisdiccion": "Santa Fe",
+   "lat": -30.2258,
+   "lng": -61.9264,
+   "instrumentos": 1
   },
   {
    "municipio": "Wheelwright",
@@ -6279,6 +6335,166 @@
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-10-08licitaciones.html",
    "lat": -29.1175,
    "lng": -59.6585
+  },
+  {
+   "id": "sf-m222",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Hersilia",
+   "norma": "Ordenanza 1.963/2015 (1/9/2015), art. 6, inciso d",
+   "titulo": "Fondo para la producción agroecológica",
+   "tipo": "fondo",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "La comuna crea un fondo para promover la producción agroecológica y orgánica. Lo alimenta cada año con una partida de rentas generales igual al 20 % de lo que recibe del Fondo Federal Solidario, más otros recursos que consiga. Con el fondo se dan créditos a tasa subsidiada y subsidios a los productores.",
+   "nota": "Se leyó el texto completo, publicado por la Agencia Tierra Viva y no en un sitio oficial: el de la comuna no tiene normativa cargada. El Fondo Federal Solidario se eliminó en 2018 (Decreto 756/2018), así que la base de cálculo del aporte desapareció. No se comprobó si el fondo llegó a funcionar; la Ordenanza 2.497/2022 cita esta norma al ceder un predio al equipo agroecológico local.",
+   "fuente": "https://agenciatierraviva.com.ar/wp-content/uploads/2025/01/Ordenanza1963-15-AgroecologiaHersilia.pdf",
+   "lat": -29.9758,
+   "lng": -61.8291
+  },
+  {
+   "id": "sf-m223",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Hersilia",
+   "norma": "Ordenanza 1.963/2015 (1/9/2015), art. 7",
+   "titulo": "Rebaja de tasas a productores agroecológicos",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Los productores con campos dentro de la franja de 800 metros sin fumigaciones que se certifiquen como agroecológicos u orgánicos pueden tener hasta el 100 % de rebaja de las tasas comunales. Los de fuera de esa franja que adhieran voluntariamente, hasta el 50 % sobre las hectáreas agroecológicas. La rebaja depende del avance de la certificación.",
+   "nota": "Se leyó el texto completo, publicado por la Agencia Tierra Viva y no en un sitio oficial. Los protocolos de certificación quedaban a cargo de un equipo comunal; no se encontraron ni se comprobó si se otorgaron rebajas.",
+   "fuente": "https://agenciatierraviva.com.ar/wp-content/uploads/2025/01/Ordenanza1963-15-AgroecologiaHersilia.pdf",
+   "lat": -29.9758,
+   "lng": -61.8291
+  },
+  {
+   "id": "sf-m224",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Arequito",
+   "norma": "Ordenanzas 2.111/2019 (18/10/2019), 2.123/2020 (5/8/2020) y 2.140/2021 (4/3/2021)",
+   "titulo": "Aportes al fideicomiso climático de la RAMCC para alumbrado eficiente",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna se sumó al fideicomiso de la Red Argentina de Municipios frente al Cambio Climático, con un aporte inicial y otro anual de $5.500. Después autorizó dos aportes extraordinarios para comprar luces LED por medio del fideicomiso: hasta $1.500.000 en 2020 (unas 65 luminarias) y hasta $2.500.000 en 2021 (unas 150).",
+   "nota": "Las ordenanzas declaran como fin la mitigación del cambio climático. No se comprobó cuánto se aportó en definitiva ni si las luces se instalaron. La fuente es la Ordenanza 2.123/2020; las otras dos están en el mismo índice de ordenanzas de la comuna.",
+   "fuente": "https://comunaarequito.gob.ar/wp-content/plugins/download-attachments/includes/download.php?id=IIvaQrHb41IVv0BdEi3Qrw,,",
+   "lat": -33.1515,
+   "lng": -61.5076
+  },
+  {
+   "id": "sf-m225",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Funes",
+   "norma": "Ordenanza 1.913/2025 (5/12/2025), art. 18",
+   "titulo": "Cargo mensual por disposición final de residuos",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "fuente secundaria",
+   "descripcion": "Cada cuenta de las tasas municipales (de inmuebles urbanos y rurales, servicios especiales y urbanizaciones) paga $2.000 por mes en concepto de «Disposición Final», durante todo 2026.",
+   "nota": "Es un cargo para financiar el servicio común de residuos, sin incentivo a separarlos. Se leyó en una reproducción privada (Ecofield), no en el texto oficial, y no se encontró la ordenanza que lo creó. Como referencia, en septiembre de 2026 el municipio contrató la disposición final de residuos por $490 millones y la de restos verdes (con chipeado o compostaje) por $574 millones.",
+   "fuente": "https://www.ecofield.net/Legales/Ord/Funes_SFE/or1913-25_Funes_SFE.htm",
+   "lat": -32.9258,
+   "lng": -60.8262
+  },
+  {
+   "id": "sf-m226",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San José del Rincón",
+   "norma": "Ordenanza Tributaria 483 (2026), arts. 112 y 113",
+   "titulo": "Cobros por efluentes industriales y residuos especiales",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las industrias que vuelcan efluentes ya tratados a los canales pluviales pagan $7.290 por mes y por cada descarga. El retiro de residuos sólidos especiales de industrias, comercios y servicios cuesta $24.300.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. La ordenanza no dice si los $24.300 son por retiro, por mes o por volumen. No se comprobó cuánto se recauda.",
+   "fuente": "https://concejosanjosedelrincon.com.ar/wp-content/uploads/2026/03/ORDENANZA-N%C2%B0-483.2026.pdf",
+   "lat": -31.6105,
+   "lng": -60.5162
+  },
+  {
+   "id": "sf-m227",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Carlos Pellegrini",
+   "norma": "Ordenanza Tributaria 870/2025 (11/12/2025), art. 14",
+   "titulo": "Cargo por recibir residuos de industrias",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Dentro de la Tasa General de Inmuebles urbana, la comuna cobra $80.956,90 por la recepción de residuos de industrias.",
+   "nota": "La tabla no aclara la periodicidad (el resto de la tasa es mensual) ni quiénes están alcanzados.",
+   "fuente": "https://comunacarlospellegrini.com.ar/wp-content/uploads/2025/12/ORDENANZA-N%C2%B0-870-Tributaria-2026-1.pdf",
+   "lat": -32.0531,
+   "lng": -61.8161
+  },
+  {
+   "id": "sf-m228",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Carlos Pellegrini",
+   "norma": "Ordenanza Tributaria 870/2025 (11/12/2025), art. 57",
+   "titulo": "Sellado para pedir la extracción de un árbol",
+   "tipo": "tributario",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien pide autorización para sacar un árbol paga un sellado de $18.750; el encargado de Servicios Públicos decide si la concede.",
+   "nota": "Retribuye un trámite: no exige reponer el árbol ni varía según su tamaño.",
+   "fuente": "https://comunacarlospellegrini.com.ar/wp-content/uploads/2025/12/ORDENANZA-N%C2%B0-870-Tributaria-2026-1.pdf",
+   "lat": -32.0531,
+   "lng": -61.8161
+  },
+  {
+   "id": "sf-m229",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Sastre y Ortiz",
+   "norma": "Ordenanza Tributaria 1.453/2025 (2026), arts. 72 a 74",
+   "titulo": "Aranceles y tasa de control de fitosanitarios",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quienes fabrican, transportan, guardan, venden o aplican fitosanitarios, o destruyen sus envases, pagan un arancel anual. También se paga la matrícula de los equipos de aplicación y una tasa de inspección que se calcula según la superficie a tratar.",
+   "nota": "Los importes están en el Anexo II y en la Ordenanza 1.174/2019, que no figuran en el PDF publicado: no se conocen los montos. En 2023 la Corte provincial anuló parte de la 1.174/2019 (las distancias de aplicación, no los aranceles), según una fuente secundaria.",
+   "fuente": "https://sastreciudad.gob.ar/wp-content/uploads/2026/09/Ordenanza-N%C2%B0-1453-Tributaria-2026_compressed.pdf",
+   "lat": -31.7713,
+   "lng": -61.8336
+  },
+  {
+   "id": "sf-m230",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Carlos Centro",
+   "norma": "Ordenanza 1.035/2024 (19/12/2024), Presupuesto 2025",
+   "titulo": "Partidas para la planta de residuos y el arbolado",
+   "tipo": "presupuestario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El presupuesto 2025, de $4.501 millones, asignó $59 millones a la planta de tratamiento de residuos sólidos urbanos y $14 millones al arbolado de la vía pública.",
+   "nota": "Leído con reconocimiento de texto sobre el PDF escaneado. Hay además $60 millones para red cloacal, estaciones elevadoras y lagunas, que mezcla obras. No se comprobó la ejecución ni se encontró el presupuesto 2026.",
+   "fuente": "https://www.sancarloscentro.com/storage/f36d9da715e05a793edc2a7bbe04b2ab.pdf",
+   "lat": -31.7037,
+   "lng": -61.1372
+  },
+  {
+   "id": "sf-m231",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Trinidad",
+   "norma": "Ordenanza 330/2022 (27/7/2022)",
+   "titulo": "Composteras y contenedores con fondos ambientales provinciales",
+   "tipo": "gasto",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Con $1.076.380 que aportó el Ministerio de Ambiente provincial (Resolución 213/22), la comuna compró composteras, contenedores, campanas y equipos para reciclar, para su programa de gestión de residuos.",
+   "nota": "Es una compra ya hecha: la ordenanza la ratifica. Parte del equipamiento son contenedores comunes.",
+   "fuente": "https://www.villatrinidad.gob.ar/imagenes/ordenanzas/44.pdf",
+   "lat": -30.2258,
+   "lng": -61.9264
   },
   {
    "id": "buen-04",
