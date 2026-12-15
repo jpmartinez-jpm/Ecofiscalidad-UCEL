@@ -637,8 +637,7 @@ Los Molinos, Pueblo Muñoz, Rueda, Tortugas, Villada y Murphy (sólo regulan y m
 tributarias de Amenábar (2018 y 2020), Tartagal (460/2026) y Santa Clara de Buena Vista
 (828/2016); ordenanzas de Colonia Aldao, Nuevo Torino y Vila publicadas en sus sitios.
 
-Decimotercera tanda (sf-42 y sf-m239 a sf-m244, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-13`). Se recorrió el registro provincial de convenios
+Decimotercera tanda (sf-42 y sf-m239 a sf-m244, diciembre de 2026; fusionada por el PR #16). Se recorrió el registro provincial de convenios
 (`santafe.gob.ar/conv_int`) por el tema «Medio Ambiente»: 530 de los 565 convenios. Ninguno
 estaba citado en la base. Los PDF son escaneos; se leyeron con reconocimiento de texto.
 
@@ -654,9 +653,7 @@ de Progreso (sf-m238) pasó a citar el convenio 8262.
 
 Pistas abiertas:
 
-- **Temas sin recorrer**: Forestación (321 convenios), Energías Renovables (68), Residuos
-  (22), Bosques (6) y Eficiencia Energética (7). El recorrido automático no tomó sus filas;
-  repetirlo tema por tema. Los 35 convenios de Medio Ambiente que faltaron también.
+- ~~**Temas sin recorrer**~~: recorridos en la decimocuarta tanda.
 - **Producción Más Limpia**: convenio 8263 (Villa Ocampo, $750.000, 2018), 8338 (curso en
   Chañar Ladeado, $500.000) y 8940 (consorcio Los Quebrachales, desempeño ambiental de
   empresas, 2018). Ver si las unidades siguen funcionando.
@@ -670,6 +667,32 @@ Pistas abiertas:
 
 Ya estaban en la base: el programa ERA y las instalaciones solares en clubes (sf-30), y las
 hojas de ruta con consorcios de 2024-2025 (sf-35).
+
+Decimocuarta tanda (sf-43 y sf-m245, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-14`). Se terminó de recorrer el registro de convenios por tema:
+Medio Ambiente (550 de 565), Forestación (320 de 321), Energías Renovables (65 de 68), Residuos
+(19 de 22), Eficiencia Energética (7) y Bosques (6). Lo que faltaba en cada tema son números
+repetidos. Rindió poco: casi todo eran convenios con universidades, organismos nacionales o
+del exterior, sin dinero para municipios.
+
+Cómo consultar el registro sin navegador: `POST /conv_int/src/busqueda.php?organismo=&tbusqueda=`
+con el encabezado `X-Requested-With: XMLHttpRequest` y los campos del formulario
+(`tema[]`, `pagina`, `ordenarPor=2`, `ordenBusqueda=ASC`). La búsqueda por texto
+(`textoNorma`) devuelve error 500, así que sólo sirve por tema.
+
+Lo cargado: el Programa de Eficiencia Energética con el CFI (sf-43, 2020) y los préstamos de la
+Provincia a Rosario para créditos de renovables a pymes (sf-m245, 2015 y 2017). La ficha del
+programa de árboles (sf-42) pasó a unos 320 convenios con unas 280 localidades, al sumar los
+del tema Forestación.
+
+Pistas abiertas:
+
+- **PERMER y PERMER II** (convenios 4280 de 2010 y 7385 de 2016): energía renovable en escuelas
+  y viviendas rurales con fondos nacionales. Ver si corresponde una ficha nacional.
+- **Ayuda económica mensual a pescadores** (convenio 3003 de 2007 y adenda 3015): ver si era
+  una compensación por veda.
+- **Prosumidores con el CFI** (convenio 8300 de 2018): financiamiento de equipos; revisar si
+  agrega algo a sf-31.
 
 ### Programas municipales sin norma identificada
 

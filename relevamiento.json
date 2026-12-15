@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-15",
-  "total": 670,
+  "total": 672,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -919,7 +919,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -32.9468,
    "lng": -60.6393,
-   "instrumentos": 20
+   "instrumentos": 21
   },
   {
    "municipio": "Rufino",
@@ -2844,9 +2844,22 @@
    "tipo": "gasto",
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
-   "descripcion": "Entre enero de 2017 y mayo de 2019 la Provincia firmó 277 convenios con unas 250 localidades para darles dinero no reintegrable con el que comprar árboles y «mejorar la masa forestal». El aporte típico fue de $40.000 (174 convenios); otros fueron de $50.000 o $60.000. La localidad debía rendir cuentas al Tribunal de Cuentas y el Ministerio controlaba la compra.",
-   "nota": "Se leyó el convenio 7571 con Tostado ($40.000, enero de 2017); los demás se contaron por las descripciones del registro provincial de convenios, y 56 no indican monto. No se comprobó cuánto se pagó en total ni cuántos árboles se plantaron. No se cargan fichas por localidad para no repetir 277 veces el mismo programa.",
+   "descripcion": "Entre enero de 2017 y mayo de 2019 la Provincia firmó unos 320 convenios con unas 280 localidades para darles dinero no reintegrable con el que comprar árboles y «mejorar la masa forestal». El aporte típico fue de $40.000 (174 convenios); otros fueron de $50.000, $60.000 o $70.000. La localidad debía rendir cuentas al Tribunal de Cuentas y el Ministerio controlaba la compra.",
+   "nota": "Se leyó el convenio 7571 con Tostado ($40.000, enero de 2017); los demás se contaron por las descripciones del registro provincial de convenios (temas Medio Ambiente y Forestación), y 70 no indican monto. No se comprobó cuánto se pagó en total ni cuántos árboles se plantaron. No se cargan fichas por localidad para no repetir el mismo programa más de 300 veces.",
    "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1315369&item=171127&cod=ad3c015be1417b2b4d14630e3c611875"
+  },
+  {
+   "id": "sf-43",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Convenio Provincia–Consejo Federal de Inversiones (registrado como 10.271, diciembre de 2020)",
+   "titulo": "Programa de Eficiencia Energética para pymes",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia y el CFI acordaron un programa para que las pymes industriales, agroindustriales y turísticas gasten menos energía y cambien a fuentes menos contaminantes. Formaba gestores energéticos, daba talleres, pagaba diagnósticos energéticos en las empresas y financiaba sus inversiones en eficiencia o renovables con las líneas del CFI. El CFI aportaba hasta $10.000.000 para un año.",
+   "nota": "El convenio no indica la fecha de firma; se registró en diciembre de 2020. No se comprobó cuántas empresas participaron ni si se prorrogó. Los créditos posteriores del CFI para renovables están en sf-34 y sf-12.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1493942&item=275712&cod=59d67c13eb20559ddafeec03c419e3e3"
   },
   {
    "id": "sf-m01",
@@ -6751,6 +6764,22 @@
    "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1484406&item=271188&cod=ac3c2c5be2705649a70c160f13974a12",
    "lat": -32.7823,
    "lng": -60.9046
+  },
+  {
+   "id": "sf-m245",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rosario",
+   "norma": "Convenios con la Secretaría de Estado de la Energía y el Banco Municipal (26/3/2015 y 24/2/2017); Ordenanzas 9.358/2014 y 9.689/2016",
+   "titulo": "Préstamos para que las empresas usen energías renovables y ahorren energía",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La Provincia prestó a la Municipalidad $15.000.000 en 2015 (al 12,25% anual) y $10.000.000 en 2017 (al 13%), a cinco años y con garantía de la coparticipación. La Municipalidad pasó el dinero al Banco Municipal, que se comprometió a ofrecer hasta $50 y $40 millones en créditos a pymes de toda la provincia para proyectos de energías renovables y eficiencia energética. La Secretaría de Energía elegía los proyectos.",
+   "nota": "El marco es la Ley 12.692, que autoriza créditos a tasa preferencial (sf-07). Se leyeron los dos convenios; el de 2017 está en https://www.santafe.gob.ar/conv_int/getFile.php?id=1315365&item=171123&cod=90fcae904f6d789416b62f9c09029512. No se comprobó cuánto se prestó a las empresas. El crédito «Impacto Ambiental» del mismo banco (sf-m180) es posterior y distinto.",
+   "fuente": "https://www.santafe.gob.ar/conv_int/getFile.php?id=1321428&item=174515&cod=2534fe169e6d2cd47310b968ae02abde",
+   "lat": -32.9468,
+   "lng": -60.6393
   },
   {
    "id": "buen-04",
