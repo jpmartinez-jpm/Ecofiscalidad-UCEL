@@ -3,7 +3,7 @@
   "titulo": "Relevamiento de instrumentos ecofiscales en la Argentina",
   "proyecto": "UCEL, cátedra de Finanzas Públicas y Derecho Tributario",
   "actualizado": "2026-12-14",
-  "total": 635,
+  "total": 646,
   "aclaracion": "Cada ficha cita una norma real con su fuente. Las fichas con estado \"a verificar\" o verificacion \"fuente secundaria\" deben cotejarse con el texto oficial antes de citarse. Las coordenadas de los municipios son aproximadas (centro de la ciudad).",
   "tipos": {
    "presupuestario": "Presupuesto y control",
@@ -376,6 +376,13 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Alvear",
+   "jurisdiccion": "Santa Fe",
+   "lat": -33.071,
+   "lng": -60.6419,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Arroyo Leyes",
    "jurisdiccion": "Santa Fe",
    "lat": -31.5604,
@@ -408,7 +415,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -29.1175,
    "lng": -59.6585,
-   "instrumentos": 3
+   "instrumentos": 4
   },
   {
    "municipio": "Bella Italia",
@@ -502,11 +509,18 @@
    "instrumentos": 1
   },
   {
+   "municipio": "Colonia Bossi",
+   "jurisdiccion": "Santa Fe",
+   "lat": -30.6726,
+   "lng": -61.7878,
+   "instrumentos": 1
+  },
+  {
    "municipio": "Coronda",
    "jurisdiccion": "Santa Fe",
    "lat": -31.9745,
    "lng": -60.9161,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Coronel Domínguez",
@@ -590,7 +604,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -33.172,
    "lng": -61.074,
-   "instrumentos": 1
+   "instrumentos": 2
   },
   {
    "municipio": "Gálvez",
@@ -849,7 +863,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -34.2619,
    "lng": -62.7111,
-   "instrumentos": 2
+   "instrumentos": 3
   },
   {
    "municipio": "Salto Grande",
@@ -857,6 +871,13 @@
    "lat": -32.666,
    "lng": -61.088,
    "instrumentos": 1
+  },
+  {
+   "municipio": "San Agustín",
+   "jurisdiccion": "Santa Fe",
+   "lat": -31.6806,
+   "lng": -60.9606,
+   "instrumentos": 3
   },
   {
    "municipio": "San Carlos Sud",
@@ -1052,7 +1073,7 @@
    "jurisdiccion": "Santa Fe",
    "lat": -28.4875,
    "lng": -59.3551,
-   "instrumentos": 4
+   "instrumentos": 5
   },
   {
    "municipio": "Wheelwright",
@@ -2711,6 +2732,19 @@
    "fuente": "https://www.ecofield.net/Legales/SantaFe/ley9830_SFE.htm"
   },
   {
+   "id": "sf-41",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "provincial",
+   "norma": "Programa «Iluminá tu Provincia» (Resolución EPE 608/2018)",
+   "titulo": "Recambio del alumbrado municipal por LED",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "fuente oficial",
+   "descripcion": "La Empresa Provincial de la Energía organizó la compra conjunta de 60.000 luces LED para municipios y comunas, con una inversión anunciada de más de $600 millones. Las localidades la devuelven con sus fondos de alumbrado (Ley 7.797) y con el ahorro de energía.",
+   "nota": "Datos de noticias oficiales de 2019 y de El Litoral; no se leyó la resolución. El gobierno informó 247 localidades con convenio firmado y estimó un ahorro de 12.000 MWh por año. La compra dependía de una autorización nacional y no se comprobó si se concretó.",
+   "fuente": "https://www.santafe.gob.ar/noticias/noticia/264911/"
+  },
+  {
    "id": "sf-m01",
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
@@ -3089,7 +3123,7 @@
    "estado": "vigente",
    "verificacion": "texto oficial leído",
    "descripcion": "Autorizar la receta agronómica y verificar la aplicación cuesta 20 UCM por hectárea. No pagan los fitosanitarios de origen orgánico ni los fertilizantes inscriptos en el registro, de modo que el canon diferencia según el producto. Lo percibido en cumplimiento de la ordenanza va a la cuenta «Control Medio Ambiental», que financia los programas y acciones previstos en ella. Las multas van de 100 a 2.000 unidades.",
-   "nota": "Leída en extractos. Según la prensa local, una sentencia del 9/3/2023 anuló los arts. 3 y 4 (franjas de aplicación) y el Concejo aprobó el 10/12/2026 una modificación de ocho artículos que fija 200 metros de exclusión total; las crónicas no mencionan cambios en el canon ni en la cuenta, pero el texto nuevo no se pudo leer y falta cotejarlo. También según la prensa, la UCM vale $72,71 a diciembre de 2026 y pasa a $83,62 en enero de 2027: el canon equivaldría a unos $1.454 y $1.672 por hectárea (cálculo propio).",
+   "nota": "Leída en extractos. Según la prensa local, una sentencia del 9/3/2023 anuló los arts. 3 y 4 (franjas de aplicación) y el Concejo aprobó el 10/12/2026 una modificación de ocho artículos que fija 200 metros de exclusión total; las crónicas no mencionan cambios en el canon ni en la cuenta, pero el texto nuevo no se pudo leer y falta cotejarlo. También según la prensa, la UCM vale $72,71 a diciembre de 2026 y pasaría a $83,62 en enero de 2027, con la tributaria que el Concejo aprobó ese mismo día: el canon equivaldría a unos $1.454 y $1.672 por hectárea (cálculo propio).",
    "fuente": "https://www.concejorafaela.gob.ar/data/documentos/uploads/2021/12/ORD.-5331-02-12-2021.pdf",
    "lat": -31.2526,
    "lng": -61.4867
@@ -5003,13 +5037,13 @@
    "jurisdiccion": "Santa Fe",
    "nivel": "municipal",
    "municipio": "Rufino",
-   "norma": "Ordenanza 3.236/2020, Presupuesto 2020",
+   "norma": "Ordenanza 3.236/2020, Presupuesto 2020, y estados mensuales de 2026",
    "titulo": "Aporte al consorcio regional de residuos y tasa ecológica sin recaudación",
    "tipo": "presupuestario",
-   "estado": "a verificar",
+   "estado": "vigente",
    "verificacion": "texto oficial leído",
-   "descripcion": "El presupuesto 2020 destinó $12.500.000 al consorcio regional de gestión de residuos (GIRSU) y previó cobrar $3.000.000 como compensación GIRSU. La tasa ecológica figura como renglón, pero con recaudación prevista de $0.",
-   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. Es el único presupuesto hallado: no se comprobó si el aporte sigue ni cuánto se ejecutó. El arbolado de la vía pública tenía $350.000. No se encontró la norma de la tasa ecológica ni qué es la compensación GIRSU.",
+   "descripcion": "Rufino aporta al consorcio regional de residuos (GIRSU): $398 millones durante 2025 y unos $41 millones en el estado de septiembre de 2026. El presupuesto 2020 le destinaba $12.500.000 y preveía cobrar $3.000.000 como compensación. La tasa ecológica figuraba como renglón, pero con recaudación prevista de $0.",
+   "nota": "El presupuesto 2020 se leyó con reconocimiento de texto. El dato de 2025 es del informe de gestión municipal, que dice que Rufino financia el consorcio casi solo; los de 2026, de los boletines municipales. El listado de ingresos de septiembre de 2026, leído en extractos, no muestra un renglón de tasa ecológica. No se encontró su norma.",
    "fuente": "https://back-ruf-sfe-hcd.paisdigital.modernizacion.gob.ar/web/uploads/digesto/dig_75c91d378c4cb7168370228c32bff236.pdf",
    "lat": -34.2619,
    "lng": -62.7111
@@ -5905,7 +5939,7 @@
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
    "descripcion": "El consorcio de residuos con sede en la ciudad licitó una segunda celda de relleno sanitario, con un presupuesto de $380 millones, y la compra de una pala cargadora y una excavadora. Lo integran ocho localidades y busca cerrar el basural a cielo abierto.",
-   "nota": "Se leyeron los avisos del Boletín Oficial. La prensa informó después que la primera etapa se terminó, con más de $500 millones invertidos y aporte provincial. No se encontró cuánto puso cada localidad.",
+   "nota": "Se leyeron los avisos del Boletín Oficial. La prensa informó después que la primera etapa se terminó, con más de $500 millones invertidos y aporte provincial. No se encontró cuánto puso cada localidad. En 2024 el municipio ya había licitado la instalación eléctrica de la planta ($90 millones) y su red contra incendios ($171 millones).",
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-03-07licitaciones.html",
    "lat": -33.7457,
    "lng": -61.9688
@@ -6017,7 +6051,7 @@
    "estado": "a verificar",
    "verificacion": "texto oficial leído",
    "descripcion": "El consorcio regional de residuos licitó los caminos de acceso, las alcantarillas y un reservorio para el agua de lluvia de su futuro Complejo Ambiental, en un terreno de 26 hectáreas al norte de la ciudad. El presupuesto oficial es de $270 millones.",
-   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado ni el aporte de cada localidad.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado ni el aporte de cada localidad. En 2019 había licitado una planta de clasificación por $12 millones, con financiamiento provincial.",
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2025/2025-08-12licitaciones.html",
    "lat": -30.9439,
    "lng": -61.5616
@@ -6085,6 +6119,166 @@
    "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2019/02-05-2019licitaciones.html",
    "lat": -29.4996,
    "lng": -59.7477
+  },
+  {
+   "id": "sf-m212",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Agustín",
+   "norma": "Ordenanza 713/2024 (17/4/2024), arts. 2 y 3",
+   "titulo": "Descuento por hacer compost en casa",
+   "tipo": "beneficio",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Quien composta en su casa paga la mitad del concepto «recolección de residuos» que integra la Tasa General de Inmuebles. La comuna debe fijar cómo se controla.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. No se encontraron los protocolos de control, y la ordenanza tributaria 2026 (744/2025) no menciona el descuento: no se comprobó si se aplica.",
+   "fuente": "https://comunasanagustin.gob.ar/wp-content/uploads/2024/09/Ordenanza-N%C2%B0-713-2024-Compos-Domiciliario.pdf",
+   "lat": -31.6806,
+   "lng": -60.9606
+  },
+  {
+   "id": "sf-m213",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Agustín",
+   "norma": "Ordenanza 707/2024 (17/4/2024), arts. 3 y 6",
+   "titulo": "Rebaja de la tasa rural por proteger el monte",
+   "tipo": "beneficio",
+   "estado": "sin reglamentar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Al declarar la emergencia forestal, la comuna ofrece una rebaja de la tasa rural al productor que presente un proyecto para proteger y ampliar montes, mientras lo mantenga. Quien reincide en desmontar paga una multa igual al valor de mercado de la superficie desmontada.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. La ordenanza no fija el porcentaje de la rebaja y no se encontró una norma que lo haga; la tributaria 2026 no la menciona.",
+   "fuente": "https://comunasanagustin.gob.ar/wp-content/uploads/2024/09/Ordenanza-N%C2%B0-707-2024-Bosques-Nativos.pdf",
+   "lat": -31.6806,
+   "lng": -60.9606
+  },
+  {
+   "id": "sf-m214",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "San Agustín",
+   "norma": "Ordenanza 611/2020 (14/12/2020), art. 15",
+   "titulo": "Arancel por registrar equipos fumigadores",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Registrar un equipo terrestre para aplicar fitosanitarios cuesta el equivalente a 10 litros de gasoil. El productor paga además los honorarios del veedor que controla la aplicación.",
+   "nota": "Leída con reconocimiento de texto sobre el PDF escaneado. La ordenanza tributaria 2026 no menciona el arancel: no se comprobó si se cobra.",
+   "fuente": "https://comunasanagustin.gob.ar/wp-content/uploads/2023/02/Ord.611-Fitosanitarios-ultima-3.pdf",
+   "lat": -31.6806,
+   "lng": -60.9606
+  },
+  {
+   "id": "sf-m215",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Colonia Bossi",
+   "norma": "Ordenanza 412/2018 (17/12/2018)",
+   "titulo": "Alumbrado LED con el programa provincial «Iluminá tu Provincia»",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "La comuna adhirió al programa de la Empresa Provincial de la Energía para cambiar el alumbrado público por luces LED, con el fin declarado de ahorrar energía. Para pagarlo, afecta fondos de la Ley 7.797.",
+   "nota": "La ordenanza no informa la cantidad de luces ni el costo. No se comprobó si el recambio se hizo. El programa está en la ficha sf-41.",
+   "fuente": "https://coloniabossi.com.ar/imagenes/ordenanzas/53.pdf",
+   "lat": -30.6726,
+   "lng": -61.7878
+  },
+  {
+   "id": "sf-m216",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Rufino",
+   "norma": "Convenio con la Cooperativa Eléctrica (25/11/2026)",
+   "titulo": "Predio municipal para un parque solar a cambio de energía",
+   "tipo": "gasto",
+   "estado": "vigente",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio cede por diez años un predio de 65.030 m² para que la cooperativa eléctrica instale un parque solar. A cambio recibe el 12 % de la energía que se genere, hasta 300.000 kWh por mes, que se descuenta de lo que paga por el alumbrado público.",
+   "nota": "La obra corre por cuenta de la cooperativa y el canon empieza cuando el parque genere energía. El convenio no informa la potencia ni la inversión. No se encontró la ordenanza que lo aprueba.",
+   "fuente": "https://rufino.gob.ar/uploads/convenios/1795790303640-CONVENIO_PLANTA_FOTOVOLTAICA.pdf",
+   "lat": -34.2619,
+   "lng": -62.7111
+  },
+  {
+   "id": "sf-m217",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Alvear",
+   "norma": "Licitación Pública 2/2026 (8/7/2026)",
+   "titulo": "Nueva laguna para tratar los líquidos cloacales",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio licitó la terminación de una segunda laguna de tratamiento de líquidos cloacales, de 200 por 40 metros, conectada con la que ya funciona. El presupuesto oficial es de $97 millones.",
+   "nota": "La obra estaba iniciada y sin terminar; el plazo es de 90 días. No se encontró el resultado de la licitación.",
+   "fuente": "https://www.alvear.gob.ar/index.php?pagina=licitaciones&id=495",
+   "lat": -33.071,
+   "lng": -60.6419
+  },
+  {
+   "id": "sf-m218",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Coronda",
+   "norma": "Ordenanza Tributaria 459/2020, arts. 57 y 58",
+   "titulo": "Cargo por tratar residuos de industrias",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Las industrias y los organismos que piden el servicio diferenciado pagan por tonelada de residuos: 20 unidades tributarias por recolección, traslado y disposición final, o 7 sólo por la disposición final.",
+   "nota": "La unidad valía $22,40 en diciembre de 2020, es decir, $448 y $156,80 por tonelada (cálculo propio). No se encontró una tributaria posterior: no se comprobó si sigue vigente ni el valor actual. El servicio viene de la Ordenanza 167/14, que no se leyó.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2021/2021-01-25avisospriv.html",
+   "lat": -31.9745,
+   "lng": -60.9161
+  },
+  {
+   "id": "sf-m219",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Fuentes",
+   "norma": "Ordenanza 1.143/2021 (General Impositiva), art. 12, punto 4",
+   "titulo": "Eco Tasa para la recolección y disposición de residuos",
+   "tipo": "tributario",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "Adicional de la Tasa General de Inmuebles urbana y suburbana, destinado a la recolección y la disposición final de los residuos domiciliarios.",
+   "nota": "Pese al nombre, es un cargo que no premia la separación. El importe queda para la ordenanza tarifaria, pero la de 2023 (1.214/2022) no lo menciona entre los adicionales: no se comprobó si se cobra.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2022/2022-03-04avisospriv.html",
+   "lat": -33.172,
+   "lng": -61.074
+  },
+  {
+   "id": "sf-m220",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Villa Ocampo",
+   "norma": "Licitación Pública Nacional 1/2018 (apertura: 29/10/2018)",
+   "titulo": "Planta para clasificar residuos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio licitó la compra de una planta de clasificación de residuos y una prensa, dentro del programa regional de residuos (Microrregión 1 A). El presupuesto oficial era de $5.876.000.",
+   "nota": "Se leyó el aviso del Boletín Oficial. No se encontró el resultado ni si la planta funciona.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=28-09-2018licitaciones.html",
+   "lat": -28.4875,
+   "lng": -59.3551
+  },
+  {
+   "id": "sf-m221",
+   "jurisdiccion": "Santa Fe",
+   "nivel": "municipal",
+   "municipio": "Avellaneda",
+   "norma": "Licitación Pública 5/2026 (apertura: 27/10/2026)",
+   "titulo": "Camión para la planta de residuos, con fondos europeos",
+   "tipo": "gasto",
+   "estado": "a verificar",
+   "verificacion": "texto oficial leído",
+   "descripcion": "El municipio licitó un camión volcador nuevo para su planta de residuos, dentro del proyecto URB3iS, que se financia con una subvención de la Unión Europea.",
+   "nota": "El aviso del Boletín Oficial no informa el presupuesto ni qué parte pone el municipio. No se encontró el resultado.",
+   "fuente": "https://www.santafe.gob.ar/boletinoficial/ver.php?seccion=2026/2026-10-08licitaciones.html",
+   "lat": -29.1175,
+   "lng": -59.6585
   },
   {
    "id": "buen-04",

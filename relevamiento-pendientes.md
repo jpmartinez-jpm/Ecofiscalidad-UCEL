@@ -504,15 +504,14 @@ Buscado sin encontrar instrumentos: Puerto General San Martín (61/86 y 9/96, s�
 registro y multas). Fue una búsqueda web: no prueba que no existan. Sin buscar a
 fondo: Granadero Baigorria, salvo la 5.984/24 (sf-m190).
 
-Novena tanda (sf-m192 a sf-m211, diciembre de 2026; en la rama
-`relevamiento-santa-fe-tanda-9`). Además se actualizaron sf-m138 y sf-40. Lo que no se
+Novena tanda (sf-m192 a sf-m211, diciembre de 2026;
+fusionada por el PR #12). Además se actualizaron sf-m138 y sf-40. Lo que no se
 comprobó está en la nota de cada ficha; casi siempre falta el monto adjudicado.
 
 **Fuente nueva que rindió**: el buscador avanzado del Boletín Oficial
 (`santafe.gob.ar/boletinoficial/avanzada.php`), sección Licitaciones. Las frases con
 tilde no dan resultados: buscar sin tilde. Muestra sólo los primeros 15 resultados y no
-llega a las ediciones que salieron únicamente en PDF (muchas de avisos, entre ellas todas
-las posteriores a julio de 2026).
+llega a las ediciones que salieron únicamente en PDF.
 
 Pistas abiertas:
 
@@ -545,6 +544,38 @@ Leídas y descartadas:
 - **Santa Fe, 13.133/2026**: ya estaba fichada (sf-m11).
 - **Sin ordenanzas a la vista en su sitio**: San Gregorio, Providencia, Villa Minetti,
   María Susana, Villa Mugueta, Desvío Arijón, Maciel, Arteaga, Grutly y Cayastá.
+
+Décima tanda (sf-m212 a sf-m221 y sf-41, diciembre de 2026; en la rama
+`relevamiento-santa-fe-tanda-10`). Además se actualizaron sf-m24, sf-m144, sf-m200 y
+sf-m207.
+
+**Boletín Oficial, dónde mirar**: los avisos de las comunas están en
+`ver.php?seccion=AAAA/AAAA-MM-DDavisospriv.html` hasta el 22/7/2026 y en
+`…AAAA-MM-DDavisos.html` desde el 23/7/2026. Se recorrieron por palabras clave las ediciones
+de 2018 a diciembre de 2026 que abrieron en esas direcciones; las demás faltan (entre
+ellas, todo enero de 2019 y casi todo abril y mayo de 2020).
+
+Pistas abiertas:
+
+- **Iluminá tu Provincia (sf-41)**: leer la Resolución EPE 608/2018 y ver si la compra se
+  concretó. Sunchales firmó por 643 luces.
+- **San Agustín**: pedir los protocolos de compostaje y el porcentaje de rebaja rural.
+- **Rufino**: ordenanza que aprueba el convenio del parque solar, si la hay. Los boletines
+  de febrero a mayo y de julio de 2026 no se leyeron.
+- **Coronda**: tributaria vigente y Ordenanza 167/14 (residuos industriales).
+- **Alejandra**: tributarias 2025 y 2026 en PDF, sin leer.
+- **Esperanza**: licitación 31732/26, retropala para la planta de residuos, sin monto.
+- **Santa Isabel**: la tributaria 1/2023 cobra la poda del arbolado dentro de la tasa; no se
+  fichó porque es un servicio común.
+- **San Javier**: 34/2014 y 13/2020 (fitosanitarios), sin leer.
+- **Cavour**: unas 110 ordenanzas publicadas sin título, sin revisar.
+
+Revisadas y descartadas: Armstrong (738 ordenanzas, por palabras clave), San Cristóbal
+(tributaria consolidada a 2026), Carcarañá (tributaria 2990/26 y otras cuatro), Las Tunas
+255/2012, Colonia Bossi 396/2018 y 389/2017, Coronel Bogado 482/19 y 111/07, Colonia Aldao
+(tributaria 2021), Cañada de Gómez 9.286/2018 (fitosanitarios, sin cobro a la vista),
+licitaciones de Humboldt y Alvear, y las ordenanzas de antenas de Cayastacito, Colonia San
+José, Barrancas y El Rabón.
 
 ### Programas municipales sin norma identificada
 
