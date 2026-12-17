@@ -1,6 +1,13 @@
 import json,collections,csv,sys
 R=sys.argv[1]
 d=json.load(open(R+'/relevamiento.json'))
+import os
+C={r['localidad']:r for r in csv.DictReader(open(R+'/contactos-santa-fe.csv'))} if os.path.exists(R+'/contactos-santa-fe.csv') else {}
+def contacto(k):
+    c=C.get(k)
+    if not c: return ''
+    return c['correo'] or ('tel. '+c['telefono'] if c['telefono'] else '')
+
 L=[i for i in d['instrumentos'] if i['jurisdiccion']=='Santa Fe' and i['estado']=='a verificar']
 ESP={
 'sf-13':'Texto oficial de la Ley 12.691, si el régimen sigue vigente y qué empresas lo usaron.',
@@ -52,7 +59,7 @@ Un pedido por destinatario, con todas sus fichas juntas. La versión en planilla
 - Mandar una sola nota por municipio o comuna, con las preguntas de su bloque numeradas.
 - Citar la norma tal como figura acá: así se ubica rápido en el archivo comunal.
 - Cuando llegue la respuesta, anotar en la ficha la fecha, quién respondió y qué dijo. Si la respuesta trae el texto oficial, la ficha puede cambiar de estado.
-- No hay correos de contacto cargados: hay que completarlos.
+- Los correos y teléfonos salen de `contactos-santa-fe.csv`, con la fuente de cada uno. Los de fuente vieja o dudosa tienen una nota: conviene confirmarlos por teléfono.
 
 ## Nota modelo
 
@@ -69,9 +76,11 @@ Un pedido por destinatario, con todas sus fichas juntas. La versión en planilla
 rows=[]
 for k in muni:
     out.append(f'\n### {k} ({len(g[k])})\n')
+    c=C.get(k)
+    if c: out.append(f"{c['categoria']}. Correo: {c['correo'] or 'no publicado'}. Teléfono: {c['telefono'] or 'sin dato'}."+(f" {c['nota']}" if c['nota'] else '')+'\n')
     for n,i in enumerate(sorted(g[k],key=lambda x:x['id']),1):
         out.append(f"{n}. **{i['titulo']}** ({i['norma']}). {q(i)} — `{i['id']}`")
-        rows.append([k,'municipio o comuna',i['id'],i['titulo'],i['norma'],q(i),i['fuente'],''])
+        rows.append([k,'municipio o comuna',i['id'],i['titulo'],i['norma'],q(i),i['fuente'],contacto(k)])
 out.append('\n## Provincia\n')
 for k in prov:
     for i in g[k]:
